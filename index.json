@@ -1,6 +1,6 @@
 {
   "schema": "wave-psa-sold-feed-1",
-  "updated": "2026-12-03T23:14:52.406466+00:00",
+  "updated": "2026-12-04T23:56:15.809484+00:00",
   "files": [
     {
       "path": "daily/wave-psa-daily-2026-12-03.json",
@@ -15,6 +15,13 @@
       "date": "2026-12-04",
       "cards": 20,
       "obs": 414
+    },
+    {
+      "path": "daily/wave-psa-daily-2026-12-05.json",
+      "sha256": "c256b12bc102575fddee8f30a54588674481996a840acdfcb2ef81a536ffe307",
+      "date": "2026-12-05",
+      "cards": 23,
+      "obs": 783
     }
   ]
 }

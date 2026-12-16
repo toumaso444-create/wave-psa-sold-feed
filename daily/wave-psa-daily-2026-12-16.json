@@ -4901,6 +4901,125 @@
      "note": "出品タイトル: ワンピースカード Mr.3 ギャルディーノ PRB02-009 R パラレル"
     }
    ]
+  },
+  {
+   "id": "catalog-2589960ad554df6c2ddba3bd",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z683583370",
+     "sold_at": "2026-09-16",
+     "checked_at": "2026-12-16",
+     "price_jpy": 1999,
+     "grade": "PSA9",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-16取得",
+     "note": "出品タイトル: PSA9 うるティ パラレル OP05-043 ワンピースカードゲーム　うるてぃ　ウルティ　パラレル"
+    }
+   ]
+  },
+  {
+   "id": "catalog-1744274a43c31333834eb2fc",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/s1242394073",
+     "sold_at": "2026-08-31",
+     "checked_at": "2026-12-16",
+     "price_jpy": 7650,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-16取得",
+     "note": "出品タイトル: PSA10 マルコ SR OP02-018 パラレル ワンピースカードゲーム"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z600544700",
+     "sold_at": "2026-11-10",
+     "checked_at": "2026-12-16",
+     "price_jpy": 500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-16取得",
+     "note": "出品タイトル: ワンピースカードゲーム マルコ OP02-018 R パラレル 白ひげ海賊団"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z657491386",
+     "sold_at": "2026-08-09",
+     "checked_at": "2026-12-16",
+     "price_jpy": 399,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-16取得",
+     "note": "出品タイトル: ワンピースカード　マルコ　パラレル　OP02-018"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/x1152708588",
+     "sold_at": "2026-07-23",
+     "checked_at": "2026-12-16",
+     "price_jpy": 330,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-16取得",
+     "note": "出品タイトル: 『ワンピースカードゲーム』　OP02-018　R パラレル　マルコ　②-1★"
+    }
+   ]
+  },
+  {
+   "id": "catalog-c350a817619d891eb39226c0",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/u1251700105",
+     "sold_at": "2026-11-17",
+     "checked_at": "2026-12-16",
+     "price_jpy": 100,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-16取得",
+     "note": "出品タイトル: ワンピース カードゲーム ☆ ウソップ SR パラレル フルアート OP03-041 ☆ 青 東の海 ☆ ONE PIECE CARD GAME"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/s1248822044",
+     "sold_at": "2026-10-27",
+     "checked_at": "2026-12-16",
+     "price_jpy": 100,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-16取得",
+     "note": "出品タイトル: ワンピース カードゲーム ☆ ウソップ SR パラレル フルアート OP03-041 ☆ 青 東の海 ☆ ONE PIECE CARD GAME"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/c1246010131",
+     "sold_at": "2026-10-13",
+     "checked_at": "2026-12-16",
+     "price_jpy": 220,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-16取得",
+     "note": "出品タイトル: ワンピース カードゲーム ☆ ウソップ SR パラレル フルアート OP03-041 ☆ 青 東の海 ☆ ONE PIECE CARD GAME"
+    }
+   ]
   }
  ]
 }

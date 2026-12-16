@@ -1,6 +1,6 @@
 {
   "schema": "wave-psa-sold-feed-1",
-  "updated": "2026-12-16T06:03:56.734978+00:00",
+  "updated": "2026-12-16T06:07:43.243284+00:00",
   "files": [
     {
       "path": "daily/wave-psa-daily-2026-12-03.json",
@@ -60,10 +60,10 @@
     },
     {
       "path": "daily/wave-psa-daily-2026-12-16.json",
-      "sha256": "0d2f677d0de56a7d418487d7c91c6613ffb0307216b2cc178bbca15722c5017e",
+      "sha256": "5f9df2acbef09aa6210bf8360fdb7a0b4791ebe358213e616579b8e49cc9f14c",
       "date": "2026-12-16",
-      "cards": 59,
-      "obs": 354
+      "cards": 62,
+      "obs": 362
     }
   ]
 }

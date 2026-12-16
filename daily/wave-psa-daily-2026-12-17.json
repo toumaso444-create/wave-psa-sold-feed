@@ -1,0 +1,332 @@
+{
+ "schema_version": 4,
+ "currency": "JPY",
+ "update_mode": "observations",
+ "generated_at": "2026-12-17",
+ "generated_by": "Claude 毎日収集",
+ "cards": [
+  {
+   "id": "catalog-34aafc3505ced9166c834488",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z696666436",
+     "sold_at": "2026-10-02",
+     "checked_at": "2026-12-17",
+     "price_jpy": 310000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-17取得",
+     "note": "出品タイトル: PSA10 モンキー・D・ルフィ OP09-119 SEC-SP コミックパラレル　psa10 スニダン相場を見ながら調整"
+    }
+   ]
+  },
+  {
+   "id": "catalog-cc-a411efde0f3ae1d955c6e3e9",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z646750422",
+     "sold_at": "2026-11-22",
+     "checked_at": "2026-12-17",
+     "price_jpy": 32400,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-17取得",
+     "note": "出品タイトル: 51 ポケモンカード サトシのピカチュウ 071/SM-P プロモ"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/c1242213967",
+     "sold_at": "2026-08-31",
+     "checked_at": "2026-12-17",
+     "price_jpy": 19470,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-17取得",
+     "note": "出品タイトル: [限定] ポケモンカード サトシのピカチュウ 071/SM-P プロモ | sA399s"
+    }
+   ]
+  },
+  {
+   "id": "catalog-cc-db3f3ae4be35d3d9c1f1bf9a",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/v1242062873",
+     "sold_at": "2026-09-13",
+     "checked_at": "2026-12-17",
+     "price_jpy": 150,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-17取得",
+     "note": "出品タイトル: ヤトウモリ　プロモ　promo　ポケモンカード　046/SM-P　2017 pokemon card game　ポケカ"
+    }
+   ]
+  },
+  {
+   "id": "catalog-cc-6e0fe3265a17b761594fb821",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z653643058",
+     "sold_at": "2026-11-10",
+     "checked_at": "2026-12-17",
+     "price_jpy": 20500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-17取得",
+     "note": "出品タイトル: ポケモンカード サトシのピカチュウ 072/SM-P プロモ 2017"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z709276598",
+     "sold_at": "2026-10-24",
+     "checked_at": "2026-12-17",
+     "price_jpy": 32000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-17取得",
+     "note": "出品タイトル: ポケモンカード サトシのピカチュウ プロモ 072/SM-P 2017年"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/l1234254636",
+     "sold_at": "2026-07-11",
+     "checked_at": "2026-12-17",
+     "price_jpy": 40000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-17取得",
+     "note": "出品タイトル: サトシのピカチュウ PROMO SM-Pプロモカード 072/SM-P 2017 ポケモンカード"
+    }
+   ]
+  },
+  {
+   "id": "catalog-cc-b7f05f34b5d3fa91930b89cd",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/s1256199366",
+     "sold_at": "2026-12-16",
+     "checked_at": "2026-12-17",
+     "price_jpy": 121000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-17取得",
+     "note": "出品タイトル: ☆ ポケカ ポンチョを着たピカチュウ 038/SM-P プロモ ポケモンカードゲーム トレーディングカード トレカ シングル"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z628774646",
+     "sold_at": "2026-06-27",
+     "checked_at": "2026-12-17",
+     "price_jpy": 74800,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-17取得",
+     "note": "出品タイトル: ポケモンカード ポンチョを着たピカチュウ 038/SM-P"
+    }
+   ]
+  },
+  {
+   "id": "catalog-cc-569dda1deb553744f299eeb3",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z698874592",
+     "sold_at": "2026-11-22",
+     "checked_at": "2026-12-17",
+     "price_jpy": 21970,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-17取得",
+     "note": "出品タイトル: ポケモンカード サトシのピカチュウ　073 SM-P PROMO プロモ サトシのピカチュウGET キャンペーン"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/r1242897092",
+     "sold_at": "2026-09-02",
+     "checked_at": "2026-12-17",
+     "price_jpy": 14999,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-17取得",
+     "note": "出品タイトル: ポケモンカード サトシのピカチュウ 073/SM-P プロモ 劇場版キミにきめた！"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z549539572",
+     "sold_at": "2026-08-27",
+     "checked_at": "2026-12-17",
+     "price_jpy": 17000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-17取得",
+     "note": "出品タイトル: 素体　サトシのピカチュウ 073/SM-P PROMO ポケモンカード ポケカ Pokmon"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z657393616",
+     "sold_at": "2026-08-09",
+     "checked_at": "2026-12-17",
+     "price_jpy": 11200,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-17取得",
+     "note": "出品タイトル: ポケモンカード サトシのピカチュウ 073/SM-P プロモ 劇場版"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z652173484",
+     "sold_at": "2026-07-29",
+     "checked_at": "2026-12-17",
+     "price_jpy": 18000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-17取得",
+     "note": "出品タイトル: ポケモンカード サトシのピカチュウ 073/SM-P プロモ 劇場版 キミにきめた！"
+    }
+   ]
+  },
+  {
+   "id": "catalog-cc-ae795cbe3310ad4feb768708",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z727627044",
+     "sold_at": "2026-12-01",
+     "checked_at": "2026-12-17",
+     "price_jpy": 14000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-17取得",
+     "note": "出品タイトル: ポケモンカードゲーム サトシのピカチュウ プロモ （075/SM-P） サトシのピカチュウGET キャンペーン"
+    }
+   ]
+  },
+  {
+   "id": "catalog-cc-bd5eb522eaf8f726e9434d63",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z722448812",
+     "sold_at": "2026-11-12",
+     "checked_at": "2026-12-17",
+     "price_jpy": 11500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-17取得",
+     "note": "出品タイトル: ポケモンカード ひかるホウオウ プロモ 083/SM-P 2017年　最安値"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/o1244750501",
+     "sold_at": "2026-09-22",
+     "checked_at": "2026-12-17",
+     "price_jpy": 9388,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-17取得",
+     "note": "出品タイトル: ひかるホウオウ [ひかる伝説] 083/SM-P ポケモンカード ポケカ_GFD_D0907-F00F"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z623997910",
+     "sold_at": "2026-07-10",
+     "checked_at": "2026-12-17",
+     "price_jpy": 27760,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-17取得",
+     "note": "出品タイトル: ひかるホウオウ 083/SM-P PROMO"
+    }
+   ]
+  },
+  {
+   "id": "catalog-cc-7ece5a79a70a76fe43306a2b",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z708495834",
+     "sold_at": "2026-11-04",
+     "checked_at": "2026-12-17",
+     "price_jpy": 155000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-17取得",
+     "note": "出品タイトル: 【専用出品中】ポケモンカード ピカチュウ 061/SM-P ポケモンカードフェスタ2017 プロモ"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/w1243535903",
+     "sold_at": "2026-09-13",
+     "checked_at": "2026-12-17",
+     "price_jpy": 41500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-17取得",
+     "note": "出品タイトル: ポケモンカードゲーム PROMO A 061/SM-P ピカチュウ ポケモンカードフェスタ2017 プロモ ローダー封入発送 特価 ポケットモンスター ポケカ"
+    }
+   ]
+  },
+  {
+   "id": "catalog-56026b7c6dd4f6c461a6cbf2",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/q1200521315",
+     "sold_at": "2026-10-25",
+     "checked_at": "2026-12-17",
+     "price_jpy": 766,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-17取得",
+     "note": "出品タイトル: 【遊戯王】リミテッドパックオシリスレッド/E・HERO シャイニング・フレア・ウィングマン(プリズマティックシークレットレア)LPG1-JP045"
+    }
+   ]
+  }
+ ]
+}

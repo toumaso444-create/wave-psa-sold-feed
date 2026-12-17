@@ -1,0 +1,1837 @@
+{
+ "schema_version": 4,
+ "currency": "JPY",
+ "update_mode": "observations",
+ "generated_at": "2026-12-18",
+ "generated_by": "Claude 毎日収集",
+ "cards": [
+  {
+   "id": "psa-market-20261129-onepiece-op11-118",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z744523390",
+     "sold_at": "2026-12-12",
+     "checked_at": "2026-12-18",
+     "price_jpy": 182000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: PSA10 モンキー・D・ルフィ コミパラ OP11-118 ワンピースカード"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z729478836",
+     "sold_at": "2026-12-11",
+     "checked_at": "2026-12-18",
+     "price_jpy": 170000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: PSA10 モンキー・D・ルフィ コミパラ OP11-118 ワンピースカード"
+    }
+   ]
+  },
+  {
+   "id": "catalog-3aeb498d6bfbd3041f69a4c2",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z745226568",
+     "sold_at": "2026-12-16",
+     "checked_at": "2026-12-18",
+     "price_jpy": 17900,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: PSA10 ピカチュウ 30周年記念 ポケモンカード クラシック M6a 136/103"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z747583864",
+     "sold_at": "2026-12-15",
+     "checked_at": "2026-12-18",
+     "price_jpy": 15800,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: PSA10 ピカチュウ M6a 136/103 ポケモンカードゲーム 30th CELEBRATION"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z745000602",
+     "sold_at": "2026-12-14",
+     "checked_at": "2026-12-18",
+     "price_jpy": 15800,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: PSA10 ピカチュウ M6a 136/103 ポケモンカードゲーム 30th CELEBRATION"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z735749668",
+     "sold_at": "2026-12-14",
+     "checked_at": "2026-12-18",
+     "price_jpy": 17000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: PSA10 ピカチュウ 30th 136/103 ポケモン"
+    }
+   ]
+  },
+  {
+   "id": "catalog-8ffe9035188e9516e83dd98f",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/f1200514873",
+     "sold_at": "2026-10-27",
+     "checked_at": "2026-12-18",
+     "price_jpy": 310,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: 【遊戯王】リミテッドパックオシリスレッド/プリマの光(プリズマティックシークレットレア)LPG1-JP007"
+    }
+   ]
+  },
+  {
+   "id": "catalog-a98779d77cce5e78b6a50c64",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/p1249827686",
+     "sold_at": "2026-10-31",
+     "checked_at": "2026-12-18",
+     "price_jpy": 9450,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: 【PSA10】ボア・ハンコック P-066 P 最強ジャンプ 2024年4月号 付録 プロモ 日本語版 ワンピースカード ONE PIECE CARD GAME GEM MINT 10"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/r1247964260",
+     "sold_at": "2026-10-12",
+     "checked_at": "2026-12-18",
+     "price_jpy": 10500,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: 【PSA10】ボア・ハンコック P-066 最強ジャンプ 2024年4月号 付録 プロモ 日本語版 ワンピースカード PSA GEM MT 10 Boa Hancock"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z706952800",
+     "sold_at": "2026-11-07",
+     "checked_at": "2026-12-18",
+     "price_jpy": 880,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ONE PIECEカードゲーム ボア・ハンコック P-066 プロモ 最強ジャンプ付録"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z688490178",
+     "sold_at": "2026-10-08",
+     "checked_at": "2026-12-18",
+     "price_jpy": 840,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ボア・ハンコック 最強ジャンプ付録　P-066 プロモカード"
+    }
+   ]
+  },
+  {
+   "id": "catalog-00e1ab1745601677978a597a",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z723637142",
+     "sold_at": "2026-11-19",
+     "checked_at": "2026-12-18",
+     "price_jpy": 6400,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: PSA10 閃刀姫＝ゼロ レリーフ　アルティメットレア　　DUAD-JP049 遊戯王"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/l1244880206",
+     "sold_at": "2026-09-24",
+     "checked_at": "2026-12-18",
+     "price_jpy": 4950,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: [PSA10] 遊戯王 OCG デュエルモンスターズ 閃刀姫＝ゼロ DUAD-JP049 アルティメットレア | sE682s"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/c1240939837",
+     "sold_at": "2026-08-23",
+     "checked_at": "2026-12-18",
+     "price_jpy": 7800,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: 【PSA10】閃刀姫=ゼロ アルティメットレア DUAD-JP049 1枚"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z647639218",
+     "sold_at": "2026-12-04",
+     "checked_at": "2026-12-18",
+     "price_jpy": 2300,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: 遊戯王 閃刀姫＝ゼロ DUAD-JP049 アルティメットレア 未使用"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z728685466",
+     "sold_at": "2026-11-22",
+     "checked_at": "2026-12-18",
+     "price_jpy": 1900,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: 遊戯王 閃刀姫＝ゼロ アルティメットレア レリーフ DUAD-JP049"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z705361234",
+     "sold_at": "2026-11-11",
+     "checked_at": "2026-12-18",
+     "price_jpy": 2200,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: 遊戯王 閃刀姫=ゼロ アルティメットレア DUAD-JP049"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z697824552",
+     "sold_at": "2026-10-28",
+     "checked_at": "2026-12-18",
+     "price_jpy": 2200,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: 遊戯王 閃刀姫＝ゼロ DUAD-JP049 アルティメットレア"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/x1246834466",
+     "sold_at": "2026-10-25",
+     "checked_at": "2026-12-18",
+     "price_jpy": 1500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: 遊戯王 閃刀姫＝ゼロ DUAD-JP049 アルティメットレア レリーフ"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z698763158",
+     "sold_at": "2026-10-21",
+     "checked_at": "2026-12-18",
+     "price_jpy": 2300,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: 閃刀姫＝ゼロ アルティメットレア DUAD-JP049　遊戯王"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z704748346",
+     "sold_at": "2026-10-15",
+     "checked_at": "2026-12-18",
+     "price_jpy": 2100,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: 遊戯王 閃刀姫＝ゼロ DUAD-JP049 アルティメットレア(2)"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z700209186",
+     "sold_at": "2026-10-15",
+     "checked_at": "2026-12-18",
+     "price_jpy": 2049,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: 閃刀姫=ゼロ アルティメットレア DUAD-JP049"
+    }
+   ]
+  },
+  {
+   "id": "catalog-f6af8a940a2c64e3e03a61ae",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z745999778",
+     "sold_at": "2026-12-13",
+     "checked_at": "2026-12-18",
+     "price_jpy": 6100,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: PSA10 メガダークライex SR 099/081 M5 ポケモンカード"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z702775250",
+     "sold_at": "2026-11-22",
+     "checked_at": "2026-12-18",
+     "price_jpy": 4600,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: PSA10 メガダークライex SR M5 099/081 アビスアイ ポケモンカード 935"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z619368234",
+     "sold_at": "2026-12-14",
+     "checked_at": "2026-12-18",
+     "price_jpy": 600,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカード メガダークライex SR 099/081 アビスアイ"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z725131128",
+     "sold_at": "2026-11-26",
+     "checked_at": "2026-12-18",
+     "price_jpy": 620,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: 【まとめ買いで１枚につき50円値下げ】ポケモンカード メガダークライex SR 099/081 M5"
+    }
+   ]
+  },
+  {
+   "id": "catalog-3e5a308a684b7d23c9bc533c",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z687131266",
+     "sold_at": "2026-10-11",
+     "checked_at": "2026-12-18",
+     "price_jpy": 6700,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: PSA10 ポケモンカード グラジオの決戦 SAR 116/081"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z747186942",
+     "sold_at": "2026-12-17",
+     "checked_at": "2026-12-18",
+     "price_jpy": 750,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: グラジオの決戦 SAR アビスアイ M5 116/081 ポケモンカード"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z737369482",
+     "sold_at": "2026-12-14",
+     "checked_at": "2026-12-18",
+     "price_jpy": 850,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカード グラジオの決戦 SAR 116/081"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z742790610",
+     "sold_at": "2026-12-13",
+     "checked_at": "2026-12-18",
+     "price_jpy": 750,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカード グラジオの決戦 SAR 116/081 拡張パック アビスアイ"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/t1252155055",
+     "sold_at": "2026-12-13",
+     "checked_at": "2026-12-18",
+     "price_jpy": 480,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: グラジオの決戦 SAR [M5 116/081](拡張パック「アビスアイ」)"
+    }
+   ]
+  },
+  {
+   "id": "catalog-a60cb637addbfd417aaad4a5",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/u1242503029",
+     "sold_at": "2026-09-09",
+     "checked_at": "2026-12-18",
+     "price_jpy": 990,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: 【遊戯王】　セブンイレブン限定　711E-JP002　ノーマルパラレル　ブラック・マジシャン・ガール　未開封品　④"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/r1239484167",
+     "sold_at": "2026-08-10",
+     "checked_at": "2026-12-18",
+     "price_jpy": 1100,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: 遊戯王カードゲーム「ブラック・マジシャン・ガール」パラレルレア仕様プロモ未開封(711E-JP002)"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/r1233453669",
+     "sold_at": "2026-07-13",
+     "checked_at": "2026-12-18",
+     "price_jpy": 1210,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: 遊戯王　711E-JP002　パラレル　ブラック・マジシャン・ガール　未開封　①"
+    }
+   ]
+  },
+  {
+   "id": "catalog-89402b91e59fb820f4c3154f",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z716708398",
+     "sold_at": "2026-12-12",
+     "checked_at": "2026-12-18",
+     "price_jpy": 300,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカード 活力の森 SR 109/080 スタジアム トレーナーズ"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z704461748",
+     "sold_at": "2026-11-10",
+     "checked_at": "2026-12-18",
+     "price_jpy": 300,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: 活力の森 SR MEGA 拡張パック ムニキスゼロ キラ 109/080"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z667524360",
+     "sold_at": "2026-10-01",
+     "checked_at": "2026-12-18",
+     "price_jpy": 300,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカード 活力の森 SR 109/080 スタジアム トレーナーズ"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z682167434",
+     "sold_at": "2026-09-24",
+     "checked_at": "2026-12-18",
+     "price_jpy": 300,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカード 活力の森 SR 109/080 スタジアム トレーナーズ"
+    }
+   ]
+  },
+  {
+   "id": "collector-47bee28c270208bd4547047cc4908ff3",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z722842578",
+     "sold_at": "2026-11-21",
+     "checked_at": "2026-12-18",
+     "price_jpy": 8700,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: PSA10 ヒカリ SAR 115/080 M2 ポケモンカードゲーム"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z745974796",
+     "sold_at": "2026-12-16",
+     "checked_at": "2026-12-18",
+     "price_jpy": 2500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカード ヒカリ SAR 115/080 拡張パック インフェルノX"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/x1255869574",
+     "sold_at": "2026-12-15",
+     "checked_at": "2026-12-18",
+     "price_jpy": 2002,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカード ヒカリ SAR 115/080 拡張パック インフェルノX"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z748053790",
+     "sold_at": "2026-12-15",
+     "checked_at": "2026-12-18",
+     "price_jpy": 1800,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカード ヒカリ SAR 115/080 サポート トレーナーズ"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z746138562",
+     "sold_at": "2026-12-14",
+     "checked_at": "2026-12-18",
+     "price_jpy": 2480,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカード ヒカリ SAR 115/080 インフェルノX"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z745348046",
+     "sold_at": "2026-12-13",
+     "checked_at": "2026-12-18",
+     "price_jpy": 2500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカード ヒカリ SAR 115/080 サポート トレーナーズ"
+    }
+   ]
+  },
+  {
+   "id": "catalog-d23c3506244241547c00ae07",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/f1242815924",
+     "sold_at": "2026-09-06",
+     "checked_at": "2026-12-18",
+     "price_jpy": 6055,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: 【PSA10】ピュール SR M3 106/080 ポケモンカード"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z745951542",
+     "sold_at": "2026-12-13",
+     "checked_at": "2026-12-18",
+     "price_jpy": 500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカード ピュール SR 106/080 サポート トレーナーズ"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z711845952",
+     "sold_at": "2026-11-12",
+     "checked_at": "2026-12-18",
+     "price_jpy": 550,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカード ピュール SR 106/080 サポート トレーナーズ ポケカまとめ買い＋1点につき150円引き ムニキスゼロ"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z721028988",
+     "sold_at": "2026-11-12",
+     "checked_at": "2026-12-18",
+     "price_jpy": 555,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ピュール SR 106/080 サポート トレーナーズ ポケモンカード"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z666513334",
+     "sold_at": "2026-10-19",
+     "checked_at": "2026-12-18",
+     "price_jpy": 550,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカード ピュール SR 106/080 サポート トレーナーズ"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z694137552",
+     "sold_at": "2026-10-01",
+     "checked_at": "2026-12-18",
+     "price_jpy": 350,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカード◆M3 106/080【ピュール】SR 1枚 ムニキスゼロ サポート トレーナーズ"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/q1232374141",
+     "sold_at": "2026-09-23",
+     "checked_at": "2026-12-18",
+     "price_jpy": 500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケット モンスター ポケモン ポケカ カード 未使用 送料 無料 ムニキスゼロ ピュール 106 080 SR レア 希少 売切 スーパー オリジナル"
+    }
+   ]
+  },
+  {
+   "id": "catalog-59252b39f2e79a741d27975e",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/x1244048319",
+     "sold_at": "2026-09-13",
+     "checked_at": "2026-12-18",
+     "price_jpy": 550,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: 【063-37063k】ワンピースカードゲーム ゴール・Ｄ・ロジャー(パラレル/漫画絵)【L/P】 OP13-003"
+    }
+   ]
+  },
+  {
+   "id": "catalog-4659f95f7fc25c308603e71c",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z749295686",
+     "sold_at": "2026-12-16",
+     "checked_at": "2026-12-18",
+     "price_jpy": 6500,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: PSA10 ボア・ハンコック SR-P パラレル PRB02-017 ワンピースカード"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z713398284",
+     "sold_at": "2026-10-30",
+     "checked_at": "2026-12-18",
+     "price_jpy": 9500,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: 【PSA10 】ボア・ハンコック SR パラレル PRB02-017 ワンピースカード"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z705001810",
+     "sold_at": "2026-10-20",
+     "checked_at": "2026-12-18",
+     "price_jpy": 10899,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: 【PSA10最高評価】ボア・ハンコック SRパラレル PRB02-017 ワンピースカード"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z696896266",
+     "sold_at": "2026-10-02",
+     "checked_at": "2026-12-18",
+     "price_jpy": 10000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ボア ハンコック SR パラレル PSA10 PRB02-017"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z683740816",
+     "sold_at": "2026-10-01",
+     "checked_at": "2026-12-18",
+     "price_jpy": 13100,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: PSA10 ボア・ハンコック SR パラレル PRB02-017 ワンピースカード"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/g1241895516",
+     "sold_at": "2026-09-14",
+     "checked_at": "2026-12-18",
+     "price_jpy": 9999,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: 【PSA10】ワンピースカードゲーム ボア・ハンコック SR-P [PRB02-017](プレミアムブースター「ONE PIECE CARD THE BEST vol.2」) パラレル"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/e1256373414",
+     "sold_at": "2026-12-17",
+     "checked_at": "2026-12-18",
+     "price_jpy": 2310,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ワンピースカードゲーム ボア・ハンコック PRB02-017 SR ★ パラレル 未使用"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z711877738",
+     "sold_at": "2026-11-01",
+     "checked_at": "2026-12-18",
+     "price_jpy": 2500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ワンピースカードゲーム ボア・ハンコック SR パラレル PRB02-017"
+    }
+   ]
+  },
+  {
+   "id": "catalog-b00d8cb234524f325f7c249d",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z691791760",
+     "sold_at": "2026-10-13",
+     "checked_at": "2026-12-18",
+     "price_jpy": 1850,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: 【即日、翌日発送】 エネル リーダーパラレル 新時代の主役 OP05-098 L"
+    }
+   ]
+  },
+  {
+   "id": "catalog-101818e2b3a67f27952ccece",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/s1242838748",
+     "sold_at": "2026-09-06",
+     "checked_at": "2026-12-18",
+     "price_jpy": 7600,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: TR260901-08O/ PSA10 ジンベエ (illust:Yoshiko Umakoshi) 【C】 ST01-005 ONE PIECE ワンピース カードゲーム PSA鑑定 TCG トレカ"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/s1242840479",
+     "sold_at": "2026-09-06",
+     "checked_at": "2026-12-18",
+     "price_jpy": 7250,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: TR260901-07O/ PSA10 ジンベエ (illust:Yoshiko Umakoshi) 【C】 ST01-005 ワンピース ONE PIECE カードゲーム PSA鑑定 トレカ TCG"
+    }
+   ]
+  },
+  {
+   "id": "catalog-fd0c2d33751597c6283011dc",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/o1253354360",
+     "sold_at": "2026-12-01",
+     "checked_at": "2026-12-18",
+     "price_jpy": 360,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ワンピース カードゲーム ☆ サンジ C パラレル 赤枠 キラ フォイル ST01-004 ☆ 原作絵 赤 麦わらの一味 ☆ ONE PIECE CARD GAME"
+    }
+   ]
+  },
+  {
+   "id": "catalog-98ae6423e019b463b490ce7e",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/g1247826484",
+     "sold_at": "2026-10-18",
+     "checked_at": "2026-12-18",
+     "price_jpy": 6275,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: 鑑定品PSA10 トレカ ONE PIECEカードゲーム PRB01-001 サンジ［パラレル］（原作絵） L"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/j1241789876",
+     "sold_at": "2026-08-25",
+     "checked_at": "2026-12-18",
+     "price_jpy": 9626,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: 1円～ PSA10 ONE PIECE カードゲーム PRB01-001 L サンジ(パラレル/漫画絵)"
+    }
+   ]
+  },
+  {
+   "id": "catalog-73820e8640fc0a18daccce5f",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/o1245199825",
+     "sold_at": "2026-09-21",
+     "checked_at": "2026-12-18",
+     "price_jpy": 10407,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: 1円～ PSA10 ONE PIECE カードゲーム OP09-001 L シャンクス (パラレル/漫画絵)"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/m1241793465",
+     "sold_at": "2026-08-25",
+     "checked_at": "2026-12-18",
+     "price_jpy": 11771,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: 1円～ PSA10 ONE PIECE カードゲーム OP09-001 L シャンクス(パラレル/漫画絵)"
+    }
+   ]
+  },
+  {
+   "id": "catalog-9aa7c7d060841ba126df5b61",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/t1249583121",
+     "sold_at": "2026-10-31",
+     "checked_at": "2026-12-18",
+     "price_jpy": 5271,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: PSA10 遊戯王 アクア・マドール QCLP-JP002 クォーターセンチュリーシークレットレア"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/x1238052309",
+     "sold_at": "2026-07-25",
+     "checked_at": "2026-12-18",
+     "price_jpy": 10500,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: 【PSA10】アクア・マドール QCSE QCLP-JP002 クォーターセンチュリーシークレットレア 遊戯王 1円スタート 売り切り"
+    }
+   ]
+  },
+  {
+   "id": "catalog-f61a4772d2665eedfcd68cfe",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/c1252962206",
+     "sold_at": "2026-11-25",
+     "checked_at": "2026-12-18",
+     "price_jpy": 4600,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: 2611F0418 トレカ 遊戯王 レッドアイズ・ブラックメタルドラゴン QCLP-JP005 PSA10 25th クォーターセンチュリーシークレットレア"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/j1249457794",
+     "sold_at": "2026-10-29",
+     "checked_at": "2026-12-18",
+     "price_jpy": 6750,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: 2610F0512 トレカ 遊戯王 レッドアイズ・ブラックメタルドラゴン QCLP-JP005 PSA10 25th クォーターセンチュリーシークレットレア"
+    }
+   ]
+  },
+  {
+   "id": "collector-00df89a3c1470e90835a132a6655b157",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z728108196",
+     "sold_at": "2026-12-17",
+     "checked_at": "2026-12-18",
+     "price_jpy": 7500,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: 【PSA10】メガアブソルex SAR [M1L 089/063]"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z710520410",
+     "sold_at": "2026-12-13",
+     "checked_at": "2026-12-18",
+     "price_jpy": 7500,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: PSA10 メガアブソルex SAR 089/063 ポケモンカード"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z733546786",
+     "sold_at": "2026-11-28",
+     "checked_at": "2026-12-18",
+     "price_jpy": 6600,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: PSA10 メガアブソルex SAR 089/063 ポケモンカードゲーム"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z729741712",
+     "sold_at": "2026-11-26",
+     "checked_at": "2026-12-18",
+     "price_jpy": 7200,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: PSA10 メガアブソルex SAR 089/063 ポケモンカード"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z726184978",
+     "sold_at": "2026-11-20",
+     "checked_at": "2026-12-18",
+     "price_jpy": 6200,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: PSA10 メガアブソルex SAR 089/063 M1L メガブレイブ ポケモンカード 332"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z722218208",
+     "sold_at": "2026-11-18",
+     "checked_at": "2026-12-18",
+     "price_jpy": 6750,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: PSA10 メガアブソルex SAR 089/063 ポケモンカード"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/s1251734719",
+     "sold_at": "2026-11-14",
+     "checked_at": "2026-12-18",
+     "price_jpy": 6500,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: PSA10 メガアブソルex 089/063 SAR ポケモンカード 鑑定品　psa10 sar"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z746021148",
+     "sold_at": "2026-12-17",
+     "checked_at": "2026-12-18",
+     "price_jpy": 1880,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカード メガアブソルex SAR 089/063 M1L"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z701161782",
+     "sold_at": "2026-12-17",
+     "checked_at": "2026-12-18",
+     "price_jpy": 1800,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカード メガアブソルex SAR 089/063"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z746931286",
+     "sold_at": "2026-12-15",
+     "checked_at": "2026-12-18",
+     "price_jpy": 1800,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカード メガアブソルex SAR 089/063 M1L"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z746314848",
+     "sold_at": "2026-12-15",
+     "checked_at": "2026-12-18",
+     "price_jpy": 1853,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカード メガアブソルex SAR 089/063 M1L"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z691929030",
+     "sold_at": "2026-12-15",
+     "checked_at": "2026-12-18",
+     "price_jpy": 1800,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカード メガアブソルex SAR 089/063 M1L"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z746993278",
+     "sold_at": "2026-12-14",
+     "checked_at": "2026-12-18",
+     "price_jpy": 1777,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカード メガアブソルex SAR 089/063 M1L"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z712362318",
+     "sold_at": "2026-12-12",
+     "checked_at": "2026-12-18",
+     "price_jpy": 1200,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカード メガアブソルex SAR 089/063 M1L"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z727469772",
+     "sold_at": "2026-12-12",
+     "checked_at": "2026-12-18",
+     "price_jpy": 1800,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: 【美品】ポケモンカード メガアブソルex SAR 089/063 M1L"
+    }
+   ]
+  },
+  {
+   "id": "collector-a505f97a87b3ff6361bc1cefebc41b96",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z726645166",
+     "sold_at": "2026-11-18",
+     "checked_at": "2026-12-18",
+     "price_jpy": 4199,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: PSA10 メガサメハダーex SR 098/080 M2 ポケモンカード GEM MT"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z724675132",
+     "sold_at": "2026-11-15",
+     "checked_at": "2026-12-18",
+     "price_jpy": 3700,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: PSA10 メガサメハダーex SR 098/080 ポケモンカード 鑑定品"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z660786002",
+     "sold_at": "2026-11-08",
+     "checked_at": "2026-12-18",
+     "price_jpy": 480,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカード メガサメハダーex SR 098/080 M2 拡張パック インフェルノX"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z709392910",
+     "sold_at": "2026-11-04",
+     "checked_at": "2026-12-18",
+     "price_jpy": 500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカード メガサメハダーex SR 098/080 M2"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z657909958",
+     "sold_at": "2026-10-28",
+     "checked_at": "2026-12-18",
+     "price_jpy": 500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: メガサメハダーex SR 098/080 インフェルノX ポケモンカード ポケカ"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z694141384",
+     "sold_at": "2026-10-19",
+     "checked_at": "2026-12-18",
+     "price_jpy": 440,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカード メガサメハダーex SR 098/080 M2"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z687055154",
+     "sold_at": "2026-10-15",
+     "checked_at": "2026-12-18",
+     "price_jpy": 500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカード メガサメハダーex SR 098/080 M2"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z675855154",
+     "sold_at": "2026-10-14",
+     "checked_at": "2026-12-18",
+     "price_jpy": 500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカード メガサメハダーex SR 098/080 M2 拡張パック インフェルノX まとめ売り2点目から100円引き"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z703467626",
+     "sold_at": "2026-10-13",
+     "checked_at": "2026-12-18",
+     "price_jpy": 300,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカード メガサメハダーex SR 098/080 M2"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/g1246729607",
+     "sold_at": "2026-10-11",
+     "checked_at": "2026-12-18",
+     "price_jpy": 300,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカードゲーム メガサメハダーEX SR 098/080 M2"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z697882468",
+     "sold_at": "2026-10-11",
+     "checked_at": "2026-12-18",
+     "price_jpy": 430,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカード メガサメハダーex SR 098/080 M2"
+    }
+   ]
+  },
+  {
+   "id": "catalog-dd5f3b800c83af244e97812e",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z693303204",
+     "sold_at": "2026-10-07",
+     "checked_at": "2026-12-18",
+     "price_jpy": 3500,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: PSA10 ポケモンカード スピアーex SR 096/083 GEM MT"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z745844080",
+     "sold_at": "2026-12-16",
+     "checked_at": "2026-12-18",
+     "price_jpy": 400,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカード スピアーex SR 096/083 拡張パック ニンジャスピナー"
+    }
+   ]
+  },
+  {
+   "id": "collector-a64bfb9d2e7a07848794d482d7c97957",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z748945092",
+     "sold_at": "2026-12-16",
+     "checked_at": "2026-12-18",
+     "price_jpy": 7200,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: PSA10 カナリィ SAR ポケモンカード 248/193 2025 M2a"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z745010892",
+     "sold_at": "2026-12-12",
+     "checked_at": "2026-12-18",
+     "price_jpy": 7000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: PSA10 カナリィ SAR 248/193 ポケモンカードゲーム M2a"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z723872950",
+     "sold_at": "2026-12-12",
+     "checked_at": "2026-12-18",
+     "price_jpy": 7000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: 【最終値下げ・PSA10】カナリィ SAR 248/193 メガドリーム ポケモンカード"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z724441324",
+     "sold_at": "2026-12-10",
+     "checked_at": "2026-12-18",
+     "price_jpy": 7000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: PSA10 カナリィ SAR 248/193 ポケモンカード M2a"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z725708300",
+     "sold_at": "2026-12-01",
+     "checked_at": "2026-12-18",
+     "price_jpy": 7200,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカード　カナリィ SAR PSA10 248/193 MEGAドリームex"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z734890898",
+     "sold_at": "2026-11-29",
+     "checked_at": "2026-12-18",
+     "price_jpy": 7000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: PSA10 カナリィ SAR ポケモンカード 2025 M2a 248/193"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z717152670",
+     "sold_at": "2026-11-24",
+     "checked_at": "2026-12-18",
+     "price_jpy": 7499,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: 【PSA10】カナリィ SAR 248/193 M2a ポケモンカード"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z722964006",
+     "sold_at": "2026-11-23",
+     "checked_at": "2026-12-18",
+     "price_jpy": 7500,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: PSA10 カナリィ SAR 248/193 ポケモンカード M2a"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z725015568",
+     "sold_at": "2026-11-16",
+     "checked_at": "2026-12-18",
+     "price_jpy": 7800,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: PSA10 カナリィ SAR 248/193 ポケモンカード M2a"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z723436698",
+     "sold_at": "2026-11-14",
+     "checked_at": "2026-12-18",
+     "price_jpy": 7000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカード カナリィ SAR 248/193 PSA10"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z748666986",
+     "sold_at": "2026-12-17",
+     "checked_at": "2026-12-18",
+     "price_jpy": 2000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカード カナリィ SAR 248/193 M2a ハイクラスパック MEGAドリームex"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z748613624",
+     "sold_at": "2026-12-17",
+     "checked_at": "2026-12-18",
+     "price_jpy": 1900,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカード カナリィ SAR 248/193 メガドリームex"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z747539858",
+     "sold_at": "2026-12-14",
+     "checked_at": "2026-12-18",
+     "price_jpy": 2200,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカード カナリィ SAR 248/193 サポート トレーナーズ"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/b1255163047",
+     "sold_at": "2026-12-13",
+     "checked_at": "2026-12-18",
+     "price_jpy": 1600,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカード カナリィ SAR MEGAドリームex サポート ハイクラスパック トレーナーズ メガドリームex M2a 248/193"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z738014748",
+     "sold_at": "2026-12-12",
+     "checked_at": "2026-12-18",
+     "price_jpy": 2500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカード カナリィ SAR 248/193 M2a ハイクラスパック"
+    }
+   ]
+  },
+  {
+   "id": "catalog-91354588d9b7107b13649192",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z749219712",
+     "sold_at": "2026-12-17",
+     "checked_at": "2026-12-18",
+     "price_jpy": 6500,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: 【PSA10】チラチーノex SAR 117/083 ポケモンカードゲーム"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/w1255891018",
+     "sold_at": "2026-12-13",
+     "checked_at": "2026-12-18",
+     "price_jpy": 6500,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカード　チラチーノex 117/083 SAR PSA10 　 PSA鑑定品"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z742564088",
+     "sold_at": "2026-12-12",
+     "checked_at": "2026-12-18",
+     "price_jpy": 6999,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: 【PSA10】チラチーノex SAR 117/083 ポケモンカードゲーム"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z743275510",
+     "sold_at": "2026-12-09",
+     "checked_at": "2026-12-18",
+     "price_jpy": 6500,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: PSA10 チラチーノex SAR 117/083 ポケモンカードゲーム"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z722575960",
+     "sold_at": "2026-12-06",
+     "checked_at": "2026-12-18",
+     "price_jpy": 7300,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: PSA10 チラチーノex SAR 117/083 ポケモンカードゲーム"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z672037816",
+     "sold_at": "2026-12-06",
+     "checked_at": "2026-12-18",
+     "price_jpy": 6800,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: PSA10 チラチーノex SAR 117/083 ポケモンカード"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z727020298",
+     "sold_at": "2026-12-06",
+     "checked_at": "2026-12-18",
+     "price_jpy": 6666,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: 【PSA10】チラチーノex SAR 117/083 ポケモンカードゲーム"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z739545178",
+     "sold_at": "2026-12-05",
+     "checked_at": "2026-12-18",
+     "price_jpy": 6500,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: PSA10 チラチーノex SAR 117/083 ポケモンカードゲーム"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z738847000",
+     "sold_at": "2026-12-04",
+     "checked_at": "2026-12-18",
+     "price_jpy": 6350,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: PSA10 チラチーノex SAR 117/083 ポケモンカードゲーム"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z732408986",
+     "sold_at": "2026-11-30",
+     "checked_at": "2026-12-18",
+     "price_jpy": 6600,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: PSA10 チラチーノex SAR 117/083 ポケモンカードゲーム"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z749208762",
+     "sold_at": "2026-12-16",
+     "checked_at": "2026-12-18",
+     "price_jpy": 2200,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカード チラチーノex SAR 117/083"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z748267672",
+     "sold_at": "2026-12-16",
+     "checked_at": "2026-12-18",
+     "price_jpy": 2900,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカード チラチーノex SAR 117/083"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/q1244539600",
+     "sold_at": "2026-12-15",
+     "checked_at": "2026-12-18",
+     "price_jpy": 2420,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: チラチーノex(117/083) SAR ポケモンカードゲーム"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z687405872",
+     "sold_at": "2026-12-15",
+     "checked_at": "2026-12-18",
+     "price_jpy": 2500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカード チラチーノex SAR 117/083"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z705465046",
+     "sold_at": "2026-12-14",
+     "checked_at": "2026-12-18",
+     "price_jpy": 2500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: ポケモンカード チラチーノex SAR 117/083 M4"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/l1247564967",
+     "sold_at": "2026-12-13",
+     "checked_at": "2026-12-18",
+     "price_jpy": 2420,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-18取得",
+     "note": "出品タイトル: チラチーノex(117/083) SAR ポケモンカードゲーム"
+    }
+   ]
+  }
+ ]
+}

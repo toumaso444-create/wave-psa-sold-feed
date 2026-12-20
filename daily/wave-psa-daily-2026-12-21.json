@@ -3,7 +3,7 @@
  "currency": "JPY",
  "update_mode": "observations",
  "generated_at": "2026-12-21",
- "generated_by": "Claude 毎日収集",
+ "generated_by": "Claude 毎日収集 / ChatGPT 追記",
  "cards": [
   {
    "id": "psa-market-20261129-yugioh-304-054",
@@ -2450,6 +2450,169 @@
      "verified": true,
      "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
      "note": "出品タイトル: ★ ワンピース ★ ハンニャバル EB01-021 L リーダーパラレル リーパラ"
+    }
+   ]
+  },
+  {
+   "id": "catalog-73c7c90f9b9d671a868c9397",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z721410228",
+     "sold_at": "2026-12-19",
+     "checked_at": "2026-12-21",
+     "price_jpy": 2580,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "業火の魔神エクゾディア / YAC1-JP001 / プリズマティックシークレットレア / オーバーフレーム"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z722260750",
+     "sold_at": "2026-12-15",
+     "checked_at": "2026-12-21",
+     "price_jpy": 2045,
+     "grade": "raw",
+     "condition": "未使用",
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "業火の魔神エクゾディア / YAC1-JP001 / プリズマティックシークレットレア / 日版・未使用"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z709079340",
+     "sold_at": "2026-11-29",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1500,
+     "grade": "raw",
+     "condition": "未使用",
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "業火の魔神エクゾディア / YAC1-JP001 / プリズマティックシークレットレア / 未使用"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z726421256",
+     "sold_at": "2026-11-26",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1490,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "業火の魔神エクゾディア / YAC1-JP001 / プリズマティックシークレットレア / オーバーフレーム"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z732112544",
+     "sold_at": "2026-11-26",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "業火の魔神エクゾディア / YAC1-JP001 / プリズマティックシークレットレア"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z730726948",
+     "sold_at": "2026-11-24",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "業火の魔神エクゾディア / YAC1-JP001 / プリズマティックシークレットレア"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z692428442",
+     "sold_at": "2026-11-22",
+     "checked_at": "2026-12-21",
+     "price_jpy": 3290,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "業火の魔神エクゾディア / YAC1-JP001 / プリズマティックシークレットレア / オーバーフレーム"
+    }
+   ]
+  },
+  {
+   "id": "catalog-773a815e993410b6dee03f96",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z720983482",
+     "sold_at": "2026-12-12",
+     "checked_at": "2026-12-21",
+     "price_jpy": 32000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "ブラック・マジシャン・ガール / LPST-JP002 / プリズマティックシークレットレア"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/l1253360748",
+     "sold_at": "2026-11-29",
+     "checked_at": "2026-12-21",
+     "price_jpy": 25000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "ブラック・マジシャン・ガール / LPST-JP002 / プリズマティックシークレットレア"
+    }
+   ]
+  },
+  {
+   "id": "rush-5th1-jp001-orr-black",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z748656452",
+     "sold_at": "2026-12-19",
+     "checked_at": "2026-12-21",
+     "price_jpy": 39000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "永劫の神導龍 / RD/5TH1-JP001 / オーバーラッシュレア仕様(PREMIUM BLACK Ver.) / 個別ページでPSA10・プレミアムブラックを確認"
+    }
+   ]
+  },
+  {
+   "id": "rush-5th1-jp001-ppur",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/d1256361228",
+     "sold_at": "2026-12-18",
+     "checked_at": "2026-12-21",
+     "price_jpy": 600,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "永劫の神導龍 / RD/5TH1-JP001 / パラレル仕様ウルトラレア / 出品タイトルに型番とウルトラパラレル明記"
     }
    ]
   }

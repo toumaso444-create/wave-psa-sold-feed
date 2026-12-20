@@ -2597,24 +2597,6 @@
      "note": "永劫の神導龍 / RD/5TH1-JP001 / オーバーラッシュレア仕様(PREMIUM BLACK Ver.) / 個別ページでPSA10・プレミアムブラックを確認"
     }
    ]
-  },
-  {
-   "id": "rush-5th1-jp001-ppur",
-   "observations": [
-    {
-     "type": "sold",
-     "market": "Yahoo!オークション",
-     "url": "https://auctions.yahoo.co.jp/jp/auction/d1256361228",
-     "sold_at": "2026-12-18",
-     "checked_at": "2026-12-21",
-     "price_jpy": 600,
-     "grade": "raw",
-     "condition": null,
-     "verified": true,
-     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
-     "note": "永劫の神導龍 / RD/5TH1-JP001 / パラレル仕様ウルトラレア / 出品タイトルに型番とウルトラパラレル明記"
-    }
-   ]
   }
  ]
 }

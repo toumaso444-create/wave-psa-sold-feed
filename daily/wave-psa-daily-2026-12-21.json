@@ -2595,6 +2595,17 @@
           "verified": true,
           "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
           "note": "永劫の神導龍 / RD/5TH1-JP001 / オーバーラッシュレア仕様(PREMIUM BLACK Ver.) / 個別ページでPSA10・プレミアムブラックを確認"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "price_jpy": 105000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z632020870",
+          "checked_at": "2026-12-21T11:27:32+00:00",
+          "sold_at": "2026-06-28",
+          "verified": true,
+          "note": "PSA10、カード番号、レア度、単品、個別ページの購入日時および成約価格を照合。30日超のため履歴用。"
         }
       ]
     },
@@ -11178,6 +11189,22 @@
           "sold_at": "2026-08-09",
           "verified": true,
           "condition": "未使用"
+        }
+      ]
+    },
+    {
+      "id": "rush-orp3-jp001-orr",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "price_jpy": 122000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z645490762",
+          "checked_at": "2026-12-21T11:27:32+00:00",
+          "sold_at": "2026-07-17",
+          "verified": true,
+          "note": "PSA10、カード番号、レア度、単品、個別ページの購入日時および成約価格を照合。30日超のため履歴用。"
         }
       ]
     }

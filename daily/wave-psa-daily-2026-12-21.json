@@ -2,7 +2,7 @@
   "schema_version": 4,
   "currency": "JPY",
   "update_mode": "observations",
-  "generated_at": "2026-12-21T21:28:51+09:00",
+  "generated_at": "2026-12-21T21:58:05+09:00",
   "generated_by": "Claude 毎日収集 / ChatGPT 追記",
   "cards": [
     {
@@ -2663,6 +2663,19 @@
           "verified": true,
           "source": "Yahoo!オークション（個別ページと落札相場を照合）",
           "note": "公式照合: EX05BT/KMY-3-021 SR★★★ 竈門 禰󠄀豆子"
+        },
+        {
+          "market": "Yahoo!オークション",
+          "grade": "PSA10",
+          "type": "sold",
+          "price_jpy": 261000,
+          "url": "https://auctions.yahoo.co.jp/jp/auction/g1237779425",
+          "sold_at": "2026-07-27",
+          "checked_at": "2026-12-21T12:52:55+00:00",
+          "verified": true,
+          "condition": "PSA10",
+          "source": "Yahoo!オークションの個別ページで、PSA10単品の取引成立・金額・日付を確認。",
+          "note": "日本語版ユニオンアリーナ。EX05BT/KMY-3-021・SR★★★・パラレル2。直近30日より前の履歴。"
         }
       ]
     },
@@ -3011,6 +3024,19 @@
           "verified": true,
           "source": "Yahoo!オークション（個別ページと落札相場を照合）",
           "note": "公式照合: UA23BT/AOT-1-092 SR★★★ エレン・イェーガー"
+        },
+        {
+          "market": "Yahoo!オークション",
+          "grade": "PSA10",
+          "type": "sold",
+          "price_jpy": 250000,
+          "url": "https://auctions.yahoo.co.jp/jp/auction/u1222023205",
+          "sold_at": "2026-08-09",
+          "checked_at": "2026-12-21T12:52:55+00:00",
+          "verified": true,
+          "condition": "PSA10",
+          "source": "Yahoo!オークションの個別ページで、PSA10単品の取引成立・金額・日付を確認。",
+          "note": "日本語版ユニオンアリーナ。UA23BT/AOT-1-092・SR★★★・パラレル2。直近30日より前の履歴。"
         }
       ]
     },
@@ -3047,6 +3073,19 @@
           "verified": true,
           "source": "Yahoo!オークション（個別ページと落札相場を照合）",
           "note": "公式照合: UA32BT/SNF-1-043 R★ アーサー・ペンシルゴン"
+        },
+        {
+          "market": "Yahoo!オークション",
+          "grade": "PSA10",
+          "type": "sold",
+          "price_jpy": 30000,
+          "url": "https://auctions.yahoo.co.jp/jp/auction/k1195310449",
+          "sold_at": "2026-10-29",
+          "checked_at": "2026-12-21T12:52:55+00:00",
+          "verified": true,
+          "condition": "PSA10",
+          "source": "Yahoo!オークションの個別ページで、PSA10単品の取引成立・金額・日付を確認。",
+          "note": "日本語版ユニオンアリーナ。UA32BT/SNF-1-043・R★・パラレル1。直近30日より前の履歴。"
         }
       ]
     },
@@ -3109,6 +3148,19 @@
           "verified": true,
           "source": "Yahoo!オークション（個別ページと落札相場を照合）",
           "note": "公式照合: UA40BT/REZ-1-050 R★ レム"
+        },
+        {
+          "market": "Yahoo!オークション",
+          "grade": "PSA10",
+          "type": "sold",
+          "price_jpy": 25500,
+          "url": "https://auctions.yahoo.co.jp/jp/auction/f1254116033",
+          "sold_at": "2026-12-01",
+          "checked_at": "2026-12-21T12:52:55+00:00",
+          "verified": true,
+          "condition": "PSA10",
+          "source": "Yahoo!オークションの個別ページで、PSA10単品の取引成立・金額・日付を確認。",
+          "note": "日本語版ユニオンアリーナ。UA40BT/REZ-1-050・R★・パラレル1。"
         }
       ]
     },
@@ -3145,6 +3197,19 @@
           "verified": true,
           "source": "Yahoo!オークション（個別ページと落札相場を照合）",
           "note": "公式照合: UA44BT/EVA-1-013 SR★★ 式波・アスカ・ラングレー"
+        },
+        {
+          "market": "Yahoo!オークション",
+          "grade": "PSA10",
+          "type": "sold",
+          "price_jpy": 127010,
+          "url": "https://auctions.yahoo.co.jp/jp/auction/m1252755250",
+          "sold_at": "2026-11-22",
+          "checked_at": "2026-12-21T12:58:04+00:00",
+          "verified": true,
+          "condition": "PSA10",
+          "source": "Yahoo!オークションの個別ページで、PSA10単品の取引成立・金額・日付を確認。",
+          "note": "日本語版ユニオンアリーナ。UA44BT/EVA-1-013・SR★★・パラレル1。"
         }
       ]
     },
@@ -6164,6 +6229,19 @@
           "verified": true,
           "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
           "note": "出品タイトル: ユニオンアリーナ カグラバチ 六平千鉱 淵天 パラレル UA46BT/KGR-1-059 psa10"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "price_jpy": 42000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z713916968",
+          "sold_at": "2026-11-07",
+          "checked_at": "2026-12-21T21:58:05+09:00",
+          "verified": true,
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式の終了履歴にある個別取引の行で、成立日・価格・PSA10単品を確認。個別ページは未照合。",
+          "note": "日本語版ユニオンアリーナ。UA46BT/KGR-1-059・R★・パラレル1。直近30日より前の履歴。"
         }
       ]
     },
@@ -12613,6 +12691,415 @@
           "verified": true,
           "source": "Yahoo!オークション公式の終了履歴（当該取引の行）で確認。個別ページは未照合。",
           "note": "日本語版遊戯王OCG・PSA10単品。型番とレア度を照合。"
+        }
+      ]
+    },
+    {
+      "id": "ua-uapr-mgs-1-083-p1",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "price_jpy": 25000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z744373496",
+          "sold_at": "2026-12-14",
+          "checked_at": "2026-12-21T12:58:04+00:00",
+          "verified": true,
+          "condition": "PSA10",
+          "source": "Yahoo!フリマの個別ページで、PSA10単品の取引成立・金額・日付を確認。",
+          "note": "日本語版ユニオンアリーナ。UAPR/MGS-1-083・UR・パラレル1。"
+        }
+      ]
+    },
+    {
+      "id": "ua-uapr-mha-1-060-p1",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "price_jpy": 36000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z712821846",
+          "sold_at": "2026-12-12",
+          "checked_at": "2026-12-21T12:52:55+00:00",
+          "verified": true,
+          "condition": "PSA10",
+          "source": "Yahoo!フリマの個別ページで、PSA10単品の取引成立・金額・日付を確認。",
+          "note": "日本語版ユニオンアリーナ。UAPR/MHA-1-060・UR・パラレル1。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "price_jpy": 37000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z711878624",
+          "sold_at": "2026-10-27",
+          "checked_at": "2026-12-21T21:58:05+09:00",
+          "verified": true,
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式の終了履歴にある個別取引の行で、成立日・価格・PSA10単品を確認。個別ページは未照合。",
+          "note": "日本語版ユニオンアリーナ。UAPR/MHA-1-060・UR・パラレル1。直近30日より前の履歴。"
+        }
+      ]
+    },
+    {
+      "id": "ua-uapr-fma-1-012-p1",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "price_jpy": 40000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z736783850",
+          "sold_at": "2026-12-07",
+          "checked_at": "2026-12-21T21:58:05+09:00",
+          "verified": true,
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式の終了履歴にある個別取引の行で、成立日・価格・PSA10単品を確認。個別ページは未照合。",
+          "note": "日本語版ユニオンアリーナ。UAPR/FMA-1-012・UR・パラレル1。"
+        }
+      ]
+    },
+    {
+      "id": "ua-ua46bt-kgr-1-015-p2",
+      "observations": [
+        {
+          "market": "Yahoo!オークション",
+          "grade": "PSA10",
+          "type": "sold",
+          "price_jpy": 202000,
+          "url": "https://auctions.yahoo.co.jp/jp/auction/r1254207231",
+          "sold_at": "2026-12-06",
+          "checked_at": "2026-12-21T12:52:55+00:00",
+          "verified": true,
+          "condition": "PSA10",
+          "source": "Yahoo!オークションの個別ページで、PSA10単品の取引成立・金額・日付を確認。",
+          "note": "日本語版ユニオンアリーナ。UA46BT/KGR-1-015・SR★★・パラレル2。"
+        }
+      ]
+    },
+    {
+      "id": "ua-uapr-rez-1-090-p1",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "price_jpy": 52000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z736865224",
+          "sold_at": "2026-12-05",
+          "checked_at": "2026-12-21T12:52:55+00:00",
+          "verified": true,
+          "condition": "PSA10",
+          "source": "Yahoo!フリマの個別ページで、PSA10単品の取引成立・金額・日付を確認。",
+          "note": "日本語版ユニオンアリーナ。UAPR/REZ-1-090・UR・パラレル1。"
+        }
+      ]
+    },
+    {
+      "id": "ua-ua36bt-mcr-1-010-p1",
+      "observations": [
+        {
+          "market": "Yahoo!オークション",
+          "grade": "PSA10",
+          "type": "sold",
+          "price_jpy": 5500,
+          "url": "https://auctions.yahoo.co.jp/jp/auction/k1254118171",
+          "sold_at": "2026-12-03",
+          "checked_at": "2026-12-21T12:52:55+00:00",
+          "verified": true,
+          "condition": "PSA10",
+          "source": "Yahoo!オークションの個別ページで、PSA10単品の取引成立・金額・日付を確認。",
+          "note": "日本語版ユニオンアリーナ。UA36BT/MCR-1-010・R★・パラレル1。"
+        }
+      ]
+    },
+    {
+      "id": "ua-ua36bt-mcr-1-011-p1",
+      "observations": [
+        {
+          "market": "Yahoo!オークション",
+          "grade": "PSA10",
+          "type": "sold",
+          "price_jpy": 5350,
+          "url": "https://auctions.yahoo.co.jp/jp/auction/v1254122811",
+          "sold_at": "2026-12-02",
+          "checked_at": "2026-12-21T12:52:55+00:00",
+          "verified": true,
+          "condition": "PSA10",
+          "source": "Yahoo!オークションの個別ページで、PSA10単品の取引成立・金額・日付を確認。",
+          "note": "日本語版ユニオンアリーナ。UA36BT/MCR-1-011・SR★・パラレル1。"
+        }
+      ]
+    },
+    {
+      "id": "ua-uapr-yyh-1-038-p1",
+      "observations": [
+        {
+          "market": "Yahoo!オークション",
+          "grade": "PSA10",
+          "type": "sold",
+          "price_jpy": 50000,
+          "url": "https://auctions.yahoo.co.jp/jp/auction/u1144224833",
+          "sold_at": "2026-12-01",
+          "checked_at": "2026-12-21T12:52:55+00:00",
+          "verified": true,
+          "condition": "PSA10",
+          "source": "Yahoo!オークションの個別ページで、PSA10単品の取引成立・金額・日付を確認。",
+          "note": "日本語版ユニオンアリーナ。UAPR/YYH-1-038・UR・パラレル1。"
+        }
+      ]
+    },
+    {
+      "id": "ua-uapr-aot-2-008-p1",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "price_jpy": 39980,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z709038010",
+          "sold_at": "2026-12-01",
+          "checked_at": "2026-12-21T21:58:05+09:00",
+          "verified": true,
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式の終了履歴にある個別取引の行で、成立日・価格・PSA10単品を確認。個別ページは未照合。",
+          "note": "日本語版ユニオンアリーナ。UAPR/AOT-2-008・UR・パラレル1。"
+        }
+      ]
+    },
+    {
+      "id": "ua-uapr-cgh-1-017-p1",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "price_jpy": 49800,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z724245044",
+          "sold_at": "2026-11-28",
+          "checked_at": "2026-12-21T21:58:05+09:00",
+          "verified": true,
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式の終了履歴にある個別取引の行で、成立日・価格・PSA10単品を確認。個別ページは未照合。",
+          "note": "日本語版ユニオンアリーナ。UAPR/CGH-1-017・UR・パラレル1。"
+        }
+      ]
+    },
+    {
+      "id": "ua-ua53bt-csm-1-030-p1",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "price_jpy": 240000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z703486426",
+          "sold_at": "2026-11-25",
+          "checked_at": "2026-12-21T21:58:05+09:00",
+          "verified": true,
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式の終了履歴にある個別取引の行で、成立日・価格・PSA10単品を確認。個別ページは未照合。",
+          "note": "日本語版ユニオンアリーナ。UA53BT/CSM-1-030・R★★・パラレル1。"
+        }
+      ]
+    },
+    {
+      "id": "ua-uapr-gnt-1-089-p1",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "price_jpy": 28000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z711879710",
+          "sold_at": "2026-11-14",
+          "checked_at": "2026-12-21T21:58:05+09:00",
+          "verified": true,
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式の終了履歴にある個別取引の行で、成立日・価格・PSA10単品を確認。個別ページは未照合。",
+          "note": "日本語版ユニオンアリーナ。UAPR/GNT-1-089・UR・パラレル1。直近30日より前の履歴。"
+        }
+      ]
+    },
+    {
+      "id": "ua-ua46bt-kgr-1-014-p1",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "price_jpy": 45000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z717477786",
+          "sold_at": "2026-11-10",
+          "checked_at": "2026-12-21T21:58:05+09:00",
+          "verified": true,
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式の終了履歴にある個別取引の行で、成立日・価格・PSA10単品を確認。個別ページは未照合。",
+          "note": "日本語版ユニオンアリーナ。UA46BT/KGR-1-014・R★・パラレル1。直近30日より前の履歴。"
+        }
+      ]
+    },
+    {
+      "id": "ua-uapr-nik-1-011-p1",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "price_jpy": 39800,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z711877292",
+          "sold_at": "2026-10-28",
+          "checked_at": "2026-12-21T21:58:05+09:00",
+          "verified": true,
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式の終了履歴にある個別取引の行で、成立日・価格・PSA10単品を確認。個別ページは未照合。",
+          "note": "日本語版ユニオンアリーナ。UAPR/NIK-1-011・UR・パラレル1。直近30日より前の履歴。"
+        }
+      ]
+    },
+    {
+      "id": "ua-pc02bt-nik-2-003-p1",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "price_jpy": 44444,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z684084708",
+          "sold_at": "2026-10-01",
+          "checked_at": "2026-12-21T21:58:05+09:00",
+          "verified": true,
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式の終了履歴にある個別取引の行で、成立日・価格・PSA10単品を確認。個別ページは未照合。",
+          "note": "日本語版ユニオンアリーナ。PC02BT/NIK-2-003・PcSR★★・パラレル1。直近30日より前の履歴。"
+        }
+      ]
+    },
+    {
+      "id": "ua-pc02bt-nik-2-015-p1",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "price_jpy": 88888,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z676268286",
+          "sold_at": "2026-09-11",
+          "checked_at": "2026-12-21T21:58:05+09:00",
+          "verified": true,
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式の終了履歴にある個別取引の行で、成立日・価格・PSA10単品を確認。個別ページは未照合。",
+          "note": "日本語版ユニオンアリーナ。PC02BT/NIK-2-015・PcSR★★・パラレル1。直近30日より前の履歴。"
+        }
+      ]
+    },
+    {
+      "id": "ua-ua53bt-csm-1-046-p1",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "price_jpy": 41000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z672729658",
+          "sold_at": "2026-09-04",
+          "checked_at": "2026-12-21T21:58:05+09:00",
+          "verified": true,
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式の終了履歴にある個別取引の行で、成立日・価格・PSA10単品を確認。個別ページは未照合。",
+          "note": "日本語版ユニオンアリーナ。UA53BT/CSM-1-046・R★★・パラレル1。直近30日より前の履歴。"
+        }
+      ]
+    },
+    {
+      "id": "ua-ua45bt-tlr-1-030-p1",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "price_jpy": 24000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z654354126",
+          "sold_at": "2026-09-01",
+          "checked_at": "2026-12-21T21:58:05+09:00",
+          "verified": true,
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式の終了履歴にある個別取引の行で、成立日・価格・PSA10単品を確認。個別ページは未照合。",
+          "note": "日本語版ユニオンアリーナ。UA45BT/TLR-1-030・SR★・パラレル1。直近30日より前の履歴。"
+        }
+      ]
+    },
+    {
+      "id": "ua-ua04nc-blc-3-002",
+      "observations": [
+        {
+          "market": "Yahoo!オークション",
+          "grade": "PSA10",
+          "type": "sold",
+          "price_jpy": 30000,
+          "url": "https://auctions.yahoo.co.jp/jp/auction/e1206421733",
+          "sold_at": "2026-08-18",
+          "checked_at": "2026-12-21T12:52:55+00:00",
+          "verified": true,
+          "condition": "PSA10",
+          "source": "Yahoo!オークションの個別ページで、PSA10単品の取引成立・金額・日付を確認。",
+          "note": "日本語版ユニオンアリーナ。UA04NC/BLC-3-002・SP。直近30日より前の履歴。"
+        }
+      ]
+    },
+    {
+      "id": "ua-uapr-hiq-1-088-p1",
+      "observations": [
+        {
+          "market": "Yahoo!オークション",
+          "grade": "PSA10",
+          "type": "sold",
+          "price_jpy": 50000,
+          "url": "https://auctions.yahoo.co.jp/jp/auction/f1179557183",
+          "sold_at": "2026-07-27",
+          "checked_at": "2026-12-21T21:58:05+09:00",
+          "verified": true,
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式の終了履歴にある個別取引の行で、成立日・価格・PSA10単品を確認。個別ページは未照合。",
+          "note": "日本語版ユニオンアリーナ。UAPR/HIQ-1-088・UR・パラレル1。直近30日より前の履歴。"
+        }
+      ]
+    },
+    {
+      "id": "ua-uapr-tsk-1-091-p1",
+      "observations": [
+        {
+          "market": "Yahoo!オークション",
+          "grade": "PSA10",
+          "type": "sold",
+          "price_jpy": 50000,
+          "url": "https://auctions.yahoo.co.jp/jp/auction/x1135623812",
+          "sold_at": "2026-07-26",
+          "checked_at": "2026-12-21T21:58:05+09:00",
+          "verified": true,
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式の終了履歴にある個別取引の行で、成立日・価格・PSA10単品を確認。個別ページは未照合。",
+          "note": "日本語版ユニオンアリーナ。UAPR/TSK-1-091・UR・パラレル1。直近30日より前の履歴。"
+        }
+      ]
+    },
+    {
+      "id": "ua-uapr-kgr-1-060-p1",
+      "observations": [
+        {
+          "market": "Yahoo!オークション",
+          "grade": "PSA10",
+          "type": "sold",
+          "price_jpy": 398000,
+          "url": "https://auctions.yahoo.co.jp/jp/auction/p1236390294",
+          "sold_at": "2026-07-14",
+          "checked_at": "2026-12-21T21:58:05+09:00",
+          "verified": true,
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式の終了履歴にある個別取引の行で、成立日・価格・PSA10単品を確認。個別ページは未照合。",
+          "note": "日本語版ユニオンアリーナ。UAPR/KGR-1-060・UR・パラレル1。直近30日より前の履歴。"
         }
       ]
     }

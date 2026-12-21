@@ -2649,6 +2649,84 @@
      "verified": true,
      "source": "Yahoo!オークション（個別ページと落札相場を照合）",
      "note": "商品説明を確認済み"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z750203474",
+     "sold_at": "2026-12-20",
+     "checked_at": "2026-12-21",
+     "price_jpy": 12500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 忍野忍 SR★★ パラレル 美品　EX18BT/MGS-2-042 物語シリーズ　サインカード"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/u1255839720",
+     "sold_at": "2026-12-13",
+     "checked_at": "2026-12-21",
+     "price_jpy": 13500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: 新品未使用 ユニオンアリーナ ユニアリ 物語シリーズ Vol.2 忍野忍 SR★★ 星2 パラレル サイン EX18BT/MGS-2-042"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z742791254",
+     "sold_at": "2026-12-11",
+     "checked_at": "2026-12-21",
+     "price_jpy": 11666,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 忍野忍 SR★★ パラレル EX18BT/MGS-2-042 物語シリーズ"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z742933882",
+     "sold_at": "2026-12-09",
+     "checked_at": "2026-12-21",
+     "price_jpy": 11000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 忍野忍 SR★★ パラレル EX18BT/MGS-2-042 物語シリーズ 星2"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z739164918",
+     "sold_at": "2026-12-07",
+     "checked_at": "2026-12-21",
+     "price_jpy": 12000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 忍野忍 SR★★ パラレル EX18BT/MGS-2-042 物語シリーズ"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/l1254016106",
+     "sold_at": "2026-12-02",
+     "checked_at": "2026-12-21",
+     "price_jpy": 14850,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: 忍野 忍 SR★★(星2パラレル) EX18BT/MGS-2-042 ユニオンアリーナ 〈物語〉シリーズ Vol.2"
     }
    ]
   },
@@ -2937,6 +3015,32 @@
      "verified": true,
      "source": "Yahoo!オークション（個別ページと落札相場を照合）",
      "note": "公式照合: UA40BT/REZ-1-025 R★ エミリア"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/q1255146485",
+     "sold_at": "2026-12-12",
+     "checked_at": "2026-12-21",
+     "price_jpy": 4000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ エミリア PSA10 星1 パラレル UA40BT 025 Re ゼロから始める異世界生活 リゼロ"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/r1254128758",
+     "sold_at": "2026-12-04",
+     "checked_at": "2026-12-21",
+     "price_jpy": 4300,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ エミリア 星1 R パラレル PSA10 Re ゼロから始める異世界生活 REZ-1-025"
     }
    ]
   },
@@ -3264,6 +3368,71 @@
      "verified": true,
      "source": "Yahoo!オークション（個別ページと落札相場を照合）",
      "note": "商品説明を確認済み"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z752068744",
+     "sold_at": "2026-12-20",
+     "checked_at": "2026-12-21",
+     "price_jpy": 25500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 神田ユウ SR★★ パラレル UA58BT/DGM-1-015 D.Gray-man 星2"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z751357208",
+     "sold_at": "2026-12-19",
+     "checked_at": "2026-12-21",
+     "price_jpy": 26000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 神田ユウ SR★★ パラレル UA58BT/DGM-1-015 D.Gray-man 星2"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z733423234",
+     "sold_at": "2026-12-18",
+     "checked_at": "2026-12-21",
+     "price_jpy": 27000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ D.Gray-man 神田ユウ SR★★　星2 UA5BT/DGM-1-015"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z737619548",
+     "sold_at": "2026-12-02",
+     "checked_at": "2026-12-21",
+     "price_jpy": 32000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 神田ユウ SR★★ パラレル UA58BT/DGM-1-015 D.Gray-man 星2"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z735667432",
+     "sold_at": "2026-11-30",
+     "checked_at": "2026-12-21",
+     "price_jpy": 39800,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: 神田ユウ SR★★ パラレル UA58BT/DGM-1-015 D.Gray-man ユニオンアリーナ"
     }
    ]
   },
@@ -3354,6 +3523,32 @@
      "verified": true,
      "source": "Yahoo!フリマ（個別ページと落札相場を照合）",
      "note": "商品説明を確認済み"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z747782808",
+     "sold_at": "2026-12-16",
+     "checked_at": "2026-12-21",
+     "price_jpy": 24000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 ミホノブルボン SR★★ パラレル サイン UA59BT/UPD-1-022"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/w1255837800",
+     "sold_at": "2026-12-13",
+     "checked_at": "2026-12-21",
+     "price_jpy": 29150,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ミホノブルボン　SR★★(星2パラレル)　UA59BT/UPD-1-022　 ユニオンアリーナ ウマ娘 プリティーダービー"
     }
    ]
   },
@@ -3372,6 +3567,32 @@
      "verified": true,
      "source": "Yahoo!オークション（個別ページと落札相場を照合）",
      "note": "商品説明を確認済み"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z746669204",
+     "sold_at": "2026-12-13",
+     "checked_at": "2026-12-21",
+     "price_jpy": 32500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 ライスシャワー SR★★ パラレル サイン UA59BT/UPD-1-027"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/g1255881189",
+     "sold_at": "2026-12-12",
+     "checked_at": "2026-12-21",
+     "price_jpy": 27000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 ライスシャワー SR★★ パラレル UA59BT/UPD-1-027"
     }
    ]
   },
@@ -3390,6 +3611,19 @@
      "verified": true,
      "source": "Yahoo!オークション（個別ページと落札相場を照合）",
      "note": "公式照合: UAPR/KMY-P-002 PR 猗窩座"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/b1222204606",
+     "sold_at": "2026-12-07",
+     "checked_at": "2026-12-21",
+     "price_jpy": 20000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ★ PSA10 UAPR/KMY-P-002 猗窩座 鬼滅の刃 無限城編 ユニチケ限定 プロモ ユニオンアリーナ ★ 鑑定品 美品 ★"
     }
    ]
   },
@@ -3408,6 +3642,2415 @@
      "verified": true,
      "source": "Yahoo!フリマ（個別ページと落札相場を照合）",
      "note": "公式照合: UAPR/SAO-1-101 SR アスナ"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua59bt-upd-1-081-p2",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z744966894",
+     "sold_at": "2026-12-18",
+     "checked_at": "2026-12-21",
+     "price_jpy": 55000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 サイレンススズカ UA59BT/UPD-1-081SR★★★"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z749078748",
+     "sold_at": "2026-12-18",
+     "checked_at": "2026-12-21",
+     "price_jpy": 54000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘　サイレンススズカ SR★★★ UA59BT/UPD-1-081 サイン"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z748367440",
+     "sold_at": "2026-12-15",
+     "checked_at": "2026-12-21",
+     "price_jpy": 45000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: [最安値] ユニオンアリーナ ウマ娘 サイレンススズカ SR パラレル サイン SR☆☆☆ UA59BT UPD-1-081"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua59bt-upd-1-085-p2",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z746930170",
+     "sold_at": "2026-12-17",
+     "checked_at": "2026-12-21",
+     "price_jpy": 50000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 スペシャルウィーク SR パラレル サイン入り UA59BT UPD-1-085"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua59bt-upd-1-035-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z745107652",
+     "sold_at": "2026-12-15",
+     "checked_at": "2026-12-21",
+     "price_jpy": 9280,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ゴールドシップ ウマ娘 プリティーダービー UA59BT/UPD-1-035 SR★★"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua59bt-upd-1-039-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/s1256214385",
+     "sold_at": "2026-12-16",
+     "checked_at": "2026-12-21",
+     "price_jpy": 24200,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: 1円～ ユニオンアリーナ ウマ娘 UA59BT/UPD-1-039 SR★★ トウカイテイオー"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua59bt-upd-1-073-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z747782086",
+     "sold_at": "2026-12-16",
+     "checked_at": "2026-12-21",
+     "price_jpy": 32000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 ウオッカ SR★★ パラレル サイン UA59BT/UPD-1-073"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua59bt-upd-1-006",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z747045366",
+     "sold_at": "2026-12-18",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1100,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 オグリキャップ SR UA59BT/UPD1-006"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z748779152",
+     "sold_at": "2026-12-16",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 オグリキャップ SR UA59BT/UPD1-006"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z748019158",
+     "sold_at": "2026-12-15",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 オグリキャップ SR UA59BT/UPD1-006"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/m1256368457",
+     "sold_at": "2026-12-15",
+     "checked_at": "2026-12-21",
+     "price_jpy": 870,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: 同梱可能「UNION ARENA ウマ娘 プリティーダービー オグリキャップ SR UA59BT/UPD-1-006」ユニオンアリーナ ユニアリ"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z746108518",
+     "sold_at": "2026-12-14",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1050,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 オグリキャップ SR UA59BT/UPD1-006"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z746882062",
+     "sold_at": "2026-12-13",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 オグリキャップ SR UA59BT/UPD1-006"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z746881980",
+     "sold_at": "2026-12-13",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1050,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 オグリキャップ SR UA59BT/UPD-1-006"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z746659904",
+     "sold_at": "2026-12-13",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1100,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 オグリキャップ SR UA59BT/UPD1-006"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z746772548",
+     "sold_at": "2026-12-13",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1100,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 オグリキャップ SR UA59BT/UPD1-006"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z746173674",
+     "sold_at": "2026-12-13",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1100,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 オグリキャップ SR UA59BT/UPD1-006"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua59bt-upd-1-017",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z746133094",
+     "sold_at": "2026-12-13",
+     "checked_at": "2026-12-21",
+     "price_jpy": 500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 ハルウララ SR UA59BT/UPD-1-017"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua59bt-upd-1-027",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z745169502",
+     "sold_at": "2026-12-12",
+     "checked_at": "2026-12-21",
+     "price_jpy": 600,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 ライスシャワー SR UA5BT/UPD-1-027"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua59bt-upd-1-035",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z744646468",
+     "sold_at": "2026-12-11",
+     "checked_at": "2026-12-21",
+     "price_jpy": 900,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 ゴールドシップ SR UA59BT/UPD-1-035"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua59bt-upd-1-039",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/l1256657264",
+     "sold_at": "2026-12-20",
+     "checked_at": "2026-12-21",
+     "price_jpy": 820,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: 【トウカイテイオー SR】 ユニオンアリーナ ウマ娘 プリティーダービー UA59BT/UPD-1-039"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z752530866",
+     "sold_at": "2026-12-20",
+     "checked_at": "2026-12-21",
+     "price_jpy": 850,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 トウカイテイオー SR UA59BT/UPD-1-039"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z750315210",
+     "sold_at": "2026-12-18",
+     "checked_at": "2026-12-21",
+     "price_jpy": 850,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: トウカイテイオー SR UA59BT/UPD-1-039 ユニオンアリーナ ウマ娘"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z747828538",
+     "sold_at": "2026-12-17",
+     "checked_at": "2026-12-21",
+     "price_jpy": 900,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 トウカイテイオー SR UA59BT/UPD-1-039"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z745985758",
+     "sold_at": "2026-12-16",
+     "checked_at": "2026-12-21",
+     "price_jpy": 880,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 トウカイテイオー SR UA59BT/UPD-1-039"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z748931290",
+     "sold_at": "2026-12-16",
+     "checked_at": "2026-12-21",
+     "price_jpy": 870,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 トウカイテイオー SR UA59BT/UPD-1-039"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z748589410",
+     "sold_at": "2026-12-16",
+     "checked_at": "2026-12-21",
+     "price_jpy": 800,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ トウカイテイオー SR UA59BT/UPD-1-039 ウマ娘"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z748022042",
+     "sold_at": "2026-12-15",
+     "checked_at": "2026-12-21",
+     "price_jpy": 800,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 トウカイテイオー SR UA59BT/UPD-1-039"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z747047460",
+     "sold_at": "2026-12-14",
+     "checked_at": "2026-12-21",
+     "price_jpy": 800,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 トウカイテイオー SR UA59BT/UPD-1-039"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua59bt-upd-1-048",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/e1256364344",
+     "sold_at": "2026-12-19",
+     "checked_at": "2026-12-21",
+     "price_jpy": 270,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: 同梱可能「UNION ARENA ウマ娘 プリティーダービー シンボリルドルフ SR UA59BT/UPD-1-048」ユニオンアリーナ ユニアリ"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z745629882",
+     "sold_at": "2026-12-17",
+     "checked_at": "2026-12-21",
+     "price_jpy": 400,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 シンボリルドルフ SR UA59BT/UPD 1-048"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua59bt-upd-1-060",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z746115722",
+     "sold_at": "2026-12-13",
+     "checked_at": "2026-12-21",
+     "price_jpy": 450,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 メジロマックイーン SR UA59BT/UPD1-060"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua59bt-upd-1-073",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z745242250",
+     "sold_at": "2026-12-20",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1100,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: 【ウマ娘】ウオッカ / SR [UPD-1-073]【ユニオンアリーナ】【UA59BT】"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z751570616",
+     "sold_at": "2026-12-19",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ウオッカ SR UA59BT/UPD-1-073 ユニオンアリーナ ウマ娘"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/h1256359430",
+     "sold_at": "2026-12-18",
+     "checked_at": "2026-12-21",
+     "price_jpy": 820,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: 同梱可能「UNION ARENA ウマ娘 プリティーダービー ウオッカ SR UA59BT/UPD-1-073」ユニオンアリーナ ユニアリ"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z750234640",
+     "sold_at": "2026-12-18",
+     "checked_at": "2026-12-21",
+     "price_jpy": 900,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ウオッカ SR UA59BT/UPD-1-073 ユニオンアリーナ ウマ娘"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z749784696",
+     "sold_at": "2026-12-17",
+     "checked_at": "2026-12-21",
+     "price_jpy": 950,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 ウオッカ SR UA59BT/UPD-1-073"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z746165248",
+     "sold_at": "2026-12-17",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 ウオッカ SR UA59BT/UPD-1-073"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z745912628",
+     "sold_at": "2026-12-17",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 ウオッカ SR UA59BT/UPD-1-073"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z747340544",
+     "sold_at": "2026-12-16",
+     "checked_at": "2026-12-21",
+     "price_jpy": 990,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 ウオッカ SR UA59BT/UPD-1-073"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z749011590",
+     "sold_at": "2026-12-16",
+     "checked_at": "2026-12-21",
+     "price_jpy": 950,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 ウオッカ SR UA59BT/UPD-1-073"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z745371396",
+     "sold_at": "2026-12-15",
+     "checked_at": "2026-12-21",
+     "price_jpy": 800,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 ウオッカ SR UA59BT/UPD-1-073"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua59bt-upd-1-081",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z747309602",
+     "sold_at": "2026-12-17",
+     "checked_at": "2026-12-21",
+     "price_jpy": 480,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 サイレンススズカ SR UA59BT/UPD 1-081"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z745626436",
+     "sold_at": "2026-12-12",
+     "checked_at": "2026-12-21",
+     "price_jpy": 450,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 サイレンススズカ SR UA59BT/UPD 1-081"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z745214362",
+     "sold_at": "2026-12-12",
+     "checked_at": "2026-12-21",
+     "price_jpy": 500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 サイレンススズカ SR UA59BT/UPD 1-081"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua59bt-upd-1-085",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z748021444",
+     "sold_at": "2026-12-15",
+     "checked_at": "2026-12-21",
+     "price_jpy": 500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 スペシャルウィーク SR UA59BT/UPD-1-085"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z745214892",
+     "sold_at": "2026-12-12",
+     "checked_at": "2026-12-21",
+     "price_jpy": 500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 スペシャルウィーク SR UA59BT/UPD-1-085"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua59bt-upd-1-092",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z751453104",
+     "sold_at": "2026-12-19",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1050,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 ダイワスカーレット SR UA59BT/UPD 1-092"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z745888676",
+     "sold_at": "2026-12-18",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1090,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 ダイワスカーレット SR UA59BT/UPD 1-092"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z745996374",
+     "sold_at": "2026-12-18",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1010,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 ダイワスカーレット SR UA59BT/UPD 1-092"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z749865888",
+     "sold_at": "2026-12-18",
+     "checked_at": "2026-12-21",
+     "price_jpy": 950,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 ダイワスカーレット SR UA59BT/UPD 1-092"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z748874126",
+     "sold_at": "2026-12-17",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 ダイワスカーレット SR UA59BT/UPD 1-092"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/j1256165002",
+     "sold_at": "2026-12-16",
+     "checked_at": "2026-12-21",
+     "price_jpy": 610,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: 新品未使用 ユニオンアリーナ ウマ娘 ダイワスカーレット SR UA59BT/UPD-1-092 ユニアリ トレカ"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z748994754",
+     "sold_at": "2026-12-16",
+     "checked_at": "2026-12-21",
+     "price_jpy": 900,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 ダイワスカーレット SR UA59BT/UPD-1-092"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/n1256025865",
+     "sold_at": "2026-12-14",
+     "checked_at": "2026-12-21",
+     "price_jpy": 770,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: 同梱可能「UNION ARENA ウマ娘 プリティーダービー ダイワスカーレット SR UA59BT/UPD-1-092」ユニオンアリーナ ユニアリ"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z746205492",
+     "sold_at": "2026-12-14",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 ダイワスカーレット SR UA59BT/UPD 1-092"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z746330574",
+     "sold_at": "2026-12-13",
+     "checked_at": "2026-12-21",
+     "price_jpy": 880,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 ダイワスカーレット SR UA59BT/UPD 1-092"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua59bt-upd-1-010-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z746158664",
+     "sold_at": "2026-12-17",
+     "checked_at": "2026-12-21",
+     "price_jpy": 16000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 スーパークリーク パラレル サイン UA59BT/UPD 1-010"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z747580124",
+     "sold_at": "2026-12-15",
+     "checked_at": "2026-12-21",
+     "price_jpy": 16500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 スーパークリーク R★★ パラレル サイン　UA59BT/UPD-1-010"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z747221606",
+     "sold_at": "2026-12-15",
+     "checked_at": "2026-12-21",
+     "price_jpy": 15800,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 スーパークリーク R★★ パラレル サイン入り UA59BT/UPD-1-010 未使用品【即日発送】"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z746704486",
+     "sold_at": "2026-12-14",
+     "checked_at": "2026-12-21",
+     "price_jpy": 18100,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 スーパークリーク R★★ パラレル サイン入り UA59BT/UPD-1-010 即日発送"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z747124788",
+     "sold_at": "2026-12-14",
+     "checked_at": "2026-12-21",
+     "price_jpy": 18100,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 スーパークリーク R★★ パラレル サイン入り UA59BT/UPD-1-010 即日発送"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua59bt-upd-1-014-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z744223210",
+     "sold_at": "2026-12-11",
+     "checked_at": "2026-12-21",
+     "price_jpy": 20500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ タマモクロス R★★ パラレル サイン UA09BT/UPD 1-014"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua59bt-upd-1-021-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z747716650",
+     "sold_at": "2026-12-14",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 ミホノブルボン R★ パラレル UA59BT/UPD 1-021"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua59bt-upd-1-023-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z745216676",
+     "sold_at": "2026-12-20",
+     "checked_at": "2026-12-21",
+     "price_jpy": 899,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 ヤエノムテキ R パラレル UA05BT/UPD-1-023"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z746887862",
+     "sold_at": "2026-12-20",
+     "checked_at": "2026-12-21",
+     "price_jpy": 888,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 ヤエノムテキ UA59BT/UPD-1-023 R★ パラレル"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z746162786",
+     "sold_at": "2026-12-15",
+     "checked_at": "2026-12-21",
+     "price_jpy": 900,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 ヤエノムテキ UA59BT/UPD 1-023 R パラレル"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z745201296",
+     "sold_at": "2026-12-12",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1150,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 ヤエノムテキ UA59BT/UPD 1-023 Rパラレル"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua59bt-upd-1-038-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z744662030",
+     "sold_at": "2026-12-14",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1600,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 トウカイテイオー UA05BT/UPD-1-038 R パラレル"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z746712244",
+     "sold_at": "2026-12-14",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1600,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 トウカイテイオー R★ パラレル UA59BT/UPD-1-038"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/c1255841464",
+     "sold_at": "2026-12-13",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1210,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: トウカイテイオー R★ UA59BT/UPD-1-038　 ユニオンアリーナ 　ウマ娘 プリティーダービー"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua59bt-upd-1-053-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z747920540",
+     "sold_at": "2026-12-15",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ メジロアルダン Rパラレル UA59BT/UPD-1-053 ウマ娘"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z745741068",
+     "sold_at": "2026-12-15",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 メジロアルダン Rパラレル UA5BT/UPD-1-053"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z746898534",
+     "sold_at": "2026-12-14",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ メジロアルダン Rパラレル UA59BT/UPD-1-053 ウマ娘"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z746005754",
+     "sold_at": "2026-12-13",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1400,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 メジロアルダン Rパラレル UA5BT/UPD-1-053"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z745675162",
+     "sold_at": "2026-12-13",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1280,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ メジロアルダン R★ ウマ娘プリティーダービー　UA59BT/UPD-1-053 パラレル"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z744765658",
+     "sold_at": "2026-12-12",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1900,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ メジロアルダン Rパラレル　UA5BT/UPD-1-053 ウマ娘"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua59bt-upd-1-059-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z745160632",
+     "sold_at": "2026-12-16",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1400,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 メジロマックイーン UA5BT/UPD-1-059 R★"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/s1255847988",
+     "sold_at": "2026-12-13",
+     "checked_at": "2026-12-21",
+     "price_jpy": 811,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: メジロマックイーン R★ UA59BT/UPD-1-059　 ユニオンアリーナ 　ウマ娘 プリティーダービー"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z746171952",
+     "sold_at": "2026-12-13",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1200,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: R★ メジロマックイーン(パラレル) UA5BT/UPD-1-059 R"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z745164594",
+     "sold_at": "2026-12-12",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ メジロマックイーン パラレル UA59BT/UPD-1-059"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua59bt-upd-1-080-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z751425380",
+     "sold_at": "2026-12-20",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 サイレンススズカ パラレル UA59BT/UPD 1-080"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z749994566",
+     "sold_at": "2026-12-18",
+     "checked_at": "2026-12-21",
+     "price_jpy": 2100,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 サイレンススズカ R パラレル UA59BT/UPD 1-080"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z746160376",
+     "sold_at": "2026-12-16",
+     "checked_at": "2026-12-21",
+     "price_jpy": 2222,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 サイレンススズカ パラレル UA59BT/UPD 1-080"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z746857068",
+     "sold_at": "2026-12-15",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1250,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 サイレンススズカ パラレル UA59BT/UPD 1-080"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua59bt-upd-1-084-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z746173112",
+     "sold_at": "2026-12-20",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1580,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: R★ スペシャルウィーク(パラレル) UA59BT/UPD-1-084 ユニオンアリーナ ウマ娘 プリティーダービー"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua59st-upd-1-111-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z748481946",
+     "sold_at": "2026-12-18",
+     "checked_at": "2026-12-21",
+     "price_jpy": 800,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 ライスシャワー R★ UA59ST/UPD-1-111"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z747287858",
+     "sold_at": "2026-12-14",
+     "checked_at": "2026-12-21",
+     "price_jpy": 600,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ウマ娘 ライスシャワー R★ UA59ST/UPD-1-111"
+    }
+   ]
+  },
+  {
+   "id": "ua-ex18bt-mgs-2-005-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z751836818",
+     "sold_at": "2026-12-21",
+     "checked_at": "2026-12-21",
+     "price_jpy": 38000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 物語シリーズvol2 千石撫子 SR★★ パラレル サイン EX15BT/MGS-2-005　１枚"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z739820240",
+     "sold_at": "2026-12-08",
+     "checked_at": "2026-12-21",
+     "price_jpy": 39999,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 千石撫子 SR★★ パラレル サイン EX15BT/MGS-2-005"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z736718238",
+     "sold_at": "2026-12-01",
+     "checked_at": "2026-12-21",
+     "price_jpy": 39000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 千石撫子 SR★★ パラレル サイン EX15BT/MGS-2-005"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z734933734",
+     "sold_at": "2026-11-29",
+     "checked_at": "2026-12-21",
+     "price_jpy": 38999,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 千石撫子 SR★★パラレル サイン EX15BT/MGS-2-005"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z733177124",
+     "sold_at": "2026-11-27",
+     "checked_at": "2026-12-21",
+     "price_jpy": 38999,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 物語 千石撫子 SR★★ パラレル サイン EX15BT/MGS-2-005"
+    }
+   ]
+  },
+  {
+   "id": "ua-ex18bt-mgs-2-008-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z732952360",
+     "sold_at": "2026-11-29",
+     "checked_at": "2026-12-21",
+     "price_jpy": 14000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 阿良々木火憐 SR★★ パラレル EX1BT/MGS:2-008"
+    }
+   ]
+  },
+  {
+   "id": "ua-ex18bt-mgs-2-011-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/c1255812148",
+     "sold_at": "2026-12-13",
+     "checked_at": "2026-12-21",
+     "price_jpy": 12320,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: 1円～ ユニオンアリーナ 物語シリーズ EX18BT/MGS-2-011 SR パラレル 阿良々木 月火"
+    }
+   ]
+  },
+  {
+   "id": "ua-ex18bt-mgs-2-032-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z742086184",
+     "sold_at": "2026-12-12",
+     "checked_at": "2026-12-21",
+     "price_jpy": 12000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 老倉育 SR★★ パラレル 終物語 EX18BT/MGS-2-032"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z735122770",
+     "sold_at": "2026-12-08",
+     "checked_at": "2026-12-21",
+     "price_jpy": 13000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 老倉育 SR★★ パラレル 終物語 EX18BT/MGS-2-032"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z734850522",
+     "sold_at": "2026-11-29",
+     "checked_at": "2026-12-21",
+     "price_jpy": 14000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 老倉育 SR★★ パラレル 終物語 EX18BT/MGS-2-032 化物語"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z733908430",
+     "sold_at": "2026-11-29",
+     "checked_at": "2026-12-21",
+     "price_jpy": 18500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 老倉育 SR★★ パラレル 終物語 EX18BT/MGS-2-032"
+    }
+   ]
+  },
+  {
+   "id": "ua-ex18bt-mgs-2-037-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z740793866",
+     "sold_at": "2026-12-07",
+     "checked_at": "2026-12-21",
+     "price_jpy": 10900,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 忍野扇 SR★★ パラレル 物語シリーズ Vol.2 EX18BT/MGS-2-037"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z737313536",
+     "sold_at": "2026-12-02",
+     "checked_at": "2026-12-21",
+     "price_jpy": 11999,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 忍野扇 SR★★ パラレル 物語シリーズVol.2 EX18BT/MGS-2-037"
+    }
+   ]
+  },
+  {
+   "id": "ua-ex18bt-mgs-2-047-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z733797982",
+     "sold_at": "2026-12-05",
+     "checked_at": "2026-12-21",
+     "price_jpy": 12500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 斧乃木余接 SR★★ パラレル EX18BT/MGS-2-047"
+    }
+   ]
+  },
+  {
+   "id": "ua-ex18bt-mgs-2-067-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z744223160",
+     "sold_at": "2026-12-12",
+     "checked_at": "2026-12-21",
+     "price_jpy": 20400,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: EX18BT/MGS-2-067SR★★ 戦場ヶ原ひたぎ　〈物語〉シリーズ Vol.2 EX18BT"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z742480882",
+     "sold_at": "2026-12-12",
+     "checked_at": "2026-12-21",
+     "price_jpy": 20800,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: EX18BT/MGS-2-067SR★★ 戦場ヶ原ひたぎ　〈物語〉シリーズ Vol.2 EX18BT"
+    }
+   ]
+  },
+  {
+   "id": "ua-ex18bt-mgs-2-015-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z735659584",
+     "sold_at": "2026-12-08",
+     "checked_at": "2026-12-21",
+     "price_jpy": 3000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 忍野忍 SR パラレル EX18BT/MGS-2-015 物語シリーズ"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z739721576",
+     "sold_at": "2026-12-07",
+     "checked_at": "2026-12-21",
+     "price_jpy": 3000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 忍野忍 SR パラレル EX18BT/MGS-2-015 物語シリーズ"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z734386682",
+     "sold_at": "2026-12-07",
+     "checked_at": "2026-12-21",
+     "price_jpy": 3500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 忍野忍 SR パラレル EX18BT/MGS-2-015 物語シリーズ"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z740472746",
+     "sold_at": "2026-12-06",
+     "checked_at": "2026-12-21",
+     "price_jpy": 3000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 忍野忍 SR パラレル EX18BT/MGS-2-015 物語"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/q1254085856",
+     "sold_at": "2026-11-30",
+     "checked_at": "2026-12-21",
+     "price_jpy": 2970,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: SR★ 忍野 忍(パラレル) EX18BT/MGS-2-015 ユニオンアリーナ 〈物語〉シリーズ Vol.2"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z733532638",
+     "sold_at": "2026-11-28",
+     "checked_at": "2026-12-21",
+     "price_jpy": 3550,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 忍野忍 SR パラレル EX18BT/MGS-2-015 物語シリーズ"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z733482186",
+     "sold_at": "2026-11-27",
+     "checked_at": "2026-12-21",
+     "price_jpy": 3599,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 忍野忍 SR パラレル EX18BT/MGS-2-015 物語シリーズ Vol.2"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z733080104",
+     "sold_at": "2026-11-27",
+     "checked_at": "2026-12-21",
+     "price_jpy": 3600,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 忍野忍 SR★ パラレル EX18BT/MGS-2-015 物語シリーズ"
+    }
+   ]
+  },
+  {
+   "id": "ua-ex18bt-mgs-2-005",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z740338434",
+     "sold_at": "2026-12-06",
+     "checked_at": "2026-12-21",
+     "price_jpy": 500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 千石撫子 SR EX18BT/MGS-2-005 〈物語〉シリーズ"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z736924578",
+     "sold_at": "2026-12-01",
+     "checked_at": "2026-12-21",
+     "price_jpy": 450,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: 千石撫子 SR 黄 1枚 ユニオンアリーナ 〈物語〉シリーズ Vol.2 EX18BT/MGS-2-005"
+    }
+   ]
+  },
+  {
+   "id": "ua-ex18bt-mgs-2-015",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z736924588",
+     "sold_at": "2026-12-07",
+     "checked_at": "2026-12-21",
+     "price_jpy": 330,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: 忍野忍 SR 紫 1枚 ユニオンアリーナ 〈物語〉シリーズ Vol.2 EX18BT/MGS-2-015"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z734512388",
+     "sold_at": "2026-12-01",
+     "checked_at": "2026-12-21",
+     "price_jpy": 350,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 忍野忍 SR EX18BT/MGS-2-015 物語シリーズ"
+    }
+   ]
+  },
+  {
+   "id": "ua-ex18bt-mgs-2-022",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/e1254095829",
+     "sold_at": "2026-11-30",
+     "checked_at": "2026-12-21",
+     "price_jpy": 133,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: SR 羽川 翼 EX18BT/MGS-2-022 ユニオンアリーナ 〈物語〉シリーズ Vol.2"
+    }
+   ]
+  },
+  {
+   "id": "ua-ex18bt-mgs-2-042",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/v1254096154",
+     "sold_at": "2026-11-30",
+     "checked_at": "2026-12-21",
+     "price_jpy": 100,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: SR 忍野 忍 EX18BT/MGS-2-042 ユニオンアリーナ 〈物語〉シリーズ Vol.2"
+    }
+   ]
+  },
+  {
+   "id": "ua-ex18bt-mgs-2-047",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/h1254086431",
+     "sold_at": "2026-11-30",
+     "checked_at": "2026-12-21",
+     "price_jpy": 100,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: SR 斧乃木 余接 EX18BT/MGS-2-047 ユニオンアリーナ 〈物語〉シリーズ Vol.2"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z735305700",
+     "sold_at": "2026-11-30",
+     "checked_at": "2026-12-21",
+     "price_jpy": 350,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 斧乃木余接 SR EX18BT/MGS-2-047 物語シリーズ"
+    }
+   ]
+  },
+  {
+   "id": "ua-ex18bt-mgs-2-064",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z735313476",
+     "sold_at": "2026-11-29",
+     "checked_at": "2026-12-21",
+     "price_jpy": 300,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 神原駿河 SR EX18BT/MGS-2-064 化物語"
+    }
+   ]
+  },
+  {
+   "id": "ua-ex18bt-mgs-2-067",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z734980990",
+     "sold_at": "2026-11-30",
+     "checked_at": "2026-12-21",
+     "price_jpy": 500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 戦場ヶ原ひたぎ SR EX18BT/MGS-2-067 化物語"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z735304010",
+     "sold_at": "2026-11-30",
+     "checked_at": "2026-12-21",
+     "price_jpy": 360,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 戦場ヶ原ひたぎ SR EX18BT/MGS-2-067 化物語"
+    }
+   ]
+  },
+  {
+   "id": "ua-ex18bt-mgs-2-004-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/h1254087963",
+     "sold_at": "2026-11-30",
+     "checked_at": "2026-12-21",
+     "price_jpy": 233,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: R★ 千石 撫子(パラレル) EX18BT/MGS-2-004 ユニオンアリーナ 〈物語〉シリーズ Vol.2"
+    }
+   ]
+  },
+  {
+   "id": "ua-ex18bt-mgs-2-023-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z733689996",
+     "sold_at": "2026-12-12",
+     "checked_at": "2026-12-21",
+     "price_jpy": 2000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ブラック羽川 R パラレル EX18BT/MGS-2-023 化物語"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z739879154",
+     "sold_at": "2026-12-06",
+     "checked_at": "2026-12-21",
+     "price_jpy": 2200,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ブラック羽川 R★ EX18BT/MGS-2-023 物語シリーズ"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z739898652",
+     "sold_at": "2026-12-05",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1580,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ブラック羽川 R★ パラレル EX16BT/MGS-2-023"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z735134406",
+     "sold_at": "2026-11-29",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1600,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: 物語シリーズ　ユニオンアリーナ ブラック羽川 R★ EX18BT/MGS-2-023"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z733623410",
+     "sold_at": "2026-11-29",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ブラック羽川 R★ パラレル EX16BT/MGS-2-023"
+    }
+   ]
+  },
+  {
+   "id": "ua-ex18bt-mgs-2-027-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z745868052",
+     "sold_at": "2026-12-20",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1200,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 物語シリーズ 阿良々木暦 R パラレル EX18BT/MGS-2-027"
+    }
+   ]
+  },
+  {
+   "id": "ua-ex18bt-mgs-2-031-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/k1254232030",
+     "sold_at": "2026-12-05",
+     "checked_at": "2026-12-21",
+     "price_jpy": 500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 老倉育 EX18BT/MGS-2-031 Rパラレル 終物語"
+    }
+   ]
+  },
+  {
+   "id": "ua-ex18bt-mgs-2-036-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z733917722",
+     "sold_at": "2026-11-28",
+     "checked_at": "2026-12-21",
+     "price_jpy": 999,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: 忍野扇EX18BT/MGS-2-036 R パラレル ユニオンアリーナ"
+    }
+   ]
+  },
+  {
+   "id": "ua-ex18bt-mgs-2-041-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z742138240",
+     "sold_at": "2026-12-20",
+     "checked_at": "2026-12-21",
+     "price_jpy": 3200,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 忍野忍 R パラレル EX18BT/MGS-2-041 物語シリーズ"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z738872054",
+     "sold_at": "2026-12-14",
+     "checked_at": "2026-12-21",
+     "price_jpy": 2700,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 忍野忍 R パラレル EX18BT/MGS-2-041 物語シリーズ Vol.2"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z739612730",
+     "sold_at": "2026-12-05",
+     "checked_at": "2026-12-21",
+     "price_jpy": 2980,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 忍野忍 R パラレル EX18BT/MGS-2-041 物語シリーズ"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z738834546",
+     "sold_at": "2026-12-03",
+     "checked_at": "2026-12-21",
+     "price_jpy": 2700,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 忍野忍 R パラレル EX18BT/MGS-2-041 物語シリーズvol2"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z734637672",
+     "sold_at": "2026-12-02",
+     "checked_at": "2026-12-21",
+     "price_jpy": 2700,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 忍野忍 R パラレル EX18BT/MGS-2-041 物語シリーズ"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z735426148",
+     "sold_at": "2026-11-30",
+     "checked_at": "2026-12-21",
+     "price_jpy": 2400,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 忍野忍 R パラレル EX18BT/MGS-2-041 物語シリーズ"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z734392342",
+     "sold_at": "2026-11-29",
+     "checked_at": "2026-12-21",
+     "price_jpy": 2500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 忍野忍 R パラレル EX18BT/MGS-2-041 物語シリーズ"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z733547618",
+     "sold_at": "2026-11-28",
+     "checked_at": "2026-12-21",
+     "price_jpy": 2980,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 忍野忍 R パラレル EX18BT/MGS-2-041 物語シリーズ Vol.2"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z733488158",
+     "sold_at": "2026-11-27",
+     "checked_at": "2026-12-21",
+     "price_jpy": 2599,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 忍野忍 R パラレル EX18BT/MGS-2-041 物語シリーズ Vol.2"
+    }
+   ]
+  },
+  {
+   "id": "ua-ex18bt-mgs-2-046-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z746019330",
+     "sold_at": "2026-12-13",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1600,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 斧乃木余接 パラレル EX18BT/MGS-2-046"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z736069496",
+     "sold_at": "2026-12-02",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1850,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 斧乃木余接 R パラレル EX18BT/MGS 2-046"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z737282370",
+     "sold_at": "2026-12-01",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1560,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 斧乃木余接 パラレル EX18BT/MGS-2-046"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z736346278",
+     "sold_at": "2026-12-01",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1300,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 斧乃木余接 パラレル EX18BT/MGS-2-046"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z733481450",
+     "sold_at": "2026-11-27",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1700,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 斧乃木余接 パラレル EX18BT/MGS-2-046"
+    }
+   ]
+  },
+  {
+   "id": "ua-ex18bt-mgs-2-053-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z751258018",
+     "sold_at": "2026-12-20",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1900,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 八九寺真宵 EX18BT/MGS-2-053 R★ パラレル 物語シリーズ"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z750178600",
+     "sold_at": "2026-12-18",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1755,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 八九寺真宵 EX18BT/MGS-2-053 R★ レアパラレル 物語シリーズ"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z743702940",
+     "sold_at": "2026-12-11",
+     "checked_at": "2026-12-21",
+     "price_jpy": 2100,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 八九寺真宵 EX18BT/MGS-2-053 R★ パラレル 物語シリーズ"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z735327118",
+     "sold_at": "2026-11-30",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1499,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 八九寺真宵 EX18BT/MGS-2-053 R★ パラレル 物語シリーズ"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z733921752",
+     "sold_at": "2026-11-28",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1300,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 八九寺真宵 EX18BT/MGS-2-053 R★ パラレル 物語シリーズ"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z733925656",
+     "sold_at": "2026-11-28",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1350,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 八九寺真宵 R パラレル EX18BT/MGS-2-053 物語シリーズ"
+    }
+   ]
+  },
+  {
+   "id": "ua-ex18bt-mgs-2-071-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z733233410",
+     "sold_at": "2026-11-29",
+     "checked_at": "2026-12-21",
+     "price_jpy": 1000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 八九寺真宵 パラレル EX18BT/MGS-2-071"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z734236488",
+     "sold_at": "2026-11-29",
+     "checked_at": "2026-12-21",
+     "price_jpy": 950,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ 八九寺真宵 パラレル R+ EX18BT/MGS-2-071"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua58bt-dgm-1-027-p2",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z743001540",
+     "sold_at": "2026-12-15",
+     "checked_at": "2026-12-21",
+     "price_jpy": 57000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ D.Gray-man ラビ SR パラレル UA58BT/DGM-1-027 ラビ 星★★★ パラレル サイン"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z735339926",
+     "sold_at": "2026-12-01",
+     "checked_at": "2026-12-21",
+     "price_jpy": 64999,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ D.Gray-man ラビ SR★★★ パラレル UA58BT/DGM-1-027"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua58bt-dgm-1-009-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/j1253976511",
+     "sold_at": "2026-11-30",
+     "checked_at": "2026-12-21",
+     "price_jpy": 45801,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: アレン・ウォーカー SR★★ (星2パラレル) UA58BT/DGM-1-009 D.Gray-man | ユニオンアリーナ"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua58bt-dgm-1-027-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z733701202",
+     "sold_at": "2026-11-28",
+     "checked_at": "2026-12-21",
+     "price_jpy": 20000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ラビ SR★★ パラレル 星2 D.Gray-man UA08BT/DGM-1-027"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua48bt-kgd-1-050-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z737317820",
+     "sold_at": "2026-12-18",
+     "checked_at": "2026-12-21",
+     "price_jpy": 33000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: PSA10 羌 2スターサイン入り ユニオンアリーナ UA08BT/KGD-1-050"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua31bt-mmm-1-001-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/p1197473264",
+     "sold_at": "2026-12-12",
+     "checked_at": "2026-12-21",
+     "price_jpy": 20000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ★ PSA10 UA31BT/MMM-1-001 R パラレル アルティメットまどか まどマギ ユニオンアリーナ ★ 鑑定品 美品 ★"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua46bt-kgr-1-059-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z719802244",
+     "sold_at": "2026-12-11",
+     "checked_at": "2026-12-21",
+     "price_jpy": 36000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ カグラバチ 六平千鉱 淵天 パラレル UA46BT/KGR-1-059 psa10"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua36bt-mcr-1-021-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/j1254120698",
+     "sold_at": "2026-12-04",
+     "checked_at": "2026-12-21",
+     "price_jpy": 4200,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ ランカ リー PSA10 R 星1 パラレル マクロスフロンティア F MCR-1-021 ユニアリ"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua40bt-rez-1-026-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/h1254111436",
+     "sold_at": "2026-12-03",
+     "checked_at": "2026-12-21",
+     "price_jpy": 4900,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-21取得",
+     "note": "出品タイトル: ユニオンアリーナ エミリア PSA10 R パラレル 星1 REZ-1-026 ユニアリ Re ゼロから始める異世界生活 リゼロ"
     }
    ]
   }

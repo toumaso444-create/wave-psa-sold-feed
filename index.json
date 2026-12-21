@@ -1,97 +1,97 @@
 {
- "schema": "wave-psa-sold-feed-1",
- "updated": "2026-12-21T11:17:45+09:00",
- "files": [
-  {
-   "path": "daily/wave-psa-daily-2026-12-03.json",
-   "sha256": "fdad13f0835e1465fc9181af55b527148c6aba4442200e7ca663da48f2847cef",
-   "date": "2026-12-03",
-   "cards": 14,
-   "obs": 276
-  },
-  {
-   "path": "daily/wave-psa-daily-2026-12-04.json",
-   "sha256": "ad403c857587483e3f32705322d780eb357509cbf9d3f83dad2612e07f48326a",
-   "date": "2026-12-04",
-   "cards": 20,
-   "obs": 414
-  },
-  {
-   "path": "daily/wave-psa-daily-2026-12-05.json",
-   "sha256": "c256b12bc102575fddee8f30a54588674481996a840acdfcb2ef81a536ffe307",
-   "date": "2026-12-05",
-   "cards": 23,
-   "obs": 783
-  },
-  {
-   "path": "daily/wave-psa-daily-2026-12-06.json",
-   "sha256": "3899f1c4d15a270d5e7196f7bea4c499d607793168bd9cf626472aff047a38c9",
-   "date": "2026-12-06",
-   "cards": 29,
-   "obs": 1058
-  },
-  {
-   "path": "daily/wave-psa-daily-2026-12-12.json",
-   "sha256": "fec2016422783e0602af98fd54f406794efbc1b2e7bed13081c9bc062e2b1b74",
-   "date": "2026-12-12",
-   "cards": 314,
-   "obs": 1995
-  },
-  {
-   "path": "daily/wave-psa-daily-2026-12-13.json",
-   "sha256": "06de8d8e6a76becbda0eeee1a5ba06723c89fa0991a64399515e7e8105bc8bc1",
-   "date": "2026-12-13",
-   "cards": 74,
-   "obs": 563
-  },
-  {
-   "path": "daily/wave-psa-daily-2026-12-14.json",
-   "sha256": "d20cd057440ee2ec02fb3ea7d81f624f80540ea426ef29eee3ade4e53994b006",
-   "date": "2026-12-14",
-   "cards": 245,
-   "obs": 1783
-  },
-  {
-   "path": "daily/wave-psa-daily-2026-12-15.json",
-   "sha256": "0c337c9339c895b58510fb9010eaaf6835c43f0e82b3d82c374ab2fd6aa8afb3",
-   "date": "2026-12-15",
-   "cards": 588,
-   "obs": 1274
-  },
-  {
-   "path": "daily/wave-psa-daily-2026-12-16.json",
-   "sha256": "2b44d49681bc6cc1eb18f649278899113dca4565007748fd6a133c26d71af880",
-   "date": "2026-12-16",
-   "cards": 184,
-   "obs": 622
-  },
-  {
-   "path": "daily/wave-psa-daily-2026-12-17.json",
-   "sha256": "d58a341f8249f4983e7ac5a2f4520d528dff7d27daa303f00afa22a09f172cde",
-   "date": "2026-12-17",
-   "cards": 30,
-   "obs": 152
-  },
-  {
-   "path": "daily/wave-psa-daily-2026-12-18.json",
-   "sha256": "d1abd899d3bfcb41865f7f29f1eb0e639091fc6cbabcb9eadd03bbff58686a88",
-   "date": "2026-12-18",
-   "cards": 25,
-   "obs": 131
-  },
-  {
-   "path": "daily/wave-psa-daily-2026-12-20.json",
-   "sha256": "0112c3181fdd9b6c88a5f4a21edba5b841e4a8f197f8a08be7adf6c67b1f7675",
-   "date": "2026-12-20",
-   "cards": 182,
-   "obs": 300
-  },
-  {
-   "path": "daily/wave-psa-daily-2026-12-21.json",
-   "sha256": "8eb39de00843d1616d3662afb2c38ed213f86307c9d60b6f3a5b7ab8750ad41b",
-   "date": "2026-12-21",
-   "cards": 78,
-   "obs": 232
-  }
- ]
+  "schema": "wave-psa-sold-feed-1",
+  "updated": "2026-12-21T02:37:33.347432+00:00",
+  "files": [
+    {
+      "path": "daily/wave-psa-daily-2026-12-03.json",
+      "sha256": "fdad13f0835e1465fc9181af55b527148c6aba4442200e7ca663da48f2847cef",
+      "date": "2026-12-03",
+      "cards": 14,
+      "obs": 276
+    },
+    {
+      "path": "daily/wave-psa-daily-2026-12-04.json",
+      "sha256": "ad403c857587483e3f32705322d780eb357509cbf9d3f83dad2612e07f48326a",
+      "date": "2026-12-04",
+      "cards": 20,
+      "obs": 414
+    },
+    {
+      "path": "daily/wave-psa-daily-2026-12-05.json",
+      "sha256": "c256b12bc102575fddee8f30a54588674481996a840acdfcb2ef81a536ffe307",
+      "date": "2026-12-05",
+      "cards": 23,
+      "obs": 783
+    },
+    {
+      "path": "daily/wave-psa-daily-2026-12-06.json",
+      "sha256": "3899f1c4d15a270d5e7196f7bea4c499d607793168bd9cf626472aff047a38c9",
+      "date": "2026-12-06",
+      "cards": 29,
+      "obs": 1058
+    },
+    {
+      "path": "daily/wave-psa-daily-2026-12-12.json",
+      "sha256": "fec2016422783e0602af98fd54f406794efbc1b2e7bed13081c9bc062e2b1b74",
+      "date": "2026-12-12",
+      "cards": 314,
+      "obs": 1995
+    },
+    {
+      "path": "daily/wave-psa-daily-2026-12-13.json",
+      "sha256": "06de8d8e6a76becbda0eeee1a5ba06723c89fa0991a64399515e7e8105bc8bc1",
+      "date": "2026-12-13",
+      "cards": 74,
+      "obs": 563
+    },
+    {
+      "path": "daily/wave-psa-daily-2026-12-14.json",
+      "sha256": "d20cd057440ee2ec02fb3ea7d81f624f80540ea426ef29eee3ade4e53994b006",
+      "date": "2026-12-14",
+      "cards": 245,
+      "obs": 1783
+    },
+    {
+      "path": "daily/wave-psa-daily-2026-12-15.json",
+      "sha256": "0c337c9339c895b58510fb9010eaaf6835c43f0e82b3d82c374ab2fd6aa8afb3",
+      "date": "2026-12-15",
+      "cards": 588,
+      "obs": 1274
+    },
+    {
+      "path": "daily/wave-psa-daily-2026-12-16.json",
+      "sha256": "2b44d49681bc6cc1eb18f649278899113dca4565007748fd6a133c26d71af880",
+      "date": "2026-12-16",
+      "cards": 184,
+      "obs": 622
+    },
+    {
+      "path": "daily/wave-psa-daily-2026-12-17.json",
+      "sha256": "d58a341f8249f4983e7ac5a2f4520d528dff7d27daa303f00afa22a09f172cde",
+      "date": "2026-12-17",
+      "cards": 30,
+      "obs": 152
+    },
+    {
+      "path": "daily/wave-psa-daily-2026-12-18.json",
+      "sha256": "d1abd899d3bfcb41865f7f29f1eb0e639091fc6cbabcb9eadd03bbff58686a88",
+      "date": "2026-12-18",
+      "cards": 25,
+      "obs": 131
+    },
+    {
+      "path": "daily/wave-psa-daily-2026-12-20.json",
+      "sha256": "0112c3181fdd9b6c88a5f4a21edba5b841e4a8f197f8a08be7adf6c67b1f7675",
+      "date": "2026-12-20",
+      "cards": 182,
+      "obs": 300
+    },
+    {
+      "path": "daily/wave-psa-daily-2026-12-21.json",
+      "sha256": "0781b66f1e4cc585fbf2d27fa4e0a1d95a0480d389cecca2ebfa1980f9323902",
+      "date": "2026-12-21",
+      "cards": 136,
+      "obs": 413
+    }
+  ]
 }

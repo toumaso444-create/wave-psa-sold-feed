@@ -2597,6 +2597,819 @@
      "note": "永劫の神導龍 / RD/5TH1-JP001 / オーバーラッシュレア仕様(PREMIUM BLACK Ver.) / 個別ページでPSA10・プレミアムブラックを確認"
     }
    ]
+  },
+  {
+   "id": "ua-ex05bt-kmy-3-021-p2",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://page.auctions.yahoo.co.jp/jp/auction/g1237779425",
+     "sold_at": "2026-07-27",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 261000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション（個別ページと落札相場を照合）",
+     "note": "公式照合: EX05BT/KMY-3-021 SR★★★ 竈門 禰󠄀豆子"
+    }
+   ]
+  },
+  {
+   "id": "ua-ex18bt-mgs-2-015-p2",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://page.auctions.yahoo.co.jp/jp/auction/p1254097798",
+     "sold_at": "2026-11-29",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 38500,
+     "grade": "raw",
+     "condition": "未使用",
+     "verified": true,
+     "source": "Yahoo!オークション（個別ページと落札相場を照合）",
+     "note": "商品説明を確認済み"
+    }
+   ]
+  },
+  {
+   "id": "ua-ex18bt-mgs-2-042-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://page.auctions.yahoo.co.jp/jp/auction/u1255839720",
+     "sold_at": "2026-12-13",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 13500,
+     "grade": "raw",
+     "condition": "未使用",
+     "verified": true,
+     "source": "Yahoo!オークション（個別ページと落札相場を照合）",
+     "note": "商品説明を確認済み"
+    }
+   ]
+  },
+  {
+   "id": "ua-pc01bt-ims-3-039-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z649780820",
+     "sold_at": "2026-08-10",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 20000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!フリマ（個別ページと落札相場を照合）",
+     "note": "公式照合: PC01BT/IMS-3-039 PcSR★★ 鈴木 羽那"
+    }
+   ]
+  },
+  {
+   "id": "ua-pc02bt-nik-2-015-p2",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z691095092",
+     "sold_at": "2026-09-28",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 288888,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!フリマ（個別ページと落札相場を照合）",
+     "note": "公式照合: PC02BT/NIK-2-015 PcSR★★★ シンデレラ"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua11bt-gnt-1-089-p2",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z658556092",
+     "sold_at": "2026-08-11",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 48000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!フリマ（個別ページと落札相場を照合）",
+     "note": "公式照合: UA11BT/GNT-1-089 SR★★★ 坂田 銀時"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua15bt-sao-1-060-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://page.auctions.yahoo.co.jp/jp/auction/f1241687673",
+     "sold_at": "2026-08-25",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 20000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション（個別ページと落札相場を照合）",
+     "note": "公式照合: UA15BT/SAO-1-060 SR★★ リーファ"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua15bt-sao-1-091-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://page.auctions.yahoo.co.jp/jp/auction/m1248647499",
+     "sold_at": "2026-11-01",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 25600,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション（個別ページと落札相場を照合）",
+     "note": "公式照合: UA15BT/SAO-1-091 SR★★ シノン"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua18bt-nik-1-006-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://page.auctions.yahoo.co.jp/jp/auction/l1239389606",
+     "sold_at": "2026-08-05",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 14100,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション（個別ページと落札相場を照合）",
+     "note": "公式照合: UA18BT/NIK-1-006 SR★★ ネオン"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua18bt-nik-1-015-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://page.auctions.yahoo.co.jp/jp/auction/v1238975286",
+     "sold_at": "2026-08-02",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 6751,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション（個別ページと落札相場を照合）",
+     "note": "公式照合: UA18BT/NIK-1-015 R★ バイパー"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua18bt-nik-1-019-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z507004990",
+     "sold_at": "2026-07-24",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 43300,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!フリマ（個別ページと落札相場を照合）",
+     "note": "公式照合: UA18BT/NIK-1-019 SR★★ モダニア"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua18bt-nik-1-052-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z710139392",
+     "sold_at": "2026-10-29",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 50000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!フリマ（個別ページと落札相場を照合）",
+     "note": "公式照合: UA18BT/NIK-1-052 SR★★ 紅蓮"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua18bt-nik-1-055-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z660118912",
+     "sold_at": "2026-08-11",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 17800,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!フリマ（個別ページと落札相場を照合）",
+     "note": "公式照合: UA18BT/NIK-1-055 SR★★ スノーホワイト"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua18bt-nik-1-070-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://page.auctions.yahoo.co.jp/jp/auction/b1238968429",
+     "sold_at": "2026-08-02",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 16001,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション（個別ページと落札相場を照合）",
+     "note": "公式照合: UA18BT/NIK-1-070 SR★★ アリス"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua23bt-aot-1-011-p2",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z674728072",
+     "sold_at": "2026-09-11",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 198000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!フリマ（個別ページと落札相場を照合）",
+     "note": "公式照合: UA23BT/AOT-1-011 SR★★★ リヴァイ"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua23bt-aot-1-092-p2",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://page.auctions.yahoo.co.jp/jp/auction/u1222023205",
+     "sold_at": "2026-08-09",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 250000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション（個別ページと落札相場を照合）",
+     "note": "公式照合: UA23BT/AOT-1-092 SR★★★ エレン・イェーガー"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua31bt-mmm-1-075-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z670122094",
+     "sold_at": "2026-09-22",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 43800,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!フリマ（個別ページと落札相場を照合）",
+     "note": "公式照合: UA31BT/MMM-1-075 SR★★ 暁美 ほむら"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua32bt-snf-1-043-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://page.auctions.yahoo.co.jp/jp/auction/k1195310449",
+     "sold_at": "2026-10-29",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 30000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション（個別ページと落札相場を照合）",
+     "note": "公式照合: UA32BT/SNF-1-043 R★ アーサー・ペンシルゴン"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua40bt-rez-1-025-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://page.auctions.yahoo.co.jp/jp/auction/r1254128758",
+     "sold_at": "2026-12-04",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 4300,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション（個別ページと落札相場を照合）",
+     "note": "公式照合: UA40BT/REZ-1-025 R★ エミリア"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua40bt-rez-1-050-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://page.auctions.yahoo.co.jp/jp/auction/f1254116033",
+     "sold_at": "2026-12-01",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 25500,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション（個別ページと落札相場を照合）",
+     "note": "公式照合: UA40BT/REZ-1-050 R★ レム"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua44bt-eva-1-005-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z717105732",
+     "sold_at": "2026-11-04",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 64800,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!フリマ（個別ページと落札相場を照合）",
+     "note": "公式照合: UA44BT/EVA-1-005 SR★★ 綾波 レイ"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua44bt-eva-1-013-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://page.auctions.yahoo.co.jp/jp/auction/m1252755250",
+     "sold_at": "2026-11-22",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 127010,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション（個別ページと落札相場を照合）",
+     "note": "公式照合: UA44BT/EVA-1-013 SR★★ 式波・アスカ・ラングレー"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua45bt-tlr-1-027-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z620333304",
+     "sold_at": "2026-10-14",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 18000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!フリマ（個別ページと落札相場を照合）",
+     "note": "公式照合: UA45BT/TLR-1-027 R★ 金色の闇"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua45bt-tlr-1-028-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z675336382",
+     "sold_at": "2026-09-07",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 250000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!フリマ（個別ページと落札相場を照合）",
+     "note": "公式照合: UA45BT/TLR-1-028 SR★★ 金色の闇"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua45bt-tlr-1-048-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z610031584",
+     "sold_at": "2026-08-18",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 109800,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!フリマ（個別ページと落札相場を照合）",
+     "note": "公式照合: UA45BT/TLR-1-048 SR★★ 古手川 唯"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua45bt-tlr-1-061-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z665365166",
+     "sold_at": "2026-10-30",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 100000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!フリマ（個別ページと落札相場を照合）",
+     "note": "公式照合: UA45BT/TLR-1-061 R★★ ナナ・アスタ・デビルーク"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua45bt-tlr-1-069-p2",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z702420670",
+     "sold_at": "2026-11-02",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 260000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!フリマ（個別ページと落札相場を照合）",
+     "note": "公式照合: UA45BT/TLR-1-069 SR★★★ モモ・ベリア・デビルーク"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua46bt-kgr-1-018-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://page.auctions.yahoo.co.jp/jp/auction/j1249295539",
+     "sold_at": "2026-10-25",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 14000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション（個別ページと落札相場を照合）",
+     "note": "公式照合: UA46BT/KGR-1-018 SR★ 漆羽 洋児"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua46bt-kgr-1-018-p2",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://page.auctions.yahoo.co.jp/jp/auction/n1248221828",
+     "sold_at": "2026-10-16",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 48500,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション（個別ページと落札相場を照合）",
+     "note": "公式照合: UA46BT/KGR-1-018 SR★★ 漆羽 洋児"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://page.auctions.yahoo.co.jp/jp/auction/o1248650152",
+     "sold_at": "2026-10-18",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 36000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション（個別ページと落札相場を照合）",
+     "note": "公式照合: UA46BT/KGR-1-018 SR★★ 漆羽 洋児"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z717093120",
+     "sold_at": "2026-11-03",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 33333,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!フリマ（個別ページと落札相場を照合）",
+     "note": "公式照合: UA46BT/KGR-1-018 SR★★ 漆羽 洋児"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua46bt-kgr-1-021-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z726750446",
+     "sold_at": "2026-11-18",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 26000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!フリマ（個別ページと落札相場を照合）",
+     "note": "公式照合: UA46BT/KGR-1-021 SR★ 座村 清市"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua46bt-kgr-1-047-p2",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://page.auctions.yahoo.co.jp/jp/auction/l1248678631",
+     "sold_at": "2026-10-18",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 41000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション（個別ページと落札相場を照合）",
+     "note": "公式照合: UA46BT/KGR-1-047 SR★★ 漣 伯理"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z735961156",
+     "sold_at": "2026-12-01",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 40000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!フリマ（個別ページと落札相場を照合）",
+     "note": "公式照合: UA46BT/KGR-1-047 SR★★ 漣 伯理"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua46bt-kgr-1-060-p2",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://page.auctions.yahoo.co.jp/jp/auction/s1252960128",
+     "sold_at": "2026-11-22",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 550010,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション（個別ページと落札相場を照合）",
+     "note": "公式照合: UA46BT/KGR-1-060 SR★★★ 六平 千鉱"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua46bt-kgr-1-067-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z707827594",
+     "sold_at": "2026-11-27",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 50000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!フリマ（個別ページと落札相場を照合）",
+     "note": "公式照合: UA46BT/KGR-1-067 SR★★ 香刈 緋雪"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua52bt-kjn-1-056-p2",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z707567518",
+     "sold_at": "2026-12-08",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 178600,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!フリマ（個別ページと落札相場を照合）",
+     "note": "公式照合: UA52BT/KJN-1-056 SR★★★ アルファ"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua58bt-dgm-1-015-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://page.auctions.yahoo.co.jp/jp/auction/e1254110672",
+     "sold_at": "2026-11-29",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 39500,
+     "grade": "raw",
+     "condition": "未使用",
+     "verified": true,
+     "source": "Yahoo!オークション（個別ページと落札相場を照合）",
+     "note": "商品説明を確認済み"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua58bt-dgm-1-032-p2",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://page.auctions.yahoo.co.jp/jp/auction/u1254118920",
+     "sold_at": "2026-11-29",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 230000,
+     "grade": "raw",
+     "condition": "未使用",
+     "verified": true,
+     "source": "Yahoo!オークション（個別ページと落札相場を照合）",
+     "note": "商品説明を確認済み"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua58bt-dgm-1-065-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://page.auctions.yahoo.co.jp/jp/auction/j1254107444",
+     "sold_at": "2026-11-29",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 1000,
+     "grade": "raw",
+     "condition": "未使用",
+     "verified": true,
+     "source": "Yahoo!オークション（個別ページと落札相場を照合）",
+     "note": "商品説明を確認済み"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua58bt-dgm-1-073-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://page.auctions.yahoo.co.jp/jp/auction/u1256247154",
+     "sold_at": "2026-12-17",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 1900,
+     "grade": "raw",
+     "condition": "未使用",
+     "verified": true,
+     "source": "Yahoo!オークション（個別ページと落札相場を照合）",
+     "note": "商品説明を確認済み"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua59bt-upd-1-017-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://page.auctions.yahoo.co.jp/jp/auction/m1256233511",
+     "sold_at": "2026-12-17",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 13000,
+     "grade": "raw",
+     "condition": "未使用",
+     "verified": true,
+     "source": "Yahoo!オークション（個別ページと落札相場を照合）",
+     "note": "商品説明を確認済み"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua59bt-upd-1-022-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z750709264",
+     "sold_at": "2026-12-20",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 23500,
+     "grade": "raw",
+     "condition": "未使用",
+     "verified": true,
+     "source": "Yahoo!フリマ（個別ページと落札相場を照合）",
+     "note": "商品説明を確認済み"
+    }
+   ]
+  },
+  {
+   "id": "ua-ua59bt-upd-1-027-p1",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://page.auctions.yahoo.co.jp/jp/auction/o1256240304",
+     "sold_at": "2026-12-17",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 34510,
+     "grade": "raw",
+     "condition": "未使用",
+     "verified": true,
+     "source": "Yahoo!オークション（個別ページと落札相場を照合）",
+     "note": "商品説明を確認済み"
+    }
+   ]
+  },
+  {
+   "id": "ua-uapr-kmy-p-002",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://page.auctions.yahoo.co.jp/jp/auction/b1222204606",
+     "sold_at": "2026-12-07",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 20000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション（個別ページと落札相場を照合）",
+     "note": "公式照合: UAPR/KMY-P-002 PR 猗窩座"
+    }
+   ]
+  },
+  {
+   "id": "ua-uapr-sao-1-101",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z713879480",
+     "sold_at": "2026-11-11",
+     "checked_at": "2026-12-21T11:17:45+09:00",
+     "price_jpy": 19600,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!フリマ（個別ページと落札相場を照合）",
+     "note": "公式照合: UAPR/SAO-1-101 SR アスナ"
+    }
+   ]
   }
  ]
 }

@@ -2,7 +2,7 @@
   "schema_version": 4,
   "currency": "JPY",
   "update_mode": "observations",
-  "generated_at": "2026-12-21T21:58:05+09:00",
+  "generated_at": "2026-12-21T22:14:08+09:00",
   "generated_by": "Claude 毎日収集 / ChatGPT 追記",
   "cards": [
     {
@@ -13100,6 +13100,1501 @@
           "condition": "PSA10",
           "source": "Yahoo!オークション公式の終了履歴にある個別取引の行で、成立日・価格・PSA10単品を確認。個別ページは未照合。",
           "note": "日本語版ユニオンアリーナ。UAPR/KGR-1-060・UR・パラレル1。直近30日より前の履歴。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-a83e45b8166408f0bf71b716",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 370000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z752148940",
+          "sold_at": "2026-12-21",
+          "checked_at": "2026-12-21T13:07:06.610Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP06-118・SEC/SP・パラレル/漫画背景/漫画絵を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 358000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z752831882",
+          "sold_at": "2026-12-21",
+          "checked_at": "2026-12-21T13:07:06.610Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP06-118・SEC/SP・パラレル/漫画背景/漫画絵を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 385000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z748189192",
+          "sold_at": "2026-12-19",
+          "checked_at": "2026-12-21T13:08:57.977Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP06-118・SEC/SP・パラレル/漫画背景/漫画絵を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 388999,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z743189888",
+          "sold_at": "2026-12-12",
+          "checked_at": "2026-12-21T13:08:57.978Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP06-118・SEC/SP・パラレル/漫画背景/漫画絵を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 370500,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z734146900",
+          "sold_at": "2026-12-08",
+          "checked_at": "2026-12-21T13:08:57.978Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP06-118・SEC/SP・パラレル/漫画背景/漫画絵を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 366999,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z729559328",
+          "sold_at": "2026-12-07",
+          "checked_at": "2026-12-21T13:08:57.978Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP06-118・SEC/SP・パラレル/漫画背景/漫画絵を照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cr-op-76ebed4ffd0001e1decd",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 124000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z751668758",
+          "sold_at": "2026-12-21",
+          "checked_at": "2026-12-21T13:07:06.610Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP18-031・SR/SP・パラレル/漫画背景/漫画絵を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 126000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z749040216",
+          "sold_at": "2026-12-19",
+          "checked_at": "2026-12-21T13:07:06.610Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP18-031・SR/SP・パラレル/漫画背景/漫画絵を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 127000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z750372738",
+          "sold_at": "2026-12-19",
+          "checked_at": "2026-12-21T13:08:57.977Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP18-031・SR/SP・パラレル/漫画背景/漫画絵を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 138000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z748537624",
+          "sold_at": "2026-12-19",
+          "checked_at": "2026-12-21T13:08:57.977Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP18-031・SR/SP・パラレル/漫画背景/漫画絵を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 115000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z750732252",
+          "sold_at": "2026-12-18",
+          "checked_at": "2026-12-21T13:08:57.977Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP18-031・SR/SP・パラレル/漫画背景/漫画絵を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 128000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z750177980",
+          "sold_at": "2026-12-18",
+          "checked_at": "2026-12-21T13:08:57.977Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP18-031・SR/SP・パラレル/漫画背景/漫画絵を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 123000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z749447256",
+          "sold_at": "2026-12-17",
+          "checked_at": "2026-12-21T13:08:57.977Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP18-031・SR/SP・パラレル/漫画背景/漫画絵を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 132999,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z748271162",
+          "sold_at": "2026-12-16",
+          "checked_at": "2026-12-21T13:07:43.918Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP18-031・SR/SP・パラレル/漫画背景/漫画絵を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 130000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z748735208",
+          "sold_at": "2026-12-16",
+          "checked_at": "2026-12-21T13:08:57.977Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP18-031・SR/SP・パラレル/漫画背景/漫画絵を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 129000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z748737762",
+          "sold_at": "2026-12-16",
+          "checked_at": "2026-12-21T13:05:58.631Z",
+          "source": "Yahoo!フリマの個別ページで価格・購入日時・PSA10の単品取引を確認。",
+          "note": "日本語版ワンピースカード単品。OP18-031・SR/SP・パラレル/漫画背景/漫画絵を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 134000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z748595926",
+          "sold_at": "2026-12-16",
+          "checked_at": "2026-12-21T13:08:57.977Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP18-031・SR/SP・パラレル/漫画背景/漫画絵を照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cr-op-fe0274fd3676b6c78e5f",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 89000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z752991556",
+          "sold_at": "2026-12-21",
+          "checked_at": "2026-12-21T13:07:06.610Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。EB05-014・SR/SP・パラレル/漫画背景/漫画絵を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 94500,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z749429846",
+          "sold_at": "2026-12-17",
+          "checked_at": "2026-12-21T13:07:06.610Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。EB05-014・SR/SP・パラレル/漫画背景/漫画絵を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 95000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z749278324",
+          "sold_at": "2026-12-17",
+          "checked_at": "2026-12-21T13:08:57.977Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。EB05-014・SR/SP・パラレル/漫画背景/漫画絵を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 94000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z748982054",
+          "sold_at": "2026-12-16",
+          "checked_at": "2026-12-21T13:08:57.977Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。EB05-014・SR/SP・パラレル/漫画背景/漫画絵を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 99000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z748044224",
+          "sold_at": "2026-12-15",
+          "checked_at": "2026-12-21T13:08:57.977Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。EB05-014・SR/SP・パラレル/漫画背景/漫画絵を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 98000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z746109092",
+          "sold_at": "2026-12-13",
+          "checked_at": "2026-12-21T13:08:57.977Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。EB05-014・SR/SP・パラレル/漫画背景/漫画絵を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 97500,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z742987554",
+          "sold_at": "2026-12-09",
+          "checked_at": "2026-12-21T13:10:43.290Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。EB05-014・SR/SP・パラレル/漫画背景/漫画絵を照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-promo-926d477fe660ce489822ecd4",
+      "observations": [
+        {
+          "market": "Yahoo!オークション",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 3950,
+          "url": "https://auctions.yahoo.co.jp/jp/auction/k1256534442",
+          "sold_at": "2026-12-20",
+          "checked_at": "2026-12-21T13:07:06.610Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。P-041・P・セブンイレブンタイアップキャンペーン オリジナルカード（公式画像 p3）を照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cr-op-76bc2a76716cd342f3ae",
+      "observations": [
+        {
+          "market": "Yahoo!オークション",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 35500,
+          "url": "https://auctions.yahoo.co.jp/jp/auction/1256627691",
+          "sold_at": "2026-12-20",
+          "checked_at": "2026-12-21T13:07:06.610Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。EB05-016・SP・パラレル/SP/illust:Takashi Kojimaを照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-dc55b9afb98aab9691c51267",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 140000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z743817224",
+          "sold_at": "2026-12-20",
+          "checked_at": "2026-12-21T13:07:06.610Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP16-073・R/SP・パラレル/漫画背景/漫画絵を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 20999,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z733968572",
+          "sold_at": "2026-12-10",
+          "checked_at": "2026-12-21T13:08:57.978Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP16-073・R/SP・パラレル/漫画背景/漫画絵を照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cr-op-4e71448b81beda7b25e7",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 95000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z752374286",
+          "sold_at": "2026-12-20",
+          "checked_at": "2026-12-21T13:07:06.610Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP18-060・L/SP・パラレル/漫画背景/漫画絵を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 96000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z747551626",
+          "sold_at": "2026-12-19",
+          "checked_at": "2026-12-21T13:07:06.610Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP18-060・L/SP・パラレル/漫画背景/漫画絵を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 110000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z744070990",
+          "sold_at": "2026-12-11",
+          "checked_at": "2026-12-21T13:08:57.978Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP18-060・L/SP・パラレル/漫画背景/漫画絵を照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cr-op-658ff8dd3588f786093f",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 265000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z749968396",
+          "sold_at": "2026-12-20",
+          "checked_at": "2026-12-21T13:07:06.610Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。EB05-055・SR/P・パラレル/枠あり/猫背景/illust:Kentaro Yabukiを照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 260000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z745622358",
+          "sold_at": "2026-12-15",
+          "checked_at": "2026-12-21T13:05:58.631Z",
+          "source": "Yahoo!フリマの個別ページで価格・購入日時・PSA10の単品取引を確認。",
+          "note": "日本語版ワンピースカード単品。EB05-055・SR/P・パラレル/枠あり/猫背景/illust:Kentaro Yabukiを照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 330000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z742481684",
+          "sold_at": "2026-12-10",
+          "checked_at": "2026-12-21T13:11:00.565Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。EB05-055・SR/P・パラレル/枠あり/猫背景/illust:Kentaro Yabukiを照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-promo-7344eb4edb2b274e58ad5b13",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 199500,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z748594138",
+          "sold_at": "2026-12-20",
+          "checked_at": "2026-12-21T13:12:11.841Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP16-032・SR・フラッグシップバトル2026 7月優勝記念品（公式画像 p2）を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 239999,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z739874628",
+          "sold_at": "2026-12-13",
+          "checked_at": "2026-12-21T13:12:11.841Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP16-032・SR・フラッグシップバトル2026 7月優勝記念品（公式画像 p2）を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 225000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z742278904",
+          "sold_at": "2026-12-08",
+          "checked_at": "2026-12-21T13:11:00.565Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP16-032・SR・フラッグシップバトル2026 7月優勝記念品（公式画像 p2）を照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-promo-3181ab5853eb24d64b5125db",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 14900,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z752120110",
+          "sold_at": "2026-12-20",
+          "checked_at": "2026-12-21T13:07:06.610Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP15-113・SR・フラッグシップバトル2026 7月ベスト8記念品（公式画像 p2）を照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cr-op-ec59e75ea975c6e3f588",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 115000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z746060660",
+          "sold_at": "2026-12-19",
+          "checked_at": "2026-12-21T13:07:06.610Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。EB05-010・L/SP・パラレル/SP/漫画背景を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 110500,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z749098568",
+          "sold_at": "2026-12-19",
+          "checked_at": "2026-12-21T13:08:57.977Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。EB05-010・L/SP・パラレル/SP/漫画背景を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 150000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z748597600",
+          "sold_at": "2026-12-16",
+          "checked_at": "2026-12-21T13:05:58.631Z",
+          "source": "Yahoo!フリマの個別ページで価格・購入日時・PSA10の単品取引を確認。",
+          "note": "日本語版ワンピースカード単品。EB05-010・L/SP・パラレル/SP/漫画背景を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 114000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z748231172",
+          "sold_at": "2026-12-15",
+          "checked_at": "2026-12-21T13:10:13.310Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。EB05-010・L/SP・パラレル/SP/漫画背景を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 125000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z747945056",
+          "sold_at": "2026-12-15",
+          "checked_at": "2026-12-21T13:10:13.310Z",
+          "source": "Yahoo!フリマの個別ページで価格・購入日時・PSA10の単品取引を確認。",
+          "note": "日本語版ワンピースカード単品。EB05-010・L/SP・パラレル/SP/漫画背景を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 129999,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z747471616",
+          "sold_at": "2026-12-15",
+          "checked_at": "2026-12-21T13:08:57.977Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。EB05-010・L/SP・パラレル/SP/漫画背景を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 125800,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z746844804",
+          "sold_at": "2026-12-13",
+          "checked_at": "2026-12-21T13:08:57.977Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。EB05-010・L/SP・パラレル/SP/漫画背景を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 138000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z743958034",
+          "sold_at": "2026-12-12",
+          "checked_at": "2026-12-21T13:08:57.978Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。EB05-010・L/SP・パラレル/SP/漫画背景を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 133000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z744140954",
+          "sold_at": "2026-12-12",
+          "checked_at": "2026-12-21T13:08:57.978Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。EB05-010・L/SP・パラレル/SP/漫画背景を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 133800,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z744744594",
+          "sold_at": "2026-12-12",
+          "checked_at": "2026-12-21T13:08:57.978Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。EB05-010・L/SP・パラレル/SP/漫画背景を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 132000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z743457946",
+          "sold_at": "2026-12-11",
+          "checked_at": "2026-12-21T13:05:58.631Z",
+          "source": "Yahoo!フリマの個別ページで価格・購入日時・PSA10の単品取引を確認。",
+          "note": "日本語版ワンピースカード単品。EB05-010・L/SP・パラレル/SP/漫画背景を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 148000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z742403480",
+          "sold_at": "2026-12-09",
+          "checked_at": "2026-12-21T13:08:57.978Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。EB05-010・L/SP・パラレル/SP/漫画背景を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 145000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z743089022",
+          "sold_at": "2026-12-09",
+          "checked_at": "2026-12-21T13:08:57.978Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。EB05-010・L/SP・パラレル/SP/漫画背景を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 155000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z742225222",
+          "sold_at": "2026-12-09",
+          "checked_at": "2026-12-21T13:10:13.310Z",
+          "source": "Yahoo!フリマの個別ページで価格・購入日時・PSA10の単品取引を確認。",
+          "note": "日本語版ワンピースカード単品。EB05-010・L/SP・パラレル/SP/漫画背景を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 135000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z739464594",
+          "sold_at": "2026-12-08",
+          "checked_at": "2026-12-21T13:05:58.631Z",
+          "source": "Yahoo!フリマの個別ページで価格・購入日時・PSA10の単品取引を確認。",
+          "note": "日本語版ワンピースカード単品。EB05-010・L/SP・パラレル/SP/漫画背景を照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-promo-88a1aac6a186042cd6437641",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 15000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z749553372",
+          "sold_at": "2026-12-19",
+          "checked_at": "2026-12-21T13:07:06.610Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。EB03-006・R・プロモーションパックEX Vol.4（公式画像 p1）を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 19800,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z741510360",
+          "sold_at": "2026-12-08",
+          "checked_at": "2026-12-21T13:11:00.565Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。EB03-006・R・プロモーションパックEX Vol.4（公式画像 p1）を照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-promo-69ba614b2011e07ee42c5b42",
+      "observations": [
+        {
+          "market": "Yahoo!オークション",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 13000,
+          "url": "https://auctions.yahoo.co.jp/jp/auction/g1256397234",
+          "sold_at": "2026-12-18",
+          "checked_at": "2026-12-21T13:07:06.610Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。P-043・P・週刊少年ジャンプ付録(2023年8月7日売)を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 14100,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z748513092",
+          "sold_at": "2026-12-17",
+          "checked_at": "2026-12-21T13:12:11.841Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。P-043・P・週刊少年ジャンプ付録(2023年8月7日売)を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 14990,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z745315262",
+          "sold_at": "2026-12-13",
+          "checked_at": "2026-12-21T13:12:11.841Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。P-043・P・週刊少年ジャンプ付録(2023年8月7日売)を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 15999,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z744834300",
+          "sold_at": "2026-12-12",
+          "checked_at": "2026-12-21T13:12:11.841Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。P-043・P・週刊少年ジャンプ付録(2023年8月7日売)を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 16000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z743612360",
+          "sold_at": "2026-12-11",
+          "checked_at": "2026-12-21T13:11:00.565Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。P-043・P・週刊少年ジャンプ付録(2023年8月7日売)を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 15600,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z743609644",
+          "sold_at": "2026-12-11",
+          "checked_at": "2026-12-21T13:12:11.841Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。P-043・P・週刊少年ジャンプ付録(2023年8月7日売)を照合。"
+        },
+        {
+          "market": "Yahoo!オークション",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 15500,
+          "url": "https://auctions.yahoo.co.jp/jp/auction/s1255198375",
+          "sold_at": "2026-12-09",
+          "checked_at": "2026-12-21T13:11:00.565Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。P-043・P・週刊少年ジャンプ付録(2023年8月7日売)を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 12500,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z743349276",
+          "sold_at": "2026-12-09",
+          "checked_at": "2026-12-21T13:11:00.565Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。P-043・P・週刊少年ジャンプ付録(2023年8月7日売)を照合。"
+        }
+      ]
+    },
+    {
+      "id": "psa-market-20261129-onepiece-op05-069",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 135000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z749263946",
+          "sold_at": "2026-12-18",
+          "checked_at": "2026-12-21T13:12:11.841Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP05-069・None・コミパラを照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 129999,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z748040142",
+          "sold_at": "2026-12-16",
+          "checked_at": "2026-12-21T13:08:57.977Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP05-069・None・コミパラを照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 120000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z743698304",
+          "sold_at": "2026-12-10",
+          "checked_at": "2026-12-21T13:10:43.288Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP05-069・None・コミパラを照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cr-op-2b746b455bbe97f7dc39",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 300000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z749532166",
+          "sold_at": "2026-12-18",
+          "checked_at": "2026-12-21T13:07:06.610Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP18-065・SR/P・神の騎士団背景を照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-promo-a50ed7ef0cb6966c636e9040",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 14500,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z748328634",
+          "sold_at": "2026-12-18",
+          "checked_at": "2026-12-21T13:07:06.610Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP06-093・SR・フラッグシップバトル2024 1月ベスト8記念品（公式画像 p2）を照合。"
+        }
+      ]
+    },
+    {
+      "id": "psa-market-20261129-onepiece-eb03-061",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 113000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z750145292",
+          "sold_at": "2026-12-18",
+          "checked_at": "2026-12-21T13:08:57.977Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。EB03-061・None・コミパラを照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 108000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z749576354",
+          "sold_at": "2026-12-17",
+          "checked_at": "2026-12-21T13:08:57.977Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。EB03-061・None・コミパラを照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 147800,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z746907310",
+          "sold_at": "2026-12-13",
+          "checked_at": "2026-12-21T13:08:57.977Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。EB03-061・None・コミパラを照合。"
+        },
+        {
+          "market": "Yahoo!オークション",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 144000,
+          "url": "https://auctions.yahoo.co.jp/jp/auction/n1255278624",
+          "sold_at": "2026-12-09",
+          "checked_at": "2026-12-21T13:10:43.289Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。EB03-061・None・コミパラを照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-2d4805c7fc67ff8125360a04",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 162000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z748624968",
+          "sold_at": "2026-12-16",
+          "checked_at": "2026-12-21T13:07:43.918Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP17-079・L/SP・パラレル/漫画背景/漫画絵を照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-beaf6e248dc976333664fd43",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 279999,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z725193044",
+          "sold_at": "2026-12-16",
+          "checked_at": "2026-12-21T13:07:43.918Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。EB01-006・SR/SP・パラレル/漫画背景/漫画絵を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 265000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z704100186",
+          "sold_at": "2026-12-14",
+          "checked_at": "2026-12-21T13:08:57.977Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。EB01-006・SR/SP・パラレル/漫画背景/漫画絵を照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-3018cc9cf020d87059a7cb81",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 200000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z748772172",
+          "sold_at": "2026-12-16",
+          "checked_at": "2026-12-21T13:07:43.918Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。EB03-026・SP・パラレル/SP/タロット柄を照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cr-op-aa8530c2205d8d4fc191",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 193000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z743346508",
+          "sold_at": "2026-12-15",
+          "checked_at": "2026-12-21T13:07:43.918Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP17-022・SR/SP・パラレル/漫画背景/漫画絵を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 195000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z745417124",
+          "sold_at": "2026-12-15",
+          "checked_at": "2026-12-21T13:08:57.977Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP17-022・SR/SP・パラレル/漫画背景/漫画絵を照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-dae561692fdfa00febbb0e59",
+      "observations": [
+        {
+          "market": "Yahoo!オークション",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 150000,
+          "url": "https://auctions.yahoo.co.jp/jp/auction/o1256315394",
+          "sold_at": "2026-12-15",
+          "checked_at": "2026-12-21T13:07:43.918Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP09-093・SR/SP・パラレル/漫画背景/漫画絵を照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-promo-f2e77bc5b4b0f0ae3f92a3ec",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 17999,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z735806482",
+          "sold_at": "2026-12-15",
+          "checked_at": "2026-12-21T13:07:43.918Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP04-112・SR・フラッグシップバトル2024 7月ベスト8記念品（公式画像 p2）を照合。"
+        },
+        {
+          "market": "Yahoo!オークション",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 14001,
+          "url": "https://auctions.yahoo.co.jp/jp/auction/m1252964084",
+          "sold_at": "2026-12-08",
+          "checked_at": "2026-12-21T13:11:00.565Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP04-112・SR・フラッグシップバトル2024 7月ベスト8記念品（公式画像 p2）を照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cr-op-8e286b5d02e00708beb2",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 56000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z744702888",
+          "sold_at": "2026-12-15",
+          "checked_at": "2026-12-21T13:07:43.918Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。EB05-031・SP・パラレル/SP/illust:Hashimoto Qを照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-promo-5d371fc04e59af8552c72a2a",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 8300,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z721994102",
+          "sold_at": "2026-12-14",
+          "checked_at": "2026-12-21T13:07:43.918Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP12-031・R・フラッグシップバトル2025 10月ベスト8記念品（公式画像 p2）を照合。"
+        }
+      ]
+    },
+    {
+      "id": "psa-market-20261129-onepiece-op03-122",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 100000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z747580694",
+          "sold_at": "2026-12-14",
+          "checked_at": "2026-12-21T13:08:57.977Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP03-122・None・コミパラを照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 105000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z745491856",
+          "sold_at": "2026-12-14",
+          "checked_at": "2026-12-21T13:08:57.977Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP03-122・None・コミパラを照合。"
+        }
+      ]
+    },
+    {
+      "id": "psa-market-20261129-onepiece-eb04-044",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 86000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z743351166",
+          "sold_at": "2026-12-14",
+          "checked_at": "2026-12-21T13:08:57.977Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。EB04-044・None・コミパラを照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-34aafc3505ced9166c834488",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 328000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z741253912",
+          "sold_at": "2026-12-13",
+          "checked_at": "2026-12-21T13:08:57.978Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP09-119・SEC/SP・パラレル/漫画背景/漫画絵を照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-promo-de918088efe9467c7f62aeb1",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 6400,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z744414142",
+          "sold_at": "2026-12-12",
+          "checked_at": "2026-12-21T13:11:00.565Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。P-115・P・Vジャンプ2026年1月特大号(2025年11月20日売)を照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 6200,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z720341876",
+          "sold_at": "2026-12-11",
+          "checked_at": "2026-12-21T13:11:00.565Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。P-115・P・Vジャンプ2026年1月特大号(2025年11月20日売)を照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-promo-c1ff142dfffaf7e2d27b28ab",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 8500,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z745031942",
+          "sold_at": "2026-12-11",
+          "checked_at": "2026-12-21T13:11:00.565Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP05-067・R・「ONE PIECE CARD GAME 2nd ANNIVERSARY COMPLETE GUIDE」限定特典カード（公式画像 p2）を照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-promo-c61a12c591931792e091b320",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 7999,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z709791618",
+          "sold_at": "2026-12-11",
+          "checked_at": "2026-12-21T13:11:00.565Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。P-037・P・最強ジャンプ6月号付録(2023年5月2日売)を照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-promo-90620e33845039ca4bb8aeb2",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 10199,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z738623028",
+          "sold_at": "2026-12-11",
+          "checked_at": "2026-12-21T13:11:00.565Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP15-060・SR・フラッグシップバトル2026 4月上位記念品（公式画像 p2）を照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-promo-7b8c88cedb1f744657275f20",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 8900,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z731876224",
+          "sold_at": "2026-12-11",
+          "checked_at": "2026-12-21T13:11:00.565Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。P-065・P・勉タメジャンプ2024 WINTER付録(2023年12月8日売)を照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-promo-86a9015fb1b01d59dde5890f",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 11500,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z743497860",
+          "sold_at": "2026-12-11",
+          "checked_at": "2026-12-21T13:11:00.565Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。P-041・P・BANDAI CARD GAMES Fest23-24 World Tour TOUR FINAL in JAPAN 来場記念品（公式画像 p4）を照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-promo-5c09d5518b3d44dfd2bb0ce7",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 7000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z699481272",
+          "sold_at": "2026-12-10",
+          "checked_at": "2026-12-21T13:11:00.565Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。P-073・P・最強ジャンプ5月号応募者全員サービス(2024年4月4日売)を照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-promo-7c4b83fd6b96e206f739b99e",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 190000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z743453252",
+          "sold_at": "2026-12-09",
+          "checked_at": "2026-12-21T13:11:00.565Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。ST30-012・SR・エクストラグランドバトル2026 10月優勝記念品（公式画像 p2）を照合。"
+        }
+      ]
+    },
+    {
+      "id": "psa-market-20261129-onepiece-op10-119",
+      "observations": [
+        {
+          "market": "Yahoo!オークション",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 92800,
+          "url": "https://auctions.yahoo.co.jp/jp/auction/r1253859079",
+          "sold_at": "2026-12-09",
+          "checked_at": "2026-12-21T13:08:57.978Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP10-119・None・コミパラを照合。"
+        }
+      ]
+    },
+    {
+      "id": "psa-research-20261129-13",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 608000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z738994040",
+          "sold_at": "2026-12-07",
+          "checked_at": "2026-12-21T13:10:43.293Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。EB02-061・Noneを照合。"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 600000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z740701842",
+          "sold_at": "2026-12-07",
+          "checked_at": "2026-12-21T13:08:57.978Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。EB02-061・Noneを照合。"
+        }
+      ]
+    },
+    {
+      "id": "psa-market-20261129-onepiece-op11-118",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "condition": "PSA10",
+          "price_jpy": 6300,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z739632550",
+          "sold_at": "2026-12-07",
+          "checked_at": "2026-12-21T13:08:57.978Z",
+          "source": "Yahoo!オークション公式の終了履歴で金額・日時と該当1件の出品情報を確認。個別ページの直接確認は未実施。",
+          "note": "日本語版ワンピースカード単品。OP11-118・None・コミパラを照合。"
         }
       ]
     }

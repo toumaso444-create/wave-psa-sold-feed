@@ -1,0 +1,81 @@
+{
+ "schema_version": 4,
+ "currency": "JPY",
+ "update_mode": "observations",
+ "generated_at": "2026-12-23",
+ "generated_by": "Claude 毎日収集",
+ "cards": [
+  {
+   "id": "catalog-5e1dbdf343189f072c0c4ff5",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z700891608",
+     "sold_at": "2026-12-16",
+     "checked_at": "2026-12-23",
+     "price_jpy": 400,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-23取得",
+     "note": "出品タイトル: ONE PIECEカードゲーム クロコダイル OP01-067 SR パラレル"
+    }
+   ]
+  },
+  {
+   "id": "catalog-e8d86e8971486549d56212bb",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/h1256254608",
+     "sold_at": "2026-12-22",
+     "checked_at": "2026-12-23",
+     "price_jpy": 100,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-23取得",
+     "note": "出品タイトル: ワンピース カードゲーム ☆ ペル SR パラレル フルアート OP04-013 ☆ 赤 アラバスタ王国 ☆ ONE PIECE CARD GAME"
+    }
+   ]
+  },
+  {
+   "id": "catalog-9c93992cdb9ed3ea88f56ee4",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/c1243242327",
+     "sold_at": "2026-09-07",
+     "checked_at": "2026-12-23",
+     "price_jpy": 7425,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-23取得",
+     "note": "出品タイトル: ワンピースカードゲーム エンポリオ・イワンコフ OP02-051 SR パラレル PSA GEM MINT 10 ジェムミント 未使用"
+    }
+   ]
+  },
+  {
+   "id": "collector-e121a4fbca5652e516a84f3ec0f991c7",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z694231618",
+     "sold_at": "2026-10-19",
+     "checked_at": "2026-12-23",
+     "price_jpy": 1000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-23取得",
+     "note": "出品タイトル: ONE PIECEカードゲーム クザン OP02-121 SEC"
+    }
+   ]
+  }
+ ]
+}

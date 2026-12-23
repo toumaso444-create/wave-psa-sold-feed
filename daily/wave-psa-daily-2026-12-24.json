@@ -1,0 +1,1652 @@
+{
+ "schema_version": 4,
+ "currency": "JPY",
+ "update_mode": "observations",
+ "generated_at": "2026-12-24T08:29:33+09:00",
+ "generated_by": "Claude 毎日収集",
+ "cards": [
+  {
+   "id": "catalog-ececcd2aebe60c5509ffb79f",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z719056888",
+     "sold_at": "2026-11-08",
+     "checked_at": "2026-12-24",
+     "price_jpy": 45000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: PSA10 ジュエリー・ボニー L-SPC 金文字 ワンピースカード OP07-019"
+    }
+   ]
+  },
+  {
+   "id": "catalog-88e09f6bcdeb6d51d14a81d6",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z660254204",
+     "sold_at": "2026-12-18",
+     "checked_at": "2026-12-24",
+     "price_jpy": 350,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ポケモンカード パンプジンex SR M4 100/083"
+    }
+   ]
+  },
+  {
+   "id": "catalog-96f5ff1a0b014aea004f7841",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z680235690",
+     "sold_at": "2026-11-03",
+     "checked_at": "2026-12-24",
+     "price_jpy": 550,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカード フォクシー SR パラレル EB04-036"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/w1236288111",
+     "sold_at": "2026-10-22",
+     "checked_at": "2026-12-24",
+     "price_jpy": 380,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカードゲーム SR ★ パラレル EB04-036 フォクシー エッグヘッドクライシス ONE PIECE CARD"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/q1245998737",
+     "sold_at": "2026-10-13",
+     "checked_at": "2026-12-24",
+     "price_jpy": 400,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピース カードゲーム ☆ フォクシー SR パラレル フルアート EB04-036 ☆ 紫 フォクシー海賊団 ☆ ONE PIECE CARD GAME"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/g1224016106",
+     "sold_at": "2026-09-13",
+     "checked_at": "2026-12-24",
+     "price_jpy": 380,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカード フォクシー SR パラレル EB04-036"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z680303762",
+     "sold_at": "2026-09-12",
+     "checked_at": "2026-12-24",
+     "price_jpy": 600,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカード フォクシー SR パラレル EB04-036"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z620287544",
+     "sold_at": "2026-08-24",
+     "checked_at": "2026-12-24",
+     "price_jpy": 650,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカード フォクシー SR パラレル EB04-036"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z643563358",
+     "sold_at": "2026-08-08",
+     "checked_at": "2026-12-24",
+     "price_jpy": 600,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカード フォクシー SR パラレル EB04-036"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z648102088",
+     "sold_at": "2026-08-06",
+     "checked_at": "2026-12-24",
+     "price_jpy": 550,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカードゲーム エッグヘッドクライシス　フォクシー SR パラレル EB04-036"
+    }
+   ]
+  },
+  {
+   "id": "catalog-65a9010f356e352e53609780",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z639059534",
+     "sold_at": "2026-07-14",
+     "checked_at": "2026-12-24",
+     "price_jpy": 1800,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: 遊戯王 オシリスの天空竜 25th クォーターセンチュリーシークレットレア VP23-JP001"
+    }
+   ]
+  },
+  {
+   "id": "catalog-4616a3b5e6f8709ac5dd6446",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/j1232480220",
+     "sold_at": "2026-07-09",
+     "checked_at": "2026-12-24",
+     "price_jpy": 4752,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: 遊戯王 青眼の白龍 QC クォーターセンチュリーシークレット QCDB-JP009"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z605991692",
+     "sold_at": "2026-06-29",
+     "checked_at": "2026-12-24",
+     "price_jpy": 8000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: 遊戯王 青眼の白龍 25thSEクォーターセンチュリーシークレットレア QCDB-JP009"
+    }
+   ]
+  },
+  {
+   "id": "catalog-7742989f107d7316c0e2966c",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z677372620",
+     "sold_at": "2026-09-12",
+     "checked_at": "2026-12-24",
+     "price_jpy": 1080,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: 【315】 0270 ワンピースカード キャロット L パラレル OP08-021 二つの伝説"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z638406392",
+     "sold_at": "2026-08-06",
+     "checked_at": "2026-12-24",
+     "price_jpy": 750,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: キャロット リーダーパラレル L OP08-021 ワンピースカードゲーム"
+    }
+   ]
+  },
+  {
+   "id": "catalog-f5192b9741d578f41acc32c6",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z659652614",
+     "sold_at": "2026-08-15",
+     "checked_at": "2026-12-24",
+     "price_jpy": 9300,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: PSA10 シャーロット・プリン OP03-112 R パラレル ワンピースカード"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/v1256081690",
+     "sold_at": "2026-12-22",
+     "checked_at": "2026-12-24",
+     "price_jpy": 310,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピース カードゲーム ☆ シャーロット・プリン R パラレル フルアート OP03-112 ☆ 黄 ビッグ・マム海賊団 ☆ ONE PIECE CARD GAME"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/j1243550185",
+     "sold_at": "2026-09-15",
+     "checked_at": "2026-12-24",
+     "price_jpy": 470,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピース カードゲーム ☆ シャーロット・プリン R パラレル フルアート OP03-112 ☆ 黄 ビッグ・マム海賊団 ☆ ONE PIECE CARD GAME"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/k1241701418",
+     "sold_at": "2026-09-01",
+     "checked_at": "2026-12-24",
+     "price_jpy": 360,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピース カードゲーム ☆ シャーロット・プリン R パラレル フルアート OP03-112 ☆ 黄 ビッグ・マム海賊団 ☆ ONE PIECE CARD GAME"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/n1217049057",
+     "sold_at": "2026-08-09",
+     "checked_at": "2026-12-24",
+     "price_jpy": 500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: t170701 ワンピースカード シャーロット・プリン(パラレル/illust:Sunohara) R OP03-112"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/m1233595871",
+     "sold_at": "2026-08-09",
+     "checked_at": "2026-12-24",
+     "price_jpy": 800,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピース カードゲーム 　強大な敵【OP-03】　シャーロット・プリン　（パラレル）　１枚　　OP03-112　[R]"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z650418536",
+     "sold_at": "2026-08-01",
+     "checked_at": "2026-12-24",
+     "price_jpy": 910,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカードゲーム シャーロット・プリン R パラレル OP03-112"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z651096762",
+     "sold_at": "2026-07-27",
+     "checked_at": "2026-12-24",
+     "price_jpy": 1500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: シャーロット プリン OP03-112 R パラレル ワンピースカード"
+    }
+   ]
+  },
+  {
+   "id": "catalog-7830c703a49a69a7f0cd201f",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z724959238",
+     "sold_at": "2026-11-19",
+     "checked_at": "2026-12-24",
+     "price_jpy": 98000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: PSA10 ナミ EB03-053 SR SP ヒロインズエディション ONE PIECEカードゲーム"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/n1251081160",
+     "sold_at": "2026-11-12",
+     "checked_at": "2026-12-24",
+     "price_jpy": 92400,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: 1円スタート ナミ　EB03-053 SP PSA10"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z714329882",
+     "sold_at": "2026-11-03",
+     "checked_at": "2026-12-24",
+     "price_jpy": 103000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: 900 PSA10 ナミ SP EB03-053 ワンピースカードゲーム ヒロインズエディション"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z714314816",
+     "sold_at": "2026-10-31",
+     "checked_at": "2026-12-24",
+     "price_jpy": 105000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: PSA10 ナミ SP EB03-053 ワンピースカードゲーム ヒロインズエディション"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z707347756",
+     "sold_at": "2026-10-19",
+     "checked_at": "2026-12-24",
+     "price_jpy": 110000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカードゲーム　ナミ　SR SP　PSA10　EB03-053"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z706972774",
+     "sold_at": "2026-10-19",
+     "checked_at": "2026-12-24",
+     "price_jpy": 105000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: 581 PSA10 ナミ SP EB03-053 ワンピースカードゲーム スペシャルアート"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z706962904",
+     "sold_at": "2026-10-19",
+     "checked_at": "2026-12-24",
+     "price_jpy": 102000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: 582 PSA10 ナミ SP EB03-053 ワンピースカードゲーム スペシャルアート"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z701931628",
+     "sold_at": "2026-10-12",
+     "checked_at": "2026-12-24",
+     "price_jpy": 95000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: PSA10 ナミ SP EB03-053 ワンピースカードゲーム スペシャルアート"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z672041952",
+     "sold_at": "2026-09-24",
+     "checked_at": "2026-12-24",
+     "price_jpy": 108000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: PSA10 ナミ SP EB03-053 ワンピースカードゲーム 鑑定品"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z753457018",
+     "sold_at": "2026-12-22",
+     "checked_at": "2026-12-24",
+     "price_jpy": 40000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカードゲーム ナミ SP パラレル EB03-053 ヒロインズエディション"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z724080800",
+     "sold_at": "2026-12-09",
+     "checked_at": "2026-12-24",
+     "price_jpy": 34000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ONE PIECEカードゲーム ナミ SP パラレル EB03-053"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z701682458",
+     "sold_at": "2026-12-07",
+     "checked_at": "2026-12-24",
+     "price_jpy": 52000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ナミ SP EB03-053 ナミ パラレル ワンピースカードゲーム ヒロインズエディション SR ONE"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z727320282",
+     "sold_at": "2026-12-03",
+     "checked_at": "2026-12-24",
+     "price_jpy": 37000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: 即日発送　ワンピースカードゲーム ナミ SP パラレル EB03-053 ヒロインズエディション"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z737049988",
+     "sold_at": "2026-12-02",
+     "checked_at": "2026-12-24",
+     "price_jpy": 50000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカードゲーム ナミ SP パラレル EB03-053 ヒロインズエディション"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z723053286",
+     "sold_at": "2026-12-01",
+     "checked_at": "2026-12-24",
+     "price_jpy": 39000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ナミ EB03-053 SP パラレル ヒロインズエディション"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z728146694",
+     "sold_at": "2026-11-30",
+     "checked_at": "2026-12-24",
+     "price_jpy": 39200,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ONE PIECEカードゲーム ナミ SP パラレル EB03-053 ヒロインズエディション"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z720294182",
+     "sold_at": "2026-11-08",
+     "checked_at": "2026-12-24",
+     "price_jpy": 79980,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカードゲーム ナミ SP パラレル EB03-053 ヒロインズエディション"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z716625554",
+     "sold_at": "2026-11-02",
+     "checked_at": "2026-12-24",
+     "price_jpy": 63800,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカードゲーム ナミ SP パラレル EB03-053 ヒロインズエディション"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z711209336",
+     "sold_at": "2026-10-26",
+     "checked_at": "2026-12-24",
+     "price_jpy": 49500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカードゲーム ナミ SP パラレル EB03-053 ヒロインズエディション"
+    }
+   ]
+  },
+  {
+   "id": "catalog-cbfc8f75e222c7543f2a629b",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/w1213097995",
+     "sold_at": "2026-12-21",
+     "checked_at": "2026-12-24",
+     "price_jpy": 4400,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: 《遊戯王》　STSP-JP003　プリズマティックシークレット　閃刀姫―ロゼ　③"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/s1256650496",
+     "sold_at": "2026-12-20",
+     "checked_at": "2026-12-24",
+     "price_jpy": 4800,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: 遊戯王 閃刀姫-ロゼ プリズマティックシークレットレア STSP-JP003"
+    }
+   ]
+  },
+  {
+   "id": "psa-research-20261129-09",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z735392730",
+     "sold_at": "2026-12-20",
+     "checked_at": "2026-12-24",
+     "price_jpy": 793000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: 【PSA10】モンキー・D・ルフィ ST01-012 SR ワンピースカードゲーム　サイン　尾田栄一郎"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z732601646",
+     "sold_at": "2026-12-09",
+     "checked_at": "2026-12-24",
+     "price_jpy": 850000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: 残り1時間程度　最終価格　サイン入り　PSA10 モンキー・D・ルフィ ST01-012 SR パラレルワンピースカードゲーム"
+    }
+   ]
+  },
+  {
+   "id": "psa-market-20261129-yugioh-soi-jp001",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z700453702",
+     "sold_at": "2026-12-17",
+     "checked_at": "2026-12-24",
+     "price_jpy": 371900,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: 遊戯王 神炎皇ウリア レリーフ アルティメットレア PSA10 SOI-JP001"
+    }
+   ]
+  },
+  {
+   "id": "catalog-a83e45b8166408f0bf71b716",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/q1238503815",
+     "sold_at": "2026-07-27",
+     "checked_at": "2026-12-24",
+     "price_jpy": 132000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカードゲーム ロロノア・ゾロ SP OP06-118 SEC ★ コミックパラレル 漫画背景 トレカ ∴WU5622"
+    }
+   ]
+  },
+  {
+   "id": "collector-dcd8876a0d3acf22f4ef1876fdc1f2cd",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z699479616",
+     "sold_at": "2026-10-12",
+     "checked_at": "2026-12-24",
+     "price_jpy": 5600,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: 【特価】ワンピースカード サボ SEC OP07-118 シークレット PSA10"
+    }
+   ]
+  },
+  {
+   "id": "collector-866d6c3ef814cc1dbdc36897106a0615",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/l1254809491",
+     "sold_at": "2026-12-06",
+     "checked_at": "2026-12-24",
+     "price_jpy": 3721,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: 【PSA10】ポートガス・D・エース OP07-119 SEC ワンピースカード"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/u1254861887",
+     "sold_at": "2026-12-06",
+     "checked_at": "2026-12-24",
+     "price_jpy": 4620,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: 1円～ PSA10 ONE PIECE カードゲーム OP07-119 SEC ポートガス・D・エース"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/f1238032285",
+     "sold_at": "2026-07-25",
+     "checked_at": "2026-12-24",
+     "price_jpy": 8550,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: PSA10 ワンピースカードゲーム OP07-119 ポートガス・D・エース SEC ブースターパック 500年後の未来 ◇0937"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/b1237447549",
+     "sold_at": "2026-07-20",
+     "checked_at": "2026-12-24",
+     "price_jpy": 9250,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: PSA10 鑑定済み ワンピースカード ポートガス・D・エース OP07-119 SEC 500年後の未来 ONE PIECE JPN PORTGAS D. ACE"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/k1255166185",
+     "sold_at": "2026-12-15",
+     "checked_at": "2026-12-24",
+     "price_jpy": 100,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピース カードゲーム ☆ ポートガス・D・エース SEC OP07-119 ☆ 黄 白ひげ海賊団 ☆ ONE PIECE CARD GAME"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/s1253119739",
+     "sold_at": "2026-12-01",
+     "checked_at": "2026-12-24",
+     "price_jpy": 210,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピース カードゲーム ☆ ポートガス・D・エース SEC OP07-119 ☆ 黄 白ひげ海賊団 ☆ ONE PIECE CARD GAME"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z703576716",
+     "sold_at": "2026-10-31",
+     "checked_at": "2026-12-24",
+     "price_jpy": 300,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカード ポートガス・D・エース OP07-119 SEC"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/o1248734656",
+     "sold_at": "2026-10-20",
+     "checked_at": "2026-12-24",
+     "price_jpy": 500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピース カードゲーム ☆ ポートガス・D・エース SEC OP07-119 ☆ 黄 白ひげ海賊団 ☆ ONE PIECE CARD GAME"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/d1246945897",
+     "sold_at": "2026-10-13",
+     "checked_at": "2026-12-24",
+     "price_jpy": 100,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピース カードゲーム ☆ ポートガス・D・エース SEC OP07-119 ☆ 黄 白ひげ海賊団 ☆ ONE PIECE CARD GAME"
+    }
+   ]
+  },
+  {
+   "id": "collector-d252cfd2220b7886dcc5ba7b70466755",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/d1249787396",
+     "sold_at": "2026-10-28",
+     "checked_at": "2026-12-24",
+     "price_jpy": 5060,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: [PSA10] ワンピースカードゲーム カイドウ＆リンリン OP08-119 SEC | トレカ sD815s"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z611169872",
+     "sold_at": "2026-11-25",
+     "checked_at": "2026-12-24",
+     "price_jpy": 700,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: カイドウ&リンリン SEC [OP08-119](ブースターパック「二つの伝説」)"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/n1251551571",
+     "sold_at": "2026-11-17",
+     "checked_at": "2026-12-24",
+     "price_jpy": 170,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピース カードゲーム ☆ カイドウ＆リンリン SEC OP08-119 ☆ シークレット 紫 四皇 / 百獣海賊団 / ビッグ・マム海賊団 ☆ ONE PIECE"
+    }
+   ]
+  },
+  {
+   "id": "collector-d3ce0d0d4abae6c033be5e7ac957ecf3",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z754747822",
+     "sold_at": "2026-12-24",
+     "checked_at": "2026-12-24",
+     "price_jpy": 3220,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: PSA10 モンキー・D・ルフィ SEC OP09-119 ONE PIECEカードゲーム"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z754657128",
+     "sold_at": "2026-12-23",
+     "checked_at": "2026-12-24",
+     "price_jpy": 3167,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: PSA10 モンキー・D・ルフィ SEC OP09-119 ONE PIECEカードゲーム"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z747754510",
+     "sold_at": "2026-12-16",
+     "checked_at": "2026-12-24",
+     "price_jpy": 3600,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: PSA10 モンキー・D・ルフィ SEC OP09-119 ワンピースカードゲーム"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z739837268",
+     "sold_at": "2026-12-14",
+     "checked_at": "2026-12-24",
+     "price_jpy": 4600,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: 【PSA10】モンキー・D・ルフィ SEC OP09-119 ブースターパック 新たなる皇帝"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z696238590",
+     "sold_at": "2026-12-16",
+     "checked_at": "2026-12-24",
+     "price_jpy": 590,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: モンキー・D・ルフィ SEC OP09-119 新たなる皇帝 ワンピースカードゲーム"
+    }
+   ]
+  },
+  {
+   "id": "collector-9ba901eb7ab50907cb74f1ee6cfce724",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/d1250616808",
+     "sold_at": "2026-11-07",
+     "checked_at": "2026-12-24",
+     "price_jpy": 4161,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: 【PSA10】モンキー・D・ルフィ OP10-118 SEC 通常版 ギア4 王族の血統 2024年 日本語版 ワンピースカード ONE PIECE CARD GAME PSA鑑定済み"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/s1253119190",
+     "sold_at": "2026-12-01",
+     "checked_at": "2026-12-24",
+     "price_jpy": 220,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピース カードゲーム ☆ モンキー・D・ルフィ SEC OP10-118 ☆ 黒 ドレスローザ / 超新星 / 麦わらの一味 ☆ ONE PIECE CARD GAME"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z718619318",
+     "sold_at": "2026-11-29",
+     "checked_at": "2026-12-24",
+     "price_jpy": 370,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカードゲーム モンキー・D・ルフィ SEC OP10-118"
+    }
+   ]
+  },
+  {
+   "id": "collector-b2e4f349532268c4c265a07ef2e82c36",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/e1248727570",
+     "sold_at": "2026-11-03",
+     "checked_at": "2026-12-24",
+     "price_jpy": 100,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピース カードゲーム ☆ コビー SEC OP11-119 ☆ 黒 海軍 / SWORD ☆ ONE PIECE CARD GAME"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z662217984",
+     "sold_at": "2026-10-20",
+     "checked_at": "2026-12-24",
+     "price_jpy": 360,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカードゲーム コビー OP11-119 SEC シークレット"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z689867606",
+     "sold_at": "2026-10-20",
+     "checked_at": "2026-12-24",
+     "price_jpy": 300,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカードゲーム コビー OP11-119 SEC シークレット"
+    }
+   ]
+  },
+  {
+   "id": "collector-cdc4bd0783bc2d18965d6b606cbb9e5b",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z702759644",
+     "sold_at": "2026-11-20",
+     "checked_at": "2026-12-24",
+     "price_jpy": 980,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカードゲーム バーソロミュー・くま OP12-119 SEC シークレット"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z702212028",
+     "sold_at": "2026-11-14",
+     "checked_at": "2026-12-24",
+     "price_jpy": 800,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカード バーソロミュー・くま SEC OP12-119 師弟の絆"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z648282662",
+     "sold_at": "2026-11-13",
+     "checked_at": "2026-12-24",
+     "price_jpy": 900,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカード バーソロミュー・くま SEC OP12-119"
+    }
+   ]
+  },
+  {
+   "id": "collector-e70e769d111aa476d50dad43eebea020",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z753515376",
+     "sold_at": "2026-12-23",
+     "checked_at": "2026-12-24",
+     "price_jpy": 1800,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカード クロコダイル SEC OP14-120 蒼海の七傑 シークレット"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z753515370",
+     "sold_at": "2026-12-22",
+     "checked_at": "2026-12-24",
+     "price_jpy": 1400,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカードゲーム クロコダイル SEC OP14-120 蒼海の七傑"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z753382990",
+     "sold_at": "2026-12-21",
+     "checked_at": "2026-12-24",
+     "price_jpy": 1750,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカードゲーム クロコダイル SEC OP14-120 蒼海の七傑"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z753064758",
+     "sold_at": "2026-12-21",
+     "checked_at": "2026-12-24",
+     "price_jpy": 1780,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: 即日・翌日発送 ワンピースカードゲーム クロコダイル SEC OP14-120 蒼海の七傑"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z753324390",
+     "sold_at": "2026-12-21",
+     "checked_at": "2026-12-24",
+     "price_jpy": 1450,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカード クロコダイル SEC OP14-120 蒼海の七傑 シークレット"
+    }
+   ]
+  },
+  {
+   "id": "collector-7037429846fb271d3d751267f3574438",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z726123776",
+     "sold_at": "2026-11-17",
+     "checked_at": "2026-12-24",
+     "price_jpy": 6000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: PSA10 モンキー・D・ルフィ SEC OP15-119 ワンピースカード"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z715887782",
+     "sold_at": "2026-11-02",
+     "checked_at": "2026-12-24",
+     "price_jpy": 5000,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: PSA10 モンキー・D・ルフィ OP15-119 SEC ワンピースカード"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z696489082",
+     "sold_at": "2026-10-27",
+     "checked_at": "2026-12-24",
+     "price_jpy": 6300,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: 【PSA10】モンキー・D・ルフィ OP15-119 SEC ワンピースカード 鑑定品"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z711163890",
+     "sold_at": "2026-10-26",
+     "checked_at": "2026-12-24",
+     "price_jpy": 4500,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: PSA10 モンキー・D・ルフィ SEC OP15-119 ワンピースカード"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/p1247835629",
+     "sold_at": "2026-10-17",
+     "checked_at": "2026-12-24",
+     "price_jpy": 5750,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: PSA10 モンキー・D・ルフィ OP15-119 SEC ワンピースカードゲーム"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z696490210",
+     "sold_at": "2026-10-12",
+     "checked_at": "2026-12-24",
+     "price_jpy": 6300,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: 【PSA10】モンキー・D・ルフィ OP15-119 SEC ワンピースカード 鑑定品"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z700059378",
+     "sold_at": "2026-10-11",
+     "checked_at": "2026-12-24",
+     "price_jpy": 5300,
+     "grade": "PSA10",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: PSA10 モンキー・D・ルフィ SEC OP15-119 ワンピースカードゲーム"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z752955796",
+     "sold_at": "2026-12-21",
+     "checked_at": "2026-12-24",
+     "price_jpy": 500,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカードゲーム モンキー・D・ルフィ SEC OP15-119 シークレット"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z743239956",
+     "sold_at": "2026-12-17",
+     "checked_at": "2026-12-24",
+     "price_jpy": 400,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカードゲーム モンキー・D・ルフィ SEC OP15-119 シークレット"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/w1255170079",
+     "sold_at": "2026-12-15",
+     "checked_at": "2026-12-24",
+     "price_jpy": 320,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピース カードゲーム ☆ モンキー・D・ルフィ SEC OP15-119 ☆ 黄 空島 / 麦わらの一味 ☆ ONE PIECE CARD GAME"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z704369942",
+     "sold_at": "2026-12-01",
+     "checked_at": "2026-12-24",
+     "price_jpy": 650,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカードゲーム モンキー・D・ルフィ SEC OP15-119 神の島の冒険"
+    }
+   ]
+  },
+  {
+   "id": "collector-c9ef90bcd3824308a5280911762c1d1a",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z748161040",
+     "sold_at": "2026-12-19",
+     "checked_at": "2026-12-24",
+     "price_jpy": 720,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカードゲーム ロックス・D・ジーベック SEC OP17-118"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z750779426",
+     "sold_at": "2026-12-19",
+     "checked_at": "2026-12-24",
+     "price_jpy": 600,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ONE PIECEカードゲーム ロックス・D・ジーベック SEC OP17-118"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z743895972",
+     "sold_at": "2026-12-14",
+     "checked_at": "2026-12-24",
+     "price_jpy": 700,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ロックス・D・ジーベック SEC OP17-118 世界最強の戦士 ワンピース"
+    }
+   ]
+  },
+  {
+   "id": "collector-f461d0387213963cbf6a0a73e46b8264",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z748635068",
+     "sold_at": "2026-12-22",
+     "checked_at": "2026-12-24",
+     "price_jpy": 1050,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカードゲーム ロキ SEC OP17-119"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z752333628",
+     "sold_at": "2026-12-21",
+     "checked_at": "2026-12-24",
+     "price_jpy": 999,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカードゲーム ロキ SEC OP17-119 神の支配"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z752416890",
+     "sold_at": "2026-12-20",
+     "checked_at": "2026-12-24",
+     "price_jpy": 1000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカードゲーム ロキ SEC OP17-119 シークレット"
+    }
+   ]
+  },
+  {
+   "id": "collector-74c1d0e00ec2a782230a102c605daede",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z754033992",
+     "sold_at": "2026-12-22",
+     "checked_at": "2026-12-24",
+     "price_jpy": 1100,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカードゲーム モンキー・D・ルフィ SEC OP18-118 神の支配ONE PIECE"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z753400920",
+     "sold_at": "2026-12-22",
+     "checked_at": "2026-12-24",
+     "price_jpy": 1190,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカードゲーム モンキー・D・ルフィ SEC OP18-118"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z753542080",
+     "sold_at": "2026-12-22",
+     "checked_at": "2026-12-24",
+     "price_jpy": 1100,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカードゲーム モンキー・D・ルフィ SEC OP18-118 神の支配"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z741711986",
+     "sold_at": "2026-12-22",
+     "checked_at": "2026-12-24",
+     "price_jpy": 1000,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカードゲーム モンキー・D・ルフィ SEC OP18-118"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z753282788",
+     "sold_at": "2026-12-21",
+     "checked_at": "2026-12-24",
+     "price_jpy": 1100,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカード モンキー・D・ルフィ SEC OP18-118 神の支配"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z752767016",
+     "sold_at": "2026-12-21",
+     "checked_at": "2026-12-24",
+     "price_jpy": 1100,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカードゲーム モンキー・D・ルフィ SEC OP18-118 神の支配"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z751969814",
+     "sold_at": "2026-12-20",
+     "checked_at": "2026-12-24",
+     "price_jpy": 1100,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカード モンキー・D・ルフィ SEC OP18-118 神の支配"
+    }
+   ]
+  },
+  {
+   "id": "collector-047958da44c4f06b2c2f518e6a2b5a1a",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z750020448",
+     "sold_at": "2026-12-23",
+     "checked_at": "2026-12-24",
+     "price_jpy": 1240,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: シャムロック聖 SEC OP18-119 シークレット"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z740281026",
+     "sold_at": "2026-12-22",
+     "checked_at": "2026-12-24",
+     "price_jpy": 1350,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ONE PIECEカードゲーム シャムロック聖 SEC OP18-119 シークレット"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z753846974",
+     "sold_at": "2026-12-22",
+     "checked_at": "2026-12-24",
+     "price_jpy": 1350,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカード シャムロック聖 SEC OP18-119"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z754036430",
+     "sold_at": "2026-12-22",
+     "checked_at": "2026-12-24",
+     "price_jpy": 1300,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ONEPIECEカードゲーム シャムロック聖 SEC OP18-119 シークレットブースターパック 神の支配 ワンピースカード"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z754031416",
+     "sold_at": "2026-12-22",
+     "checked_at": "2026-12-24",
+     "price_jpy": 1380,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカードゲーム シャムロック聖 SEC OP18-119 シークレット"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z753561764",
+     "sold_at": "2026-12-22",
+     "checked_at": "2026-12-24",
+     "price_jpy": 1400,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ONE PIECEカードゲーム シャムロック聖 SEC OP18-119 シークレット"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z753484294",
+     "sold_at": "2026-12-22",
+     "checked_at": "2026-12-24",
+     "price_jpy": 1400,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: 【ワンピースカードゲーム】シャムロック聖 SEC OP18-119"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z753319342",
+     "sold_at": "2026-12-21",
+     "checked_at": "2026-12-24",
+     "price_jpy": 1400,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカードゲーム シャムロック聖 SEC OP18-119 シークレット"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z753221504",
+     "sold_at": "2026-12-21",
+     "checked_at": "2026-12-24",
+     "price_jpy": 1300,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ONE PIECEカードゲーム シャムロック聖 SEC OP18-119 シークレット"
+    }
+   ]
+  },
+  {
+   "id": "collector-72148906687248fc189c46b6f1bd14e9",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/o1243413822",
+     "sold_at": "2026-09-26",
+     "checked_at": "2026-12-24",
+     "price_jpy": 250,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ONE PIECE ワンピース 多色 モンキー・D・ルフィ OP01-003 L"
+    },
+    {
+     "type": "sold",
+     "market": "Yahoo!オークション",
+     "url": "https://auctions.yahoo.co.jp/jp/auction/u1231323093",
+     "sold_at": "2026-08-06",
+     "checked_at": "2026-12-24",
+     "price_jpy": 80,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカード【L モンキー・D・ルフィ OP01-003】計1枚"
+    }
+   ]
+  },
+  {
+   "id": "collector-81ea6f7efad707e7bd140eb0ed994e2c",
+   "observations": [
+    {
+     "type": "sold",
+     "market": "Yahoo!フリマ",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z625964846",
+     "sold_at": "2026-07-04",
+     "checked_at": "2026-12-24",
+     "price_jpy": 400,
+     "grade": "raw",
+     "condition": null,
+     "verified": true,
+     "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2026-12-24取得",
+     "note": "出品タイトル: ワンピースカードゲーム お玉 OP01-006 UC"
+    }
+   ]
+  }
+ ]
+}

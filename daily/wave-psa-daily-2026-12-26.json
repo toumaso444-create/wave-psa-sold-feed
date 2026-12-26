@@ -1,0 +1,1448 @@
+{
+  "schema_version": 4,
+  "currency": "JPY",
+  "update_mode": "observations",
+  "generated_at": "2026-12-26T17:42:24+09:00",
+  "generated_by": "ChatGPT: 2026-12-26 JST 当日の5作品国内個別実成約。版・数量・型番・価格・日時を照合し、素体は良好状態のみ。個別ページと終了一覧のみの根拠は区別。",
+  "cards": [
+    {
+      "id": "catalog-ec10ee075384b498a17e0a8e",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z754234776",
+          "sold_at": "2026-12-26T12:57:30+09:00",
+          "price_jpy": 15800,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!フリマ個別ページSOLD・購入日時・金額・説明照合",
+          "note": "日本語シングル LPST-JP009 PSE STAMP EDITION・PSA10 GEM MT",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "catalog-ygo-pack-8a7caa548e72b50d07b41d",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z739354674",
+          "sold_at": "2026-12-26T16:36:25+09:00",
+          "price_jpy": 3000,
+          "grade": "raw",
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!フリマ個別ページSOLD・購入日時・金額・説明照合",
+          "note": "RV02-JP028 PSE 日本語シングル。傷やプレイ用記載なし。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "catalog-567c19c9016bfa0aca1c7243",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755831022",
+          "sold_at": "2026-12-26T15:27:03+09:00",
+          "price_jpy": 11000,
+          "grade": "raw",
+          "condition": "未使用に近い",
+          "source": "Yahoo!フリマ個別ページSOLD・購入日時・金額・説明照合",
+          "note": "出品説明にオーバーフレームPSE明記、カタログ一意、目立つ傷汚れなし。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "catalog-op-official-p-041-r1",
+      "observations": [
+        {
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/m1257186648",
+          "sold_at": "2026-12-26T03:37:00+09:00",
+          "price_jpy": 6500,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!個別終了ページ・公式終了相場",
+          "note": "ST18再録版、1枚、12入札、個別終了時刻確認。商品説明とシリーズがST18を明記。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "catalog-op-official-op09-061-p1",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z741247380",
+          "sold_at": "2026-12-26T14:05:00+09:00",
+          "price_jpy": 11000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!個別終了ページ・公式終了相場",
+          "note": "新たなる皇帝 リーダーパラレル、単品1枚。個別ブランド・商品説明のシリーズでp1版確定（p2=ST26、p3=プロモ）。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z706533236",
+          "sold_at": "2026-12-26T14:09:00+09:00",
+          "price_jpy": 12700,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了相場・個別成約URL（一覧で確認）",
+          "note": "終了一覧タイトルにOP09新たなる皇帝 リーダーパラレル明記。個別ページ未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "catalog-promo-f59acac8d4cf2ca2e3ba25b6",
+      "observations": [
+        {
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/v1257131513",
+          "sold_at": "2026-12-26T01:34:00+09:00",
+          "price_jpy": 3601,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!個別終了ページ・公式終了相場",
+          "note": "プロモーションカードセット2025、単品日本語版、証明番号172207614、12入札。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cr-op-001a71241ebedcc37436",
+      "observations": [
+        {
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/l1257695152",
+          "sold_at": "2026-12-26T09:16:00+09:00",
+          "price_jpy": 1200,
+          "grade": "raw",
+          "condition": "未使用",
+          "source": "Yahoo!個別終了ページ・公式終了相場",
+          "note": "世界最強の戦士 リーダーパラレル、1枚、鑑定なし、明示傷なし、1入札。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cr-op-c64092af4fe521b4f8a7",
+      "observations": [
+        {
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/g1257628790",
+          "sold_at": "2026-12-26T00:29:00+09:00",
+          "price_jpy": 700,
+          "grade": "raw",
+          "condition": "未使用",
+          "source": "Yahoo!個別終了ページ・公式終了相場",
+          "note": "世界最強の戦士 Rパラレル、1枚、鑑定なし、明示傷なし、1入札。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "catalog-op-official-op13-028-p2",
+      "observations": [
+        {
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/c1256766677",
+          "sold_at": "2026-12-26T13:41:00+09:00",
+          "price_jpy": 41800,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!個別終了ページ・公式終了相場",
+          "note": "世界最強の戦士収録SP。1個・1入札・税込落札額・個別終了時刻確認。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "catalog-promo-e3c67b6ae3db93e092116633",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z739837324",
+          "sold_at": "2026-12-26T15:32:00+09:00",
+          "price_jpy": 5999,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了相場・個別成約URL（一覧で確認）",
+          "note": "交流会参加記念品、個別ページ未取得。タイトル・日時価格照合。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z732435636",
+          "sold_at": "2026-12-26T14:20:00+09:00",
+          "price_jpy": 6200,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了相場・個別成約URL（一覧で確認）",
+          "note": "交流会参加記念品、個別ページ未取得。タイトル・日時価格照合。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "catalog-promo-3153bcaff48a399b2d8d5844",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z749329766",
+          "sold_at": "2026-12-26T15:15:00+09:00",
+          "price_jpy": 6900,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了相場・個別成約URL（一覧で確認）",
+          "note": "Vジャンプ2022年9月号、個別過去キャッシュで1枚/PSA10/版確認、成約価格日時は今日の終了一覧。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "catalog-op-official-op01-024-p2",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z694708402",
+          "sold_at": "2026-12-26T14:08:00+09:00",
+          "price_jpy": 6666,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了相場・個別成約URL（一覧で確認）",
+          "note": "PRB01 ONE PIECE CARD THE BEST パラレル。非パラレル再録とは区別、個別未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "catalog-promo-ccb7127c71e3b1c147bb4727",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z754209432",
+          "sold_at": "2026-12-26T01:15:00+09:00",
+          "price_jpy": 28400,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了相場・個別成約URL（一覧で確認）",
+          "note": "少年ジャンプ2025年19号応募者全員サービス、個別ページ未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "catalog-op-official-st26-005-p1",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z731914172",
+          "sold_at": "2026-12-26T00:00:00+09:00",
+          "price_jpy": 37905,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了相場・個別成約URL（一覧で確認）",
+          "note": "神の島の冒険収録SP、過去キャッシュ個別ページ、今日の価格日時は終了一覧。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "catalog-op-official-op08-106-p1",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z745111880",
+          "sold_at": "2026-12-26T15:48:00+09:00",
+          "price_jpy": 5000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了相場・個別成約URL（一覧で確認）",
+          "note": "二つの伝説 SRパラレル、SP版ではない。個別未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "catalog-op-official-op08-106-p4",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z721704868",
+          "sold_at": "2026-12-26T00:24:00+09:00",
+          "price_jpy": 46000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了相場・個別成約URL（一覧で確認）",
+          "note": "新たなる皇帝収録SP、通常SRパラレルと別版、個別未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "catalog-op-official-eb03-024-p2",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z750136072",
+          "sold_at": "2026-12-26T13:51:00+09:00",
+          "price_jpy": 40200,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了相場・個別成約URL（一覧で確認）",
+          "note": "Heroines Edition SP、個別未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "catalog-op-image-b4a909dbd97561644c78",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z750922680",
+          "sold_at": "2026-12-26T13:38:00+09:00",
+          "price_jpy": 34799,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了相場・個別成約URL（一覧で確認）",
+          "note": "神の島の冒険 SRパラレル NAKAuMA、個別未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z754278824",
+          "sold_at": "2026-12-26T13:37:00+09:00",
+          "price_jpy": 34000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了相場・個別成約URL（一覧で確認）",
+          "note": "神の島の冒険 SR-Pパラレル NAKAuMA、個別未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "catalog-op-image-10ee7814d1ab4ba11f43",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z733418022",
+          "sold_at": "2026-12-26T13:15:00+09:00",
+          "price_jpy": 10600,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式落札相場（ワンピースpsa検索）",
+          "note": "PSA10・SP・EB04-039で一致、個別ページ現在取得不可。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "catalog-op-official-st18-004-p1",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z713554678",
+          "sold_at": "2026-12-26T12:40:00+09:00",
+          "price_jpy": 23999,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式落札相場（ワンピースpsa検索）",
+          "note": "PSA10・SP・ST18-004、師弟の絆日本語版SP、個別ページ取得不可。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "catalog-op-official-op13-031-p1",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z743762694",
+          "sold_at": "2026-12-26T12:32:00+09:00",
+          "price_jpy": 18927,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式落札相場（ワンピースpsa検索）",
+          "note": "PSA10・SP・OP13-031、神の島の冒険、個別ページ取得不可。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "catalog-vstar-211",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756243200",
+          "sold_at": "2026-12-26T17:05:00+09:00",
+          "price_jpy": 22000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了一覧・個別成約URL（一覧で確認）",
+          "note": "単品タイトル・日本語版原本照合、個別成約ページ未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-188b4b190808ceacc80484",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755735232",
+          "sold_at": "2026-12-26T17:03:00+09:00",
+          "price_jpy": 81999,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了一覧・個別成約URL（一覧で確認）",
+          "note": "単品タイトル・日本語版原本照合、個別成約ページ未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "collector-f748688f72ec1b7eb61d3dceb9e51328",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756182884",
+          "sold_at": "2026-12-26T17:00:00+09:00",
+          "price_jpy": 10000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了一覧・個別成約URL（一覧で確認）",
+          "note": "単品タイトル・日本語版原本照合、個別成約ページ未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756222638",
+          "sold_at": "2026-12-26T16:42:00+09:00",
+          "price_jpy": 10000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了一覧・個別成約URL（一覧で確認）",
+          "note": "単品タイトル・日本語版原本照合、個別成約ページ未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "collector-e88995cd517ef1f096aef0c71c5ec336",
+      "observations": [
+        {
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/m1251407126",
+          "sold_at": "2026-12-26T16:59:00+09:00",
+          "price_jpy": 5000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!個別商品ページ・成約日時価格確認",
+          "note": "個別ページ1枚・終了日時照合。弾・レア度・名前で原本唯一該当。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-3365985b5aa9408e298a43",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756238202",
+          "sold_at": "2026-12-26T16:58:00+09:00",
+          "price_jpy": 3700,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了一覧・個別成約URL（一覧で確認）",
+          "note": "単品タイトル・日本語版原本照合、個別成約ページ未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-97ebe2a9131dd0af3d6da8",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756238988",
+          "sold_at": "2026-12-26T16:57:00+09:00",
+          "price_jpy": 4200,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!個別商品ページ・成約日時価格確認",
+          "note": "個別購入日時、1枚、PSA10照合。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-549ae443c2db6e5c9be017f6",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z660748864",
+          "sold_at": "2026-12-26T16:56:00+09:00",
+          "price_jpy": 4200,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了一覧・個別成約URL（一覧で確認）",
+          "note": "単品タイトル・日本語版原本照合、個別成約ページ未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-2e98fcb8c3ef5b253971d9",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756036262",
+          "sold_at": "2026-12-26T16:46:00+09:00",
+          "price_jpy": 38500,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了一覧・個別成約URL（一覧で確認）",
+          "note": "単品タイトル・日本語版原本照合、個別成約ページ未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-a81106b5192a794c6f082e",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756226906",
+          "sold_at": "2026-12-26T16:41:00+09:00",
+          "price_jpy": 130000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了一覧・個別成約URL（一覧で確認）",
+          "note": "単品タイトル・日本語版原本照合、個別成約ページ未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "collector-070318640893782cabebc79af70ca419",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756079192",
+          "sold_at": "2026-12-26T16:41:00+09:00",
+          "price_jpy": 31500,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了一覧・個別成約URL（一覧で確認）",
+          "note": "単品タイトル・日本語版原本照合、個別成約ページ未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "catalog-e1b250730fc8ae11ce972188",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755702858",
+          "sold_at": "2026-12-26T16:40:00+09:00",
+          "price_jpy": 21000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了一覧・個別成約URL（一覧で確認）",
+          "note": "単品タイトル・日本語版原本照合、個別成約ページ未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755701936",
+          "sold_at": "2026-12-26T02:35:00+09:00",
+          "price_jpy": 21000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!個別商品ページ・成約日時価格確認",
+          "note": "個別ページ購入日時、1枚、PSA10、M6a 127/103 SAR確認。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-2d6b773dd09409c7bbc16ddf",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755198510",
+          "sold_at": "2026-12-26T16:39:00+09:00",
+          "price_jpy": 98000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了一覧・個別成約URL（一覧で確認）",
+          "note": "単品タイトル・日本語版原本照合、個別成約ページ未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755694280",
+          "sold_at": "2026-12-26T15:48:00+09:00",
+          "price_jpy": 97500,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了一覧・個別成約URL（一覧で確認）",
+          "note": "単品タイトル・日本語版原本照合、個別成約ページ未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "collector-61dfc2dafe5832d2f50a5e576ebfe12a",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756158776",
+          "sold_at": "2026-12-26T16:37:00+09:00",
+          "price_jpy": 115000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了一覧・個別成約URL（一覧で確認）",
+          "note": "単品タイトル・日本語版原本照合、個別成約ページ未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "catalog-vstar-246",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z754611400",
+          "sold_at": "2026-12-26T16:35:00+09:00",
+          "price_jpy": 12200,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了一覧・個別成約URL（一覧で確認）",
+          "note": "単品タイトル・日本語版原本照合、個別成約ページ未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "catalog-vstar-260",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756145118",
+          "sold_at": "2026-12-26T16:35:00+09:00",
+          "price_jpy": 28000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了一覧・個別成約URL（一覧で確認）",
+          "note": "単品タイトル・日本語版原本照合、個別成約ページ未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-fb55f64861955c8e2f60b925",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z700365936",
+          "sold_at": "2026-12-26T16:35:00+09:00",
+          "price_jpy": 6500,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了一覧・個別成約URL（一覧で確認）",
+          "note": "原本一致。旧個別ページ1枚・PSA10、今回成約は一覧根拠。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-official-49983",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755141534",
+          "sold_at": "2026-12-26T16:30:00+09:00",
+          "price_jpy": 9200,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了一覧・個別成約URL（一覧で確認）",
+          "note": "単品タイトル・日本語版原本照合、個別成約ページ未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-official-49992",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z752619962",
+          "sold_at": "2026-12-26T16:30:00+09:00",
+          "price_jpy": 4800,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了一覧・個別成約URL（一覧で確認）",
+          "note": "単品タイトル・日本語版原本照合、個別成約ページ未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-official-43362-b985c39e",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z749034872",
+          "sold_at": "2026-12-26T16:24:00+09:00",
+          "price_jpy": 9500,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了一覧・個別成約URL（一覧で確認）",
+          "note": "マスターボールミラー、通常Cと区別。個別取得未確認。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-db22a9a4a813a18731d9ee",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z728362528",
+          "sold_at": "2026-12-26T16:21:00+09:00",
+          "price_jpy": 7200,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了一覧・個別成約URL（一覧で確認）",
+          "note": "単品タイトル・日本語版原本照合、個別成約ページ未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-3ff33ca9b7e83d5d401f9c",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z741597052",
+          "sold_at": "2026-12-26T16:20:00+09:00",
+          "price_jpy": 6600,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了一覧・個別成約URL（一覧で確認）",
+          "note": "旧個別ページ1枚・PSA10、今回成約は一覧根拠。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "catalog-vmax-s8b-258-184",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756179796",
+          "sold_at": "2026-12-26T16:18:00+09:00",
+          "price_jpy": 16000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了一覧・個別成約URL（一覧で確認）",
+          "note": "単品タイトル・日本語版原本照合、個別成約ページ未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-7959e5fd5b9b5cb8c3bb50",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755579812",
+          "sold_at": "2026-12-26T16:08:00+09:00",
+          "price_jpy": 28000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了一覧・個別成約URL（一覧で確認）",
+          "note": "単品タイトル・日本語版原本照合、個別成約ページ未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-49be50bfb099160ab7bee0d1",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756200738",
+          "sold_at": "2026-12-26T16:06:00+09:00",
+          "price_jpy": 17500,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了一覧・個別成約URL（一覧で確認）",
+          "note": "単品タイトル・日本語版原本照合、個別成約ページ未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-c9cc10689e672a7add6ef2",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756098848",
+          "sold_at": "2026-12-26T16:02:00+09:00",
+          "price_jpy": 69900,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了一覧・個別成約URL（一覧で確認）",
+          "note": "単品タイトル・日本語版原本照合、個別成約ページ未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755808844",
+          "sold_at": "2026-12-26T15:31:00+09:00",
+          "price_jpy": 69999,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了一覧・個別成約URL（一覧で確認）",
+          "note": "単品タイトル・日本語版原本照合、個別成約ページ未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-0bea72bb7758cb75c34cb3",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755311200",
+          "sold_at": "2026-12-26T15:54:00+09:00",
+          "price_jpy": 44600,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了一覧・個別成約URL（一覧で確認）",
+          "note": "単品タイトル・日本語版原本照合、個別成約ページ未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "collector-34a1d9ff7a39da7e3a87d6d4013ed251",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756088378",
+          "sold_at": "2026-12-26T15:49:00+09:00",
+          "price_jpy": 6500,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了一覧・個別成約URL（一覧で確認）",
+          "note": "単品タイトル・日本語版原本照合、個別成約ページ未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-427952f4e938687eb1b13e",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756185394",
+          "sold_at": "2026-12-26T15:44:00+09:00",
+          "price_jpy": 92000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了一覧・個別成約URL（一覧で確認）",
+          "note": "単品タイトル・日本語版原本照合、個別成約ページ未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-6f73f0b723bc12d337127c",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756170028",
+          "sold_at": "2026-12-26T15:43:00+09:00",
+          "price_jpy": 41500,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了一覧・個別成約URL（一覧で確認）",
+          "note": "単品タイトル・日本語版原本照合、個別成約ページ未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-abf89a005f95c870266e4e1d",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755928320",
+          "sold_at": "2026-12-26T15:40:00+09:00",
+          "price_jpy": 4555,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了一覧・個別成約URL（一覧で確認）",
+          "note": "単品タイトル・日本語版原本照合、個別成約ページ未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756147878",
+          "sold_at": "2026-12-26T15:39:00+09:00",
+          "price_jpy": 4500,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了一覧・個別成約URL（一覧で確認）",
+          "note": "単品タイトル・日本語版原本照合、個別成約ページ未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "catalog-b0e6fe7fe57e0c22195a212e",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z751471308",
+          "sold_at": "2026-12-26T15:37:00+09:00",
+          "price_jpy": 16300,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了一覧・個別成約URL（一覧で確認）",
+          "note": "単品タイトル・日本語版原本照合、個別成約ページ未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "collector-ac9254509130e93517be1ae0e090ae1b",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z753984822",
+          "sold_at": "2026-12-26T15:35:00+09:00",
+          "price_jpy": 43000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了一覧・個別成約URL（一覧で確認）",
+          "note": "単品タイトル・日本語版原本照合、個別成約ページ未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "catalog-d9bc655737a1f449c57db820",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755800574",
+          "sold_at": "2026-12-26T15:35:00+09:00",
+          "price_jpy": 26600,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了一覧・個別成約URL（一覧で確認）",
+          "note": "単品タイトル・日本語版原本照合、個別成約ページ未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-70eef1fa404970156a02b20c",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z752813712",
+          "sold_at": "2026-12-26T16:01:00+09:00",
+          "price_jpy": 299000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了一覧・個別成約URL（一覧で確認）",
+          "note": "ムンク展プロモ・日本語版原本照合、個別未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-7cf40c283214651c5fc1b60e",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z750638008",
+          "sold_at": "2026-12-26T15:58:00+09:00",
+          "price_jpy": 3900,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了一覧・個別成約URL（一覧で確認）",
+          "note": "単品タイトル・日本語版原本照合、個別成約ページ未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-3ef308b0c22795b6201f6915",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z722891078",
+          "sold_at": "2026-12-26T15:52:00+09:00",
+          "price_jpy": 150000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!オークション公式終了一覧・個別成約URL（一覧で確認）",
+          "note": "旧個別ページ掲載を確認、今回成約は一覧根拠。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "catalog-2f02a511974ea5e02d210b40",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756237142",
+          "sold_at": "2026-12-26T17:02:00+09:00",
+          "price_jpy": 2100,
+          "grade": "raw",
+          "condition": "未使用",
+          "source": "Yahoo!個別商品ページ・成約日時価格確認",
+          "note": "個別ページ購入日時・1枚・未鑑定・説明照合。未使用。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "collector-53529017cfcf1e2ed9f265911013581d",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756247534",
+          "sold_at": "2026-12-26T17:33:00+09:00",
+          "price_jpy": 2000,
+          "grade": "PSA9",
+          "condition": "PSA9",
+          "source": "Yahoo!オークション公式終了一覧・個別成約URL（一覧で確認）",
+          "note": "単品タイトル・日本語版原本照合、個別成約ページ未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "catalog-d55f51c54092a1fb9f0e29da",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756244066",
+          "sold_at": "2026-12-26T17:33:00+09:00",
+          "price_jpy": 2000,
+          "grade": "PSA9",
+          "condition": "PSA9",
+          "source": "Yahoo!オークション公式終了一覧・個別成約URL（一覧で確認）",
+          "note": "単品タイトル・日本語版原本照合、個別成約ページ未取得。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-bdec77ad3ac8a3ff259f2c",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755888132",
+          "sold_at": "2026-12-26T01:37:00+09:00",
+          "price_jpy": 9555,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!個別商品ページ・成約日時価格確認",
+          "note": "個別ページ購入日時、1枚・PSA10・S10B R確認。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "rush-lp01-jp035-ur",
+      "observations": [
+        {
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/u1249294484",
+          "sold_at": "2026-12-26T15:53:00+09:00",
+          "price_jpy": 60,
+          "grade": "raw",
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式終了一覧・個別ページで価格・終了日時・単品数量1・入札1件確認",
+          "note": "日版UR、ストア税込60円（送料別）、一般初期キズ注意のみ。具体傷記載なし。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "rush-sd0d-jp001-ur",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z660487612",
+          "sold_at": "2026-12-26T16:06:00+09:00",
+          "price_jpy": 500,
+          "grade": "raw",
+          "condition": "未使用に近い",
+          "source": "Yahoo!フリマ個別商品ページのSOLD・購入日時・価格・商品画像確認",
+          "note": "日版素体単品。タイトルUR、写真のカード番号RD/SD0D-JP001・通常枠金色名箔・イラスト確認、カタログUR一意。説明に一般注意、プレイ用指定・具体傷記載なし。ハッシュタグORRは写真・タイトル・収録品と矛盾するため不採用。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "rush-ap03-jp033-orr",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755925226",
+          "sold_at": "2026-12-26T08:22:00+09:00",
+          "price_jpy": 10300,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!フリマ個別商品ページのSOLD・購入日時・価格・PSAラベル画像確認",
+          "note": "日版単品。ラベル2026 RD/AP03 #JP033 OVER RUSH RARE GEM MT 10、PSA証明番号178528578。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z754935588",
+          "sold_at": "2026-12-26T02:45:00+09:00",
+          "price_jpy": 10300,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "source": "Yahoo!フリマ個別商品ページのSOLD・購入日時・価格・PSAラベル画像確認",
+          "note": "日版単品。ラベル2026 RD/AP03 #JP033 OVER RUSH RARE GEM MT 10、PSA証明番号177978566。08:22のカードとは別個体。",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "ua-ua51bt-slg-1-032-p1",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z673152166",
+          "sold_at": "2026-12-26T13:29:49+09:00",
+          "price_jpy": 3280,
+          "grade": "raw",
+          "condition": "未使用",
+          "source": "Yahoo!フリマ個別ページSOLD・購入日時・価格、説明の型番/星と単品を照合",
+          "note": "日本語版、俺だけレベルアップな件、パラレル1、1枚、開封後未使用",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "ua-ex18bt-mgs-2-031-p1",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z737322282",
+          "sold_at": "2026-12-26T10:43:37+09:00",
+          "price_jpy": 650,
+          "grade": "raw",
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!フリマ個別ページSOLD・購入日時・価格と説明の型番・Rパラレル照合",
+          "note": "日本語版、物語シリーズVol.2 R★パラレル1、単品、スリーブ保管",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "ua-ex18bt-mgs-2-027-p1",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z747489852",
+          "sold_at": "2026-12-26T10:36:50+09:00",
+          "price_jpy": 810,
+          "grade": "raw",
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!フリマ個別ページSOLD・購入日時・価格、説明の型番・Rパラレル、商品仕様1枚・グレーディングなし",
+          "note": "日本語版、物語シリーズVol.2 R★パラレル1、スリーブ保管",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z750849524",
+          "sold_at": "2026-12-26T15:33:39+09:00",
+          "price_jpy": 880,
+          "grade": "raw",
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!フリマ個別SOLD/購入日時/価格、商品画像が先に照合したEX18BT/MGS-2-027 R★絵柄と一致",
+          "note": "日本語版、物語Vol.2パラレル1、同日別URLの成約",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "ua-ua59bt-upd-1-021-p1",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z747247262",
+          "sold_at": "2026-12-26T07:37:06+09:00",
+          "price_jpy": 1050,
+          "grade": "raw",
+          "condition": "未使用に近い",
+          "source": "Yahoo!フリマ個別ページSOLD・購入日時・価格、説明の同作R★パラレル・商品仕様1枚・グレーディングなし、カタログ唯一の同名R★版照合",
+          "note": "日本語版、ウマ娘、開封後スリーブ保管、目立つ傷汚れなし",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "ua-ex14bt-mcr-2-045-p1",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z719484226",
+          "sold_at": "2026-12-26T13:22:38+09:00",
+          "price_jpy": 23999,
+          "grade": "raw",
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!フリマ個別ページSOLD・購入日時・価格・condition=used20、商品仕様1枚・グレーディングなし、タイトル型番・星と原本ID一致",
+          "note": "日本語版マクロス、パラレル1。説明に一般的な製造初期傷・見落とし注意、個別傷記載なし",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "ua-uapr-dgm-1-009",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z751552624",
+          "sold_at": "2026-12-26T04:38:48+09:00",
+          "price_jpy": 8100,
+          "grade": "raw",
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!フリマ個別SOLD/購入日時/価格/1枚・グレーディングなし・公式画像2版比較",
+          "note": "D.Gray-man ユニオンレア争奪戦 入賞版（WINNER文字なし）、日本語、スリーブ保管",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "ua-ua59bt-upd-1-ap01",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755818894",
+          "sold_at": "2026-12-26T00:05:55+09:00",
+          "price_jpy": 2700,
+          "grade": "raw",
+          "condition": "未使用",
+          "source": "Yahoo!フリマ個別SOLD/購入日時/価格/1枚・グレーディングなし・公式画像2版比較",
+          "note": "スペシャルウィークAP通常カラー版（シリアル金色パラレルではない）、開封後スリーブ保管、説明に傷・欠けなし",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "ua-uapr-icg-ap01",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z752736236",
+          "sold_at": "2026-12-26T14:45:03+09:00",
+          "price_jpy": 1400,
+          "grade": "raw",
+          "condition": "未使用",
+          "source": "Yahoo!フリマ個別SOLD/購入日時/価格・写真の型番UAPR/ICG-AP01と公式画像完全一致",
+          "note": "ジャンプフェスタ2027プロモ、1枚、AP02ではない",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755899006",
+          "sold_at": "2026-12-26T11:25:16+09:00",
+          "price_jpy": 1200,
+          "grade": "raw",
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!フリマ個別SOLD/購入日時/価格・写真の型番AP01、公式画像完全一致",
+          "note": "ジャンプフェスタ2027プロモ、単品。一般的初期傷注意のみ、個別傷記載なし。AP02ではない",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    }
+  ]
+}

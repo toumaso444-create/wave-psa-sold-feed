@@ -2,8 +2,8 @@
   "schema_version": 4,
   "currency": "JPY",
   "update_mode": "observations",
-  "generated_at": "2026-12-26T17:42:24+09:00",
-  "generated_by": "ChatGPT: 2026-12-26 JST 当日の5作品国内個別実成約。版・数量・型番・価格・日時を照合し、素体は良好状態のみ。個別ページと終了一覧のみの根拠は区別。",
+  "generated_at": "2026-12-26T19:22:43+09:00",
+  "generated_by": "ChatGPT: 2026-12-26 JST 当日の5作品国内個別実成約。版・数量・型番・価格・日時を照合し、素体は良好状態のみ。個別ページと終了一覧のみの根拠は区別。 追加調査の当日分を追記、過去分は同梱データのみ。",
   "cards": [
     {
       "id": "catalog-ec10ee075384b498a17e0a8e",
@@ -437,6 +437,19 @@
           "type": "sold",
           "verified": true,
           "checked_at": "2026-12-26T17:42:24+09:00"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756117726",
+          "sold_at": "2026-12-26T13:51:02+09:00",
+          "price_jpy": 21000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z756117726、商品名『PSA10 リザードンV SAR 211/172 VSTARユニバース ポケモンカード』、既存型番 S12a 211/172、レア SAR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
         }
       ]
     },
@@ -643,6 +656,32 @@
           "type": "sold",
           "verified": true,
           "checked_at": "2026-12-26T17:42:24+09:00"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756198614",
+          "sold_at": "2026-12-26T16:02:15+09:00",
+          "price_jpy": 4600,
+          "grade": "raw",
+          "condition": "未使用",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場（Yahoo!フリマ）終了一覧・購入終了日時・価格・出品状態。個別説明・写真未照合。型番・レア度・名称・カタログ照合",
+          "note": "日本語版 M6a 127/103 SAR、公式落札一覧タイトル: ポケモンカード ピカチュウex SAR 127/103 30th CELEBRATION。単品名、状態 未使用（出品者申告）。個別説明・写真未照合。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755690664",
+          "sold_at": "2026-12-26T12:05:15+09:00",
+          "price_jpy": 21490,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755690664、商品名『【PSA10】ピカチュウex SAR 127/103 ポケモンカード』、既存型番 M6a 127/103、レア SAR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
         }
       ]
     },
@@ -728,6 +767,19 @@
           "type": "sold",
           "verified": true,
           "checked_at": "2026-12-26T17:42:24+09:00"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756283758",
+          "sold_at": "2026-12-26T18:11:12+09:00",
+          "price_jpy": 26000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z756283758、商品名『PSA10 オリジンディアルガVSTAR UR 260/172 ポケモンカード VSTARユニバース』、既存型番 S12a 260/172、レア UR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
         }
       ]
     },
@@ -921,6 +973,19 @@
           "type": "sold",
           "verified": true,
           "checked_at": "2026-12-26T17:42:24+09:00"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755877886",
+          "sold_at": "2026-12-26T00:56:11+09:00",
+          "price_jpy": 71000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755877886、商品名『【PSA10】リザードンex SAR 349/190 シャイニートレジャーex ポケモンカード』、既存型番 SV4A 349/190、レア SAR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
         }
       ]
     },
@@ -957,6 +1022,71 @@
           "type": "sold",
           "verified": true,
           "checked_at": "2026-12-26T17:42:24+09:00"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z754707276",
+          "sold_at": "2026-12-26T17:57:06+09:00",
+          "price_jpy": 6500,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z754707276、商品名『【PSA10】コダック AR 199/193 M2a ポケモンカードゲーム』、既存型番 M2a 199/193、レア Illustration rare。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z745590412",
+          "sold_at": "2026-12-26T17:52:34+09:00",
+          "price_jpy": 6400,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z745590412、商品名『PSA10 コダック AR 199/193 ポケモンカードゲーム』、既存型番 M2a 199/193、レア Illustration rare。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756006540",
+          "sold_at": "2026-12-26T14:45:20+09:00",
+          "price_jpy": 6500,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z756006540、商品名『PSA10 コダック AR 199/193 ポケモンカード GEM MT 10』、既存型番 M2a 199/193、レア Illustration rare。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755990016",
+          "sold_at": "2026-12-26T12:56:26+09:00",
+          "price_jpy": 6200,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755990016、商品名『PSA10 コダック AR 199/193 ポケモンカードゲーム GEM MT 10』、既存型番 M2a 199/193、レア Illustration rare。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755985824",
+          "sold_at": "2026-12-26T11:22:23+09:00",
+          "price_jpy": 6000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755985824、商品名『PSA10 コダック AR 199/193 M2a ポケモンカード GEM MT』、既存型番 M2a 199/193、レア Illustration rare。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
         }
       ]
     },
@@ -1024,6 +1154,19 @@
           "type": "sold",
           "verified": true,
           "checked_at": "2026-12-26T17:42:24+09:00"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756124314",
+          "sold_at": "2026-12-26T17:11:16+09:00",
+          "price_jpy": 4680,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z756124314、商品名『PSA10 ナンジャモのカイデン 232/SV-P プロモ ポケモンカード』、既存型番 232/SV-P、レア PROMO。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
         }
       ]
     },
@@ -1042,6 +1185,19 @@
           "type": "sold",
           "verified": true,
           "checked_at": "2026-12-26T17:42:24+09:00"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756207404",
+          "sold_at": "2026-12-26T16:26:53+09:00",
+          "price_jpy": 1300,
+          "grade": "raw",
+          "condition": "未使用",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!フリマ個別SOLD/購入日時・価格、型番・レア度・名称・出品説明照合",
+          "note": "日本語版 M6a 132/103 SAR、出品タイトル・説明・カタログ照合、単品。状態: 出品者申告 未使用。"
         }
       ]
     },
@@ -1441,6 +1597,2348 @@
           "type": "sold",
           "verified": true,
           "checked_at": "2026-12-26T17:42:24+09:00"
+        }
+      ]
+    },
+    {
+      "id": "catalog-b9982181a222ece6946d46b0",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755875544",
+          "sold_at": "2026-12-26T19:13:22+09:00",
+          "price_jpy": 1280,
+          "grade": "raw",
+          "condition": "未使用",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!フリマ個別SOLD/購入日時・価格、型番・レア度・名称・出品説明照合",
+          "note": "日本語版 M3 112/080 SAR、出品タイトル・説明・カタログ照合、単品。状態: 出品者申告 未使用。 状態コードNEWは公式終了一覧で確認、個別SOLDページで購入日時・商品説明・日本語・シングルカード明記を確認。写真未照合。"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-839eedaddd712b5fdd986b",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z666292972",
+          "sold_at": "2026-12-26T19:07:49+09:00",
+          "price_jpy": 3100,
+          "grade": "raw",
+          "condition": "未使用に近い",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!フリマ個別SOLD/購入日時・価格、型番・レア度・名称・出品説明照合",
+          "note": "日本語版 SV2A 185/165 SR、出品タイトル・説明・カタログ照合、単品。状態: 出品者申告 未使用に近い。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-975269dfb7cb004647ed69e5",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z753844484",
+          "sold_at": "2026-12-26T18:53:08+09:00",
+          "price_jpy": 700,
+          "grade": "raw",
+          "condition": "未使用に近い",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!フリマ個別SOLD/購入日時・価格、型番・レア度・名称・出品説明照合",
+          "note": "日本語版 SV6a 075/064 AR、出品タイトル・説明・カタログ照合、単品。状態: 出品者申告 未使用に近い。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-3a2c9503b244ebe19a2bac0c",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z752662466",
+          "sold_at": "2026-12-26T17:54:12+09:00",
+          "price_jpy": 500,
+          "grade": "raw",
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!フリマ個別SOLD/購入日時・価格、型番・レア度・名称・出品説明照合",
+          "note": "日本語版 M5 101/081 SR、出品タイトル・説明・カタログ照合、単品。状態: 出品者申告 目立った傷や汚れなし。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-495b28c3818e07e3dd41be12",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z754779488",
+          "sold_at": "2026-12-26T17:47:47+09:00",
+          "price_jpy": 350,
+          "grade": "raw",
+          "condition": "未使用に近い",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!フリマ個別SOLD/購入日時・価格、型番・レア度・名称・出品説明照合",
+          "note": "日本語版 M6a 121/103 AR、出品タイトル・説明・カタログ照合、単品。状態: 出品者申告 未使用に近い。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-b835b881f6bddeca0fac1992",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z753955440",
+          "sold_at": "2026-12-26T16:12:10+09:00",
+          "price_jpy": 500,
+          "grade": "raw",
+          "condition": "未使用",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場（Yahoo!フリマ）終了一覧・購入終了日時・価格・出品状態。個別説明・写真未照合。型番・レア度・名称・カタログ照合",
+          "note": "日本語版 M6 084/076 AR、公式落札一覧タイトル: ポケモンカード グラードン AR 084/076 M6 ストームエメラルダ。単品名、状態 未使用（出品者申告）。個別説明・写真未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-78c175901d50537d1a6bcb9f",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z753561274",
+          "sold_at": "2026-12-26T13:32:42+09:00",
+          "price_jpy": 1500,
+          "grade": "raw",
+          "condition": "未使用",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場（Yahoo!フリマ）終了一覧・購入終了日時・価格・出品状態。個別説明・写真未照合。型番・レア度・名称・カタログ照合",
+          "note": "日本語版 M3 100/080 SR、公式落札一覧タイトル: ポケモンカード ニャースex SR 100/080 ムニキスゼロ。単品名、状態 未使用（出品者申告）。個別説明・写真未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-934e51cb235746d39920cf71",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756074996",
+          "sold_at": "2026-12-26T13:13:38+09:00",
+          "price_jpy": 400,
+          "grade": "raw",
+          "condition": "未使用",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場（Yahoo!フリマ）終了一覧・購入終了日時・価格・出品状態。個別説明・写真未照合。型番・レア度・名称・カタログ照合",
+          "note": "日本語版 M7 089/078 AR、公式落札一覧タイトル: ポケモンカード ペルシアン AR 089/078 ハドウシーカー。単品名、状態 未使用（出品者申告）。個別説明・写真未照合。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755730898",
+          "sold_at": "2026-12-26T04:19:26+09:00",
+          "price_jpy": 399,
+          "grade": "raw",
+          "condition": "未使用",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場（Yahoo!フリマ）終了一覧・購入終了日時・価格・出品状態。個別説明・写真未照合。型番・レア度・名称・カタログ照合",
+          "note": "日本語版 M7 089/078 AR、公式落札一覧タイトル: ポケモンカードゲームの拡張パック「ハドウシーカー(M7)」収録のペルシアン AR(089/078)。単品名、状態 未使用（出品者申告）。個別説明・写真未照合。"
+        }
+      ]
+    },
+    {
+      "id": "psa-market-20261129-pokemon-m2a-250-193",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755719048",
+          "sold_at": "2026-12-26T12:12:24+09:00",
+          "price_jpy": 14444,
+          "grade": "raw",
+          "condition": "未使用",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場（Yahoo!フリマ）終了一覧・購入終了日時・価格・出品状態。個別説明・写真未照合。型番・レア度・名称・カタログ照合",
+          "note": "日本語版 M2a 250/193 MUR、公式落札一覧タイトル: ポケモンカード メガカイリューex MUR 250/193 ゴールド。単品名、状態 未使用（出品者申告）。個別説明・写真未照合。"
+        }
+      ]
+    },
+    {
+      "id": "collector-4f179150941905f87aebaeb0a7d36f0a",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z711418988",
+          "sold_at": "2026-12-26T10:36:56+09:00",
+          "price_jpy": 670,
+          "grade": "raw",
+          "condition": "未使用",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場（Yahoo!フリマ）終了一覧・購入終了日時・価格・出品状態。個別説明・写真未照合。型番・レア度・名称・カタログ照合",
+          "note": "日本語版 M2a 210/193 AR、公式落札一覧タイトル: Nのゼクロム AR 210/193 ポケモンカードゲーム。単品名、状態 未使用（出品者申告）。個別説明・写真未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-134d634e6999844e05b0da0f",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z748924732",
+          "sold_at": "2026-12-26T09:58:46+09:00",
+          "price_jpy": 540,
+          "grade": "raw",
+          "condition": "未使用",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場（Yahoo!フリマ）終了一覧・購入終了日時・価格・出品状態。個別説明・写真未照合。型番・レア度・名称・カタログ照合",
+          "note": "日本語版 M6 096/076 SR、公式落札一覧タイトル: ポケモンカード ファイアローex SR 096/076 ストームエメラルダ。単品名、状態 未使用（出品者申告）。個別説明・写真未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-f55b7cc6cfa88211c2b63a8e",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z751579050",
+          "sold_at": "2026-12-26T08:51:34+09:00",
+          "price_jpy": 980,
+          "grade": "raw",
+          "condition": "未使用",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場（Yahoo!フリマ）終了一覧・購入終了日時・価格・出品状態。個別説明・写真未照合。型番・レア度・名称・カタログ照合",
+          "note": "日本語版 M4 098/083 SR、公式落札一覧タイトル: ポケモンカード メガゲッコウガex SR 098/083 ニンジャスピナー。単品名、状態 未使用（出品者申告）。個別説明・写真未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-1c49ca84e1fb2d0075857453",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z707443966",
+          "sold_at": "2026-12-26T08:00:40+09:00",
+          "price_jpy": 1730,
+          "grade": "raw",
+          "condition": "未使用",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場（Yahoo!フリマ）終了一覧・購入終了日時・価格・出品状態。個別説明・写真未照合。型番・レア度・名称・カタログ照合",
+          "note": "日本語版 M6 112/076 SAR、公式落札一覧タイトル: 【美品】ポケモンカード ヒガナの信頼 SAR 112/076 ストームエメラルダ。単品名、状態 未使用（出品者申告）。個別説明・写真未照合。"
+        }
+      ]
+    },
+    {
+      "id": "candidate-010",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z750921532",
+          "sold_at": "2026-12-26T07:22:09+09:00",
+          "price_jpy": 10600,
+          "grade": "raw",
+          "condition": "未使用に近い",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場（Yahoo!フリマ）終了一覧・購入終了日時・価格・出品状態。個別説明・写真未照合。型番・レア度・名称・カタログ照合",
+          "note": "日本語版 M1L 091/063 SAR、公式落札一覧タイトル: ポケモンカード リーリエの決心 SAR 091/063 M1L メガブレイブ 美品。単品名、状態 未使用に近い（出品者申告）。個別説明・写真未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-140db7edd2c3f87715657a60",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755880322",
+          "sold_at": "2026-12-26T05:47:36+09:00",
+          "price_jpy": 4200,
+          "grade": "raw",
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場（Yahoo!フリマ）終了一覧・購入終了日時・価格・出品状態。個別説明・写真未照合。型番・レア度・名称・カタログ照合",
+          "note": "日本語版 M6a 135/103 FUR、公式落札一覧タイトル: 【極美品】ポケモンカード ミュウex FUR 135/103。単品名、状態 目立った傷や汚れなし（出品者申告）。個別説明・写真未照合。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755702948",
+          "sold_at": "2026-12-26T17:13:02+09:00",
+          "price_jpy": 18000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755702948、商品名『PSA10 ミュウex 135/103 FUR 30th CELEBRATION ポケモンカード』、既存型番 M6a 135/103、レア FUR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756050346",
+          "sold_at": "2026-12-26T15:24:52+09:00",
+          "price_jpy": 20500,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z756050346、商品名『PSA10 ミュウex FUR 135/103 ポケモンカード 30周年記念』、既存型番 M6a 135/103、レア FUR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755867972",
+          "sold_at": "2026-12-26T01:49:48+09:00",
+          "price_jpy": 21300,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755867972、商品名『PSA10 ミュウex 135/103 FUR 30th CELEBRATION ポケモンカード』、既存型番 M6a 135/103、レア FUR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-c8a9a3d992a976456b86e67b",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/b1257406891",
+          "sold_at": "2026-12-26T19:15:09+09:00",
+          "price_jpy": 3400,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID b1257406891、商品名『PSA10 チャデス AR 068/066 強化拡張パック クリムゾンヘイズ ポケモンカード』、既存型番 SV5a 068/066、レア AR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-official-38927",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z655763600",
+          "sold_at": "2026-12-26T19:14:37+09:00",
+          "price_jpy": 13000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!フリマ個別SOLD購入日時・価格・商品写真の日本語版PSA GEM MT10、番号・絵柄照合済み",
+          "note": "個別ID z655763600、商品名『PSA10 フウロ SR 195/190 シャイニースターV ポケモンカード』、既存型番 S4A 195/190、レア SR。タイトルでPSA10・型番・カード名・レアリティ/版一致。個別ページで売却済み/終了・日時・金額照合。掲載写真PSAラベルGEM MT10、日本語版型番・絵柄、証明番号 77687505 を目視照合（PSA公式証明ページ未照合）。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z661738584",
+          "sold_at": "2026-12-26T18:58:45+09:00",
+          "price_jpy": 15000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z661738584、商品名『PSA10 フウロ SR シャイニースターV 195/190 ポケモンカード』、既存型番 S4A 195/190、レア SR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755913340",
+          "sold_at": "2026-12-26T07:20:25+09:00",
+          "price_jpy": 13200,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755913340、商品名『ポケモンカード フウロ SR シャイニースターV 195/190 PSA10』、既存型番 S4A 195/190、レア SR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z617469800",
+          "sold_at": "2026-12-26T02:00:33+09:00",
+          "price_jpy": 14500,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z617469800、商品名『PSA10 ポケモンカード フウロ SR シャイニースターV 195/190 GEM MT』、既存型番 S4A 195/190、レア SR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755279168",
+          "sold_at": "2026-12-26T01:59:58+09:00",
+          "price_jpy": 14500,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755279168、商品名『PSA10 フウロ SR シャイニースターV ポケモンカード 195/190』、既存型番 S4A 195/190、レア SR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-fa4d5edfbce1c3ba14fa3ec5",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755739556",
+          "sold_at": "2026-12-26T19:13:53+09:00",
+          "price_jpy": 13000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755739556、商品名『【PSA10】ニンフィアex SAR 130/103 M6a ポケモンカード 30th celebration』、既存型番 M6a 130/103、レア SAR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-06ef54c8efaeaffc46a42c04",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755914564",
+          "sold_at": "2026-12-26T19:12:16+09:00",
+          "price_jpy": 16500,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!フリマ個別SOLD購入日時・価格",
+          "note": "個別ID z755914564、商品名『【PSA10】ゲンガーex SAR 131/103 拡張パック 30th CELEBRATION ポケモンカード』、既存型番 M6a 131/103、レア SAR。タイトルでPSA10・型番・カード名・レアリティ/版一致。個別ページで売却済み/終了・日時・金額照合。PSAラベル画像・認証番号未照合。"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-6d35ae6ed3ad60989a365e",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755290468",
+          "sold_at": "2026-12-26T19:07:43+09:00",
+          "price_jpy": 11300,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!フリマ個別SOLD購入日時・価格・商品写真の日本語版PSA GEM MT10、番号・絵柄照合済み",
+          "note": "個別ID z755290468、商品名『PSA10 ピカチュウ AR 173/165 ポケモンカード151』、既存型番 SV2A 173/165、レア AR。タイトルでPSA10・型番・カード名・レアリティ/版一致。個別ページで売却済み/終了・日時・金額照合。掲載写真PSAラベルGEM MT10、日本語版型番・絵柄、証明番号 164089078 を目視照合（PSA公式証明ページ未照合）。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z754003782",
+          "sold_at": "2026-12-26T09:15:30+09:00",
+          "price_jpy": 11300,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z754003782、商品名『PSA10 ピカチュウ AR 173/165 ポケモンカード151 GEM MT』、既存型番 SV2A 173/165、レア AR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-c4c4db4d4c618b561d633775",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z735929204",
+          "sold_at": "2026-12-26T19:02:58+09:00",
+          "price_jpy": 10000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!フリマ個別SOLD購入日時・価格",
+          "note": "個別ID z735929204、商品名『PSA10 トドロクツキex SAR 218/187 ポケモンカード GEM MT 10』、既存型番 SV8a 218/187、レア SAR。タイトルでPSA10・型番・カード名・レアリティ/版一致。個別ページで売却済み/終了・日時・金額照合。PSAラベル画像・認証番号未照合。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z726984976",
+          "sold_at": "2026-12-26T15:15:24+09:00",
+          "price_jpy": 10000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z726984976、商品名『PSA10 トドロクツキex SAR 218/187 ポケモンカード』、既存型番 SV8a 218/187、レア SAR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z717416084",
+          "sold_at": "2026-12-26T15:15:01+09:00",
+          "price_jpy": 10000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z717416084、商品名『PSA10 トドロクツキex SAR 218/187 SV8a ポケモンカード』、既存型番 SV8a 218/187、レア SAR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "psa-market-20261129-pokemon-s6a-081-069",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755481212",
+          "sold_at": "2026-12-26T19:01:43+09:00",
+          "price_jpy": 64999,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!フリマ個別SOLD購入日時・価格・商品写真の日本語版PSA GEM MT10、番号・絵柄照合済み",
+          "note": "個別ID z755481212、商品名『PSA10 エーフィV SR SA イーブイヒーローズ 081/069 ポケモンカード』、既存型番 S6a 081/069、レア SR。タイトルでPSA10・型番・カード名・レアリティ/版一致。個別ページで売却済み/終了・日時・金額照合。掲載写真PSAラベルGEM MT10、日本語版型番・絵柄、証明番号 184608694 を目視照合（PSA公式証明ページ未照合）。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756030010",
+          "sold_at": "2026-12-26T12:14:48+09:00",
+          "price_jpy": 65000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z756030010、商品名『PSA10 エーフィV SR SA 081/069 イーブイヒーローズ ポケモンカード』、既存型番 S6a 081/069、レア SR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-bece60cced4c9d9f0d5bb6",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755595894",
+          "sold_at": "2026-12-26T19:00:34+09:00",
+          "price_jpy": 38000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!フリマ個別SOLD購入日時・価格",
+          "note": "個別ID z755595894、商品名『PSA10 ゼクロムex SAR 169/086 SV11B ポケモンカード』、既存型番 SV11B 169/086、レア SAR。タイトルでPSA10・型番・カード名・レアリティ/版一致。個別ページで売却済み/終了・日時・金額照合。PSAラベル画像・認証番号未照合。"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-72654ac28f77e4d865232b",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756224686",
+          "sold_at": "2026-12-26T18:33:20+09:00",
+          "price_jpy": 13999,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!フリマ個別SOLD購入日時・価格",
+          "note": "個別ID z756224686、商品名『PSA10 ミミッキュ AR 341/190 シャイニートレジャーex ポケモンカード』、既存型番 SV4A 341/190、レア AR。タイトルでPSA10・型番・カード名・レアリティ/版一致。個別ページで売却済み/終了・日時・金額照合。PSAラベル画像・認証番号未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-84fba1246594537076411fbd",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756262298",
+          "sold_at": "2026-12-26T18:32:24+09:00",
+          "price_jpy": 14500,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z756262298、商品名『PSA10 カスミのコダック AR 071/063 ポケモンカード SV9a』、既存型番 SV9a 071/063、レア AR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-7da96f9409f1df729e8a7a",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z752399740",
+          "sold_at": "2026-12-26T18:30:35+09:00",
+          "price_jpy": 6500,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!フリマ個別SOLD購入日時・価格・商品写真の日本語版PSA GEM MT10、番号・絵柄照合済み",
+          "note": "個別ID z752399740、商品名『PSA10 ギャラドスex SR 091/078 テラスタル ポケモンカード』、既存型番 SV1S 091/078、レア SR。タイトルでPSA10・型番・カード名・レアリティ/版一致。個別ページで売却済み/終了・日時・金額照合。掲載写真PSAラベルGEM MT10、日本語版型番・絵柄、証明番号 172219352 を目視照合（PSA公式証明ページ未照合）。"
+        }
+      ]
+    },
+    {
+      "id": "collector-f93639a7cd9bd5f93c8362230b30705a",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756258546",
+          "sold_at": "2026-12-26T18:24:09+09:00",
+          "price_jpy": 4400,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!フリマ個別SOLD購入日時・価格",
+          "note": "個別ID z756258546、商品名『PSA10 シロナのミカルゲ AR 208/193 ポケモンカード』、既存型番 M2a 208/193、レア Illustration rare。タイトルでPSA10・型番・カード名・レアリティ/版一致。個別ページで売却済み/終了・日時・金額照合。PSAラベル画像・認証番号未照合。"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-95bdae1cc95adec7631618",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/l1257430384",
+          "sold_at": "2026-12-26T18:19:39+09:00",
+          "price_jpy": 29500,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID l1257430384、商品名『PSA10 マリィ SR 198/190 シャイニースターV ポケモンカード』、既存型番 S4A 198/190、レア SR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "collector-61e6b831e3995d3fbaa264ae40f67c5c",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755950512",
+          "sold_at": "2026-12-26T18:09:54+09:00",
+          "price_jpy": 17300,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755950512、商品名『[PSA10] リーリエの決心 SR M1L 086/063メガブレイブ』、既存型番 M1L 086/063、レア Ultra Rare。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-bb7838be3ac0835d7594f0",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755177880",
+          "sold_at": "2026-12-26T18:09:11+09:00",
+          "price_jpy": 19000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!フリマ個別SOLD購入日時・価格",
+          "note": "個別ID z755177880、商品名『PSA10 ナンジャモ SR 091/071 ポケモンカード クレイバースト』、既存型番 SV2D 091/071、レア SR。タイトルでPSA10・型番・カード名・レアリティ/版一致。個別ページで売却済み/終了・日時・金額照合。PSAラベル画像・認証番号未照合。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755859876",
+          "sold_at": "2026-12-26T00:04:01+09:00",
+          "price_jpy": 19000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755859876、商品名『PSA10 ナンジャモ SR 091/071 ポケモンカード クレイバースト』、既存型番 SV2D 091/071、レア SR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-6c853bd94ba700ec6303a7ab",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756281342",
+          "sold_at": "2026-12-26T18:08:09+09:00",
+          "price_jpy": 7777,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!フリマ個別SOLD購入日時・価格",
+          "note": "個別ID z756281342、商品名『PSA10 ピカチュウ 197/SV-P プロモ げきとうスパーク ポケモンカード』、既存型番 197/SV-P、レア PROMO。タイトルでPSA10・型番・カード名・レアリティ/版一致。個別ページで売却済み/終了・日時・金額照合。PSAラベル画像・認証番号未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-7bc49603f61b6cef1a785e56",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756274578",
+          "sold_at": "2026-12-26T18:02:20+09:00",
+          "price_jpy": 60000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z756274578、商品名『PSA10 カナザワのピカチュウ 144/S-P プロモ ポケモンカード』、既存型番 144/S-P、レア PROMO。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-867a2c83b6d491ccc70cba23",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z754752512",
+          "sold_at": "2026-12-26T18:02:15+09:00",
+          "price_jpy": 18000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z754752512、商品名『【PSA10】ポケモンカード アセロラのいたずら SAR 090/063 メガシンフォニア』、既存型番 M1S 090/063、レア SAR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-ec4825b715dd89b872761650",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z741553168",
+          "sold_at": "2026-12-26T17:52:14+09:00",
+          "price_jpy": 15600,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z741553168、商品名『PSA10 ロケット団のクロバットex SAR ポケモンカード SV10 127/098』、既存型番 SV10 127/098、レア SAR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-2a9ff3928d36893541ccc7",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756270420",
+          "sold_at": "2026-12-26T17:49:55+09:00",
+          "price_jpy": 7000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z756270420、商品名『【PSA10】チルタリス CHR 074/068 白熱のアルカナ ポケモンカード』、既存型番 S11A 074/068、レア CHR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-e4776710566c347e70ddc554",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755897842",
+          "sold_at": "2026-12-26T17:49:10+09:00",
+          "price_jpy": 19000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755897842、商品名『PSA10 ミュウツーex 134/103 FUR 30th CELEBRATION ポケモンカード』、既存型番 M6a 134/103、レア FUR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "collector-4ccd0d485158d48eb1d4f40e92269e17",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756188608",
+          "sold_at": "2026-12-26T17:37:26+09:00",
+          "price_jpy": 5200,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z756188608、商品名『ポケモンカード カナリィ SR 219/193 PSA10 メガドリームex』、既存型番 M2a 219/193、レア Ultra Rare。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-3f649551488dddde29aad035",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756245808",
+          "sold_at": "2026-12-26T17:07:52+09:00",
+          "price_jpy": 10600,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z756245808、商品名『PSA10 イーブイ AR 078/066 ポケモンカード クリムゾンヘイズ』、既存型番 SV5a 078/066、レア AR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "psa-market-20261129-pokemon-069-s-p",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756211706",
+          "sold_at": "2026-12-26T16:50:25+09:00",
+          "price_jpy": 59000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z756211706、商品名『PSA10 ポケモンセンターのお姉さん 069/S-P プロモ ムゲンゾーン』、既存型番 069/S-P、レア Promo。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z731389292",
+          "sold_at": "2026-12-26T11:46:41+09:00",
+          "price_jpy": 56000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z731389292、商品名『PSA10 ポケモンセンターのお姉さん 069/S-P プロモ ムゲンゾーン』、既存型番 069/S-P、レア Promo。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-vstar-178",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756026288",
+          "sold_at": "2026-12-26T15:27:23+09:00",
+          "price_jpy": 4300,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z756026288、商品名『PSA10 マナフィ AR 178/172 VSTARユニバース ポケモンカード』、既存型番 S12a 178/172、レア AR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-1896a21fab991c70eba18b7f",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z753845006",
+          "sold_at": "2026-12-26T14:58:46+09:00",
+          "price_jpy": 90000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z753845006、商品名『【PSA10】ウッウ 226/S-P プロモ ポケモン切手BOX 見返り美人』、既存型番 226/S-P、レア PROMO。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-cdcf4c050631a486c0eee1fa",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756115942",
+          "sold_at": "2026-12-26T14:52:25+09:00",
+          "price_jpy": 10200,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z756115942、商品名『PSA10 ピカチュウ 001/SV-P みんなでぼうけん プロモ ポケモンカード』、既存型番 001/SV-P、レア PROMO。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z754705018",
+          "sold_at": "2026-12-26T14:03:52+09:00",
+          "price_jpy": 10000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z754705018、商品名『PSA10 ピカチュウ 001/SV-P みんなでぼうけん プロモ ポケモンカード』、既存型番 001/SV-P、レア PROMO。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755961976",
+          "sold_at": "2026-12-26T08:50:27+09:00",
+          "price_jpy": 10000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755961976、商品名『PSA10 ピカチュウ 001/SV-P みんなでぼうけん プロモ ポケモンカード』、既存型番 001/SV-P、レア PROMO。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-vstar-223",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z745138916",
+          "sold_at": "2026-12-26T14:51:02+09:00",
+          "price_jpy": 9800,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z745138916、商品名『【PSA10】デオキシスVSTAR SAR 223/172 ポケモンカード VSTARユニバース』、既存型番 S12a 223/172、レア SAR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "collector-3a2d7c9ec3a799bbfabd4e63cc676539",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z753898246",
+          "sold_at": "2026-12-26T14:34:52+09:00",
+          "price_jpy": 4500,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z753898246、商品名『PSA10 フシギダネ AR 064/063 M1L ポケモンカード GEM MT』、既存型番 M1L 064/063、レア Illustration rare。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-cbfd1bd977067568e5ecc9a9",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756138872",
+          "sold_at": "2026-12-26T14:34:18+09:00",
+          "price_jpy": 4800,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z756138872、商品名『PSA10 ロケット団のソーナンス AR 103/098 ポケモンカード SV10』、既存型番 SV10 103/098、レア AR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-5df0436debba689a8d72b6c9",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755695168",
+          "sold_at": "2026-12-26T14:31:54+09:00",
+          "price_jpy": 21390,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755695168、商品名『【PSA10】ミュウex SAR 129/103 ポケモンカード M6a 鑑定品』、既存型番 M6a 129/103、レア SAR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-vstar-219",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z745135546",
+          "sold_at": "2026-12-26T14:26:52+09:00",
+          "price_jpy": 8300,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z745135546、商品名『PSA10 ゼラオラVMAX SAR 219/172 VSTARユニバース ポケモンカード』、既存型番 S12a 219/172、レア SAR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-9cf453117a02d9334e798bbb",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756004454",
+          "sold_at": "2026-12-26T14:23:50+09:00",
+          "price_jpy": 22222,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z756004454、商品名『PSA10 ピカチュウex SAR 126/103 ピカピカパレード ポケモンカード 30th』、既存型番 M6a 126/103、レア SAR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-83ecc1b1945de6b8cf1cff34",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756136628",
+          "sold_at": "2026-12-26T14:21:20+09:00",
+          "price_jpy": 4000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z756136628、商品名『PSA10 ロケット団のヘルガー AR 100/098 ポケモンカード SV10』、既存型番 SV10 100/098、レア AR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "candidate-002",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755503294",
+          "sold_at": "2026-12-26T14:15:20+09:00",
+          "price_jpy": 33900,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755503294、商品名『PSA10 カメックスex SAR ポケモンカード151 SV2a 202/165』、既存型番 SV2a 202/165、レア SAR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-86d7f23001212504f6b190",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755010972",
+          "sold_at": "2026-12-26T14:09:14+09:00",
+          "price_jpy": 184000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755010972、商品名『PSA10 シロナ SR 070/066 SM5M ポケモンカード 指差しシロナ』、既存型番 SM5M 070/066、レア SR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "collector-0faa457860a46f9df87c7acafe4caac1",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755965782",
+          "sold_at": "2026-12-26T14:07:51+09:00",
+          "price_jpy": 4400,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755965782、商品名『【PSA10】マメバッタ AR M2 082/080 ポケモンカードゲーム』、既存型番 M2 082/080、レア Illustration rare。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755678878",
+          "sold_at": "2026-12-26T10:38:44+09:00",
+          "price_jpy": 9000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755678878、商品名『【PSA10】マメバッタ AR M2 082/080 ポケモンカードゲーム』、既存型番 M2 082/080、レア Illustration rare。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-949e76a73ed784ef9b8473",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756042062",
+          "sold_at": "2026-12-26T14:07:31+09:00",
+          "price_jpy": 84000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z756042062、商品名『ポケモンカード リーリエの全力 SR PSA10 ドリームリーグ 068/049』、既存型番 SM11B 068/049、レア SR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-vmax-s8b-187-184",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756126938",
+          "sold_at": "2026-12-26T14:02:19+09:00",
+          "price_jpy": 12000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z756126938、商品名『PSA10 リザードン CHR 187/184 VMAXクライマックス ポケモンカード』、既存型番 S8b 187/184、レア CHR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756088824",
+          "sold_at": "2026-12-26T12:55:52+09:00",
+          "price_jpy": 12000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z756088824、商品名『PSA10 リザードン CHR 187/184 VMAXクライマックス ポケモンカード』、既存型番 S8b 187/184、レア CHR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756043052",
+          "sold_at": "2026-12-26T11:40:48+09:00",
+          "price_jpy": 12600,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z756043052、商品名『ポケモンカード リザードン CHR 187/184 PSA10 VMAXクライマックス』、既存型番 S8b 187/184、レア CHR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755954246",
+          "sold_at": "2026-12-26T08:34:17+09:00",
+          "price_jpy": 11500,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755954246、商品名『ポケモンカード リザードン CHR 187/184 PSA10 VMAXクライマックス』、既存型番 S8b 187/184、レア CHR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-e1d299307b30871695c212d1",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z716693742",
+          "sold_at": "2026-12-26T13:55:55+09:00",
+          "price_jpy": 4800,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z716693742、商品名『【PSA10】デデンネ AR [M3 085/080](拡張パック「ムニキスゼロ」)ポケモンカード』、既存型番 M3 085/080、レア AR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-dd8d9c604920a5309658b5",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755773068",
+          "sold_at": "2026-12-26T13:49:30+09:00",
+          "price_jpy": 5000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755773068、商品名『PSA10 テールナー CHR 069/068 白熱のアルカナ ポケモンカード』、既存型番 S11A 069/068、レア CHR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-vstar-212",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756113352",
+          "sold_at": "2026-12-26T13:39:35+09:00",
+          "price_jpy": 28500,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z756113352、商品名『PSA10 リザードンVSTAR SAR 212/172 VSTARユニバース ポケモンカード』、既存型番 S12a 212/172、レア SAR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-edfb2af9237eb70e5cc61893",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z730567374",
+          "sold_at": "2026-12-26T13:34:30+09:00",
+          "price_jpy": 213000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z730567374、商品名『PSA10 ポケモンカード リーリエ プロモ 080/SM-P GEM MT 2017』、既存型番 080/SM-P、レア PROMO。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-b1bf4395659abf5ce80bfdb5",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756098822",
+          "sold_at": "2026-12-26T13:15:53+09:00",
+          "price_jpy": 4200,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z756098822、商品名『PSA10 ロケット団のラッタ AR 108/098 ポケモンカード SV10』、既存型番 SV10 108/098、レア AR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-a04f9883e32320807c9a1a39",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z753126520",
+          "sold_at": "2026-12-26T13:04:41+09:00",
+          "price_jpy": 19500,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z753126520、商品名『PSA10 ピカチュウ 120/SV-P プロモ げきとうスパーク ポケモンカード』、既存型番 120/SV-P、レア PROMO。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z720222948",
+          "sold_at": "2026-12-26T12:49:39+09:00",
+          "price_jpy": 9800,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z720222948、商品名『PSA10 ピカチュウ げきとうスパーク 120/SV-P プロモ ポケモンカード』、既存型番 120/SV-P、レア PROMO。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-11483cc70ed20ca7c4215f",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755885824",
+          "sold_at": "2026-12-26T12:57:54+09:00",
+          "price_jpy": 17900,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755885824、商品名『PSA10 ピカチュウ CHR 073/071 ダークファンタズマ ポケモンカード』、既存型番 S10A 073/071、レア CHR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755872310",
+          "sold_at": "2026-12-26T00:47:32+09:00",
+          "price_jpy": 17900,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755872310、商品名『PSA10 ピカチュウ CHR 073/071 ダークファンタズマ ポケモンカード』、既存型番 S10A 073/071、レア CHR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-255c23afa30f339f9087dae6",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756022396",
+          "sold_at": "2026-12-26T12:57:18+09:00",
+          "price_jpy": 18900,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z756022396、商品名『PSA10 メガサーナイトex [SAR] （M1S_087/063）メガシンフォニア 拡張パック』、既存型番 M1S 087/063、レア SAR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-c44848e389ded12f8b109d",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755882474",
+          "sold_at": "2026-12-26T12:50:00+09:00",
+          "price_jpy": 34000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755882474、商品名『PSA10 ミミッキュ CHR SM11b ドリームリーグ 058/049 ポケモンカード アセロラ』、既存型番 SM11B 058/049、レア CHR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-302bdfbdbe74dd9a3d7a3edb",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755343632",
+          "sold_at": "2026-12-26T12:44:50+09:00",
+          "price_jpy": 11900,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755343632、商品名『【PSA10】ピカチュウ プロモ 242/SV-P イラストレーションコンテスト 2024 ポケモンカード ポケカ GEM MT』、既存型番 242/SV-P、レア PROMO。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-b4a29ad4f2e8d921caf6b7",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755660976",
+          "sold_at": "2026-12-26T12:42:42+09:00",
+          "price_jpy": 30000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755660976、商品名『PSA10 ポッチャマ CHR 052/049 ドリームリーグ ポケモンカード』、既存型番 SM11B 052/049、レア CHR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-9cea487c314361dc085f553b",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756003092",
+          "sold_at": "2026-12-26T12:33:25+09:00",
+          "price_jpy": 22980,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z756003092、商品名『【PSA10】トウホクのピカチュウ 260/SV-P プロモ ポケモンカード　ワンオーナー　 ピカチュウ』、既存型番 260/SV-P、レア PROMO。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755968250",
+          "sold_at": "2026-12-26T09:50:37+09:00",
+          "price_jpy": 22000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755968250、商品名『【PSA10】トウホクのピカチュウ 260/SV-P プロモ ポケモンカード　ワンオーナー　 ピカチュウ』、既存型番 260/SV-P、レア PROMO。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755870566",
+          "sold_at": "2026-12-26T00:47:32+09:00",
+          "price_jpy": 23000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755870566、商品名『ポケモンカードゲーム 【PSA10】トウホクのピカチュウ プロモ 260/SV-P』、既存型番 260/SV-P、レア PROMO。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-c2494ab06291ba844bb1ae15",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755971440",
+          "sold_at": "2026-12-26T12:30:09+09:00",
+          "price_jpy": 20450,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755971440、商品名『PSA10 フクオカのピカチュウ 289/SV-P プロモ ポケモンカード』、既存型番 289/SV-P、レア PROMO。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756024362",
+          "sold_at": "2026-12-26T11:22:14+09:00",
+          "price_jpy": 20099,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z756024362、商品名『PSA10 フクオカのピカチュウ 289/SV-P プロモ ポケモンカード』、既存型番 289/SV-P、レア PROMO。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755645676",
+          "sold_at": "2026-12-26T09:05:48+09:00",
+          "price_jpy": 20450,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755645676、商品名『PSA10 フクオカのピカチュウ 289/SV-P プロモ ポケモンカード』、既存型番 289/SV-P、レア PROMO。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755856172",
+          "sold_at": "2026-12-26T00:37:51+09:00",
+          "price_jpy": 19000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755856172、商品名『PSA10 フクオカのピカチュウ 289/SV-P プロモ ポケモンカード』、既存型番 289/SV-P、レア PROMO。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-8827cddbc6df3b12f2fe76d1",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z754015752",
+          "sold_at": "2026-12-26T11:38:53+09:00",
+          "price_jpy": 468000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z754015752、商品名『PSA10 ポケモンカード 見返り美人 ピカチュウ 227/S-P』、既存型番 227/S-P、レア PROMO。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-b7dfc7349932c9a2e721c3a2",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755880536",
+          "sold_at": "2026-12-26T11:26:12+09:00",
+          "price_jpy": 39000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755880536、商品名『【PSA10】リザードン 137/103 M6a ポケモンカード クラシックコレクション』、既存型番 M6a 137/103、レア Classic Collection。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-1896ce4585d4c4dc2e1af2a1",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756031648",
+          "sold_at": "2026-12-26T11:18:06+09:00",
+          "price_jpy": 21000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z756031648、商品名『PSA10 ゼクロム 25th ANNIVERSARY プロモ 021/025 ポケモンカード』、既存型番 S8a-P 021/025、レア PROMO。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-9552e10bd9631f3e31cb66",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z752666562",
+          "sold_at": "2026-12-26T11:05:31+09:00",
+          "price_jpy": 13300,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z752666562、商品名『PSA10 ふりそで SR 082/068 白熱のアルカナ ポケモンカード』、既存型番 S11A 082/068、レア SR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "collector-2f938624002f5849e0764438d3522867",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756015434",
+          "sold_at": "2026-12-26T10:49:35+09:00",
+          "price_jpy": 4400,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z756015434、商品名『PSA10 ミカルゲ [AR] （M1L_071/063）メガブレイブ 拡張パック』、既存型番 M1L 071/063、レア Illustration rare。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "candidate-006",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756009762",
+          "sold_at": "2026-12-26T10:39:05+09:00",
+          "price_jpy": 24000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z756009762、商品名『PSA10 ピカチュウ S 236/190 シャイニートレジャーex ポケモンカード』、既存型番 SV4a 236/190、レア S。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-26af063f77cf52a4b7435df4",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z753207264",
+          "sold_at": "2026-12-26T10:30:08+09:00",
+          "price_jpy": 54000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z753207264、商品名『【PSA10 鑑定品】ピカチュウex 132/M-P プロモ FUTURISTIC BOX ポケモンカード ポケカ GEM MT』、既存型番 132/M-P、レア PROMO。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z754884610",
+          "sold_at": "2026-12-26T00:39:02+09:00",
+          "price_jpy": 54000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z754884610、商品名『PSA10 ピカチュウex 132/M-P プロモ FUTURISTIC BOX ポケモンカード』、既存型番 132/M-P、レア PROMO。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-acf0a99ae4f3b956def359",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z754779320",
+          "sold_at": "2026-12-26T10:26:58+09:00",
+          "price_jpy": 30000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z754779320、商品名『PSA10 ナンジャモ SAR ポケモンカード シャイニートレジャーex 350/190』、既存型番 SV4A 350/190、レア SAR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "psa-market-20261129-pokemon-s6a-077-069",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755727434",
+          "sold_at": "2026-12-26T09:54:18+09:00",
+          "price_jpy": 50500,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755727434、商品名『【PSA10】グレイシアV SR SA 077/069 イーブイヒーローズ 2021』、既存型番 S6a 077/069、レア SR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-d5312bfa3fc1cde3974182",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755979482",
+          "sold_at": "2026-12-26T09:38:38+09:00",
+          "price_jpy": 12490,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755979482、商品名『PSA10 ミュウツー AR ポケモンカード151 SV2a 183/165』、既存型番 SV2A 183/165、レア AR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "candidate-001",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z751307076",
+          "sold_at": "2026-12-26T09:26:29+09:00",
+          "price_jpy": 25000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z751307076、商品名『PSA10 ミュウツーVSTAR SAR 221/172 VSTARユニバース ポケモンカード』、既存型番 S12a 221/172、レア SAR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-vmax-s8b-210-184",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755971042",
+          "sold_at": "2026-12-26T09:13:25+09:00",
+          "price_jpy": 11000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755971042、商品名『PSA10 イーブイ CHR 210/184 VMAXクライマックス ポケモンカード』、既存型番 S8b 210/184、レア CHR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-84d517bc78d784399e65e132",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z753120222",
+          "sold_at": "2026-12-26T08:57:28+09:00",
+          "price_jpy": 12700,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z753120222、商品名『PSA10 ピカチュウVMAX 265/S-P プロモ コロコロコミック ポケモンカード』、既存型番 265/S-P、レア PROMO。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-a4d3ebd2c273c2741cf08c",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755933278",
+          "sold_at": "2026-12-26T08:52:13+09:00",
+          "price_jpy": 16500,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755933278、商品名『PSA10 ミモザ SR 100/078 ポケモンカード バイオレットex』、既存型番 SV1V 100/078、レア SR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-vmax-s8b-194-184",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z754131812",
+          "sold_at": "2026-12-26T08:22:33+09:00",
+          "price_jpy": 4500,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z754131812、商品名『PSA10 モココ CHR 194/184 VMAXクライマックス ポケモンカード』、既存型番 S8b 194/184、レア CHR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-7ced5e1eefc2ba14f0e600",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z751646982",
+          "sold_at": "2026-12-26T08:12:51+09:00",
+          "price_jpy": 4450,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z751646982、商品名『PSA10 ウミディグダ AR 081/078 SV1S ポケモンカード』、既存型番 SV1S 081/078、レア AR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "collector-efc2a11249960fcfaa7a3f1b5342f0ad",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755742860",
+          "sold_at": "2026-12-26T08:12:05+09:00",
+          "price_jpy": 4460,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755742860、商品名『ポケモンカード ハガネール AR 073/063 M1L PSA10 GEM MT』、既存型番 M1L 073/063、レア Illustration rare。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-8791a340ea3457cfdfbe2f",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z753319954",
+          "sold_at": "2026-12-26T07:58:56+09:00",
+          "price_jpy": 5800,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z753319954、商品名『PSA10 ビクティニ AR 097/086 ポケモンカード GEM MT 10』、既存型番 SV11B 097/086、レア AR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-f0d8eaf97bc5a92ff23dbd",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z754004094",
+          "sold_at": "2026-12-26T07:36:49+09:00",
+          "price_jpy": 29000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z754004094、商品名『PSA10 コイキング AR 080/073 ポケモンカード トリプレットビート』、既存型番 SV1A 080/073、レア AR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-28b30c3aca3b929ff5c84868",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755932622",
+          "sold_at": "2026-12-26T07:23:21+09:00",
+          "price_jpy": 26000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755932622、商品名『PSA10 グレイシア YU NAGABA プロモ 069/SV-P ポケモンカード』、既存型番 069/SV-P、レア PROMO。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-1601eef8620d65790bfae7",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z752400440",
+          "sold_at": "2026-12-26T07:15:53+09:00",
+          "price_jpy": 9500,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z752400440、商品名『ポケモンカード ギャラドスV SR 070/067 PSA10 蒼空ストリーム』、既存型番 S7R 070/067、レア SR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-vmax-s8b-234-184",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755923962",
+          "sold_at": "2026-12-26T06:42:16+09:00",
+          "price_jpy": 32000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755923962、商品名『PSA10 ミミッキュVMAX CSR 234/184 ポケモンカード VMAXクライマックス』、既存型番 S8b 234/184、レア CSR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-3aeb498d6bfbd3041f69a4c2",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755372614",
+          "sold_at": "2026-12-26T06:40:51+09:00",
+          "price_jpy": 15000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755372614、商品名『PSA10 ピカチュウ M6a 136/103 ポケモンカード 30th』、既存型番 M6a 136/103、レア Classic Collection。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "psa-market-20261129-pokemon-s8b-279-184",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755526430",
+          "sold_at": "2026-12-26T04:40:19+09:00",
+          "price_jpy": 42000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755526430、商品名『PSA10 ピカチュウVMAX UR 279/184 VMAXクライマックス ポケモンカード』、既存型番 S8b 279/184、レア UR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z750333772",
+          "sold_at": "2026-12-26T00:07:25+09:00",
+          "price_jpy": 42000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z750333772、商品名『PSA10 ピカチュウVMAX UR 279/184 VMAXクライマックス ポケモンカード』、既存型番 S8b 279/184、レア UR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-edf773265a7fcc279e4571",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z745463560",
+          "sold_at": "2026-12-26T02:33:11+09:00",
+          "price_jpy": 5700,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z745463560、商品名『PSA10 ライチュウ S 色違い 237/190 SV4a シャイニートレジャーex』、既存型番 SV4A 237/190、レア S。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-vstar-261",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755713526",
+          "sold_at": "2026-12-26T01:54:05+09:00",
+          "price_jpy": 52000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755713526、商品名『PSA10 ギラティナVSTAR UR 261/172 VSTARユニバース ポケモンカード』、既存型番 S12a 261/172、レア UR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-6617bd59bf2db3345326fe3a",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755301602",
+          "sold_at": "2026-12-26T00:59:09+09:00",
+          "price_jpy": 4800,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755301602、商品名『PSA10 ヤンヤンマ AR 064/063 ポケモンカード 2025 GEM MT 10』、既存型番 SV9a 064/063、レア AR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "collector-b98206febc89ce486f20ff187c952426",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755364772",
+          "sold_at": "2026-12-26T00:45:15+09:00",
+          "price_jpy": 41500,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755364772、商品名『PSA10 ピカチュウex SAR 234/193 M2a ポケモンカード GEM MT』、既存型番 M2a 234/193、レア Special illustration rare。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755816962",
+          "sold_at": "2026-12-26T00:43:15+09:00",
+          "price_jpy": 41000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755816962、商品名『PSA10 ピカチュウex SAR 234/193 M2a ポケモンカード GEM MT 10』、既存型番 M2a 234/193、レア Special illustration rare。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755659734",
+          "sold_at": "2026-12-26T00:41:01+09:00",
+          "price_jpy": 41000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755659734、商品名『PSA10 ピカチュウex SAR 234/193 M2a ポケモンカード GEM MT 10』、既存型番 M2a 234/193、レア Special illustration rare。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "collector-a64bfb9d2e7a07848794d482d7c97957",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755872440",
+          "sold_at": "2026-12-26T00:44:04+09:00",
+          "price_jpy": 8555,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755872440、商品名『PSA10 カナリィ SAR 248/193 ポケモンカード M2a』、既存型番 M2a 248/193、レア Special illustration rare。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-vstar-217",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755871384",
+          "sold_at": "2026-12-26T00:43:01+09:00",
+          "price_jpy": 16800,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755871384、商品名『PSA10 グレイシアVSTAR SAR 217/172 VSTARユニバース ポケモンカード』、既存型番 S12a 217/172、レア SAR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-vstar-228",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z736313866",
+          "sold_at": "2026-12-26T00:14:04+09:00",
+          "price_jpy": 15000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z736313866、商品名『PSA10 ダークライVSTAR SAR 228/172 VSTARユニバース ポケモンカード』、既存型番 S12a 228/172、レア SAR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z742840226",
+          "sold_at": "2026-12-26T00:12:40+09:00",
+          "price_jpy": 12900,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z742840226、商品名『PSA10 ダークライVSTAR SAR 228/172 VSTARユニバース ポケモンカード』、既存型番 S12a 228/172、レア SAR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-vmax-s8b-245-184",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755849690",
+          "sold_at": "2026-12-26T00:12:17+09:00",
+          "price_jpy": 30000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755849690、商品名『PSA10 ブラッキーVMAX CSR 245/184 ポケモンカード VMAXクライマックス』、既存型番 S8b 245/184、レア CSR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "psa-market-20261129-pokemon-sm9b-061-054",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z717959784",
+          "sold_at": "2026-12-26T00:04:52+09:00",
+          "price_jpy": 78888,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z717959784、商品名『PSA10 ブルーの探索 SR 061/054 ポケモンカード フルメタルウォール』、既存型番 SM9b 061/054、レア SR。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-d0a4d8bde99e0c4fbc7c4971",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755507894",
+          "sold_at": "2026-12-26T00:01:26+09:00",
+          "price_jpy": 135000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:07+09:00",
+          "source": "Yahoo!オークション公式落札相場の個別ID・終了日時・成約金額・数量1・入札あり（商品ページ/写真未照合）",
+          "note": "個別ID z755507894、商品名『PSA10 シブヤのピカチュウ 002/S-P プロモ ポケモンカード』、既存型番 002/S-P、レア PROMO。タイトルでPSA10・型番・カード名・レアリティ/版一致。公式落札一覧の個別成約根拠。商品ページ・PSAラベル画像未照合。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-promo-af14264dfb89af2bdeede4f7",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756051484",
+          "sold_at": "2026-12-26T18:30:21+09:00",
+          "price_jpy": 21000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:26+09:00",
+          "source": "Yahoo!フリマ個別SOLD・購入日時・金額・説明、カード写真/仕様確認、PSAラベル確認",
+          "note": "日本語単品。P-033 週刊少年ジャンプ付録、PSA cert 166010704。GEM MT 10。"
+        }
+      ]
+    },
+    {
+      "id": "psa-market-20261129-onepiece-op03-122",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755861386",
+          "sold_at": "2026-12-26T17:55:10+09:00",
+          "price_jpy": 108000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:26+09:00",
+          "source": "Yahoo!フリマ個別SOLD・購入日時・金額・説明、カード写真/仕様確認、PSAラベル確認",
+          "note": "日本語単品。OP03-122 コミックパラレル、PSAラベルMANGA ALTERNATE ART、日本語。GEM MT 10。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-op-image-8e4e90f9d52e3d7c9b2d",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755425872",
+          "sold_at": "2026-12-26T17:52:28+09:00",
+          "price_jpy": 13000,
+          "grade": "PSA10",
+          "condition": "PSA10",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:26+09:00",
+          "source": "Yahoo!フリマ個別SOLD・購入日時・金額・説明、カード写真/仕様確認、PSAラベル確認",
+          "note": "日本語単品。OP16-095 ROUND1 PROMOTION PACK、PSA cert 179481791。GEM MT 10。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-op-official-op17-040-p1",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755667600",
+          "sold_at": "2026-12-26T18:48:49+09:00",
+          "price_jpy": 6800,
+          "grade": "raw",
+          "condition": "未使用",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:26+09:00",
+          "source": "Yahoo!フリマ個別SOLD・購入日時・金額・説明、カード写真/仕様確認",
+          "note": "日本語単品。OP17-040 SP、写真の金装飾版と一致。個別説明で状態良好、プレイ用・具体的傷記載なし。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cr-op-d6ed5661b354726837f7",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755119064",
+          "sold_at": "2026-12-26T18:25:57+09:00",
+          "price_jpy": 999,
+          "grade": "raw",
+          "condition": "目立った傷や汚れなし",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:26+09:00",
+          "source": "Yahoo!フリマ個別SOLD・購入日時・金額・説明、カード写真/仕様確認",
+          "note": "日本語単品。EB05-055 SR/P yonemuro白黒の絵柄、既存版画像と一致。個別説明で状態良好、プレイ用・具体的傷記載なし。"
+        }
+      ]
+    },
+    {
+      "id": "rush-ca01-jp048-orr",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z738198298",
+          "sold_at": "2026-12-26T19:15:05+09:00",
+          "price_jpy": 1900,
+          "grade": "raw",
+          "condition": "未使用",
+          "type": "sold",
+          "verified": true,
+          "checked_at": "2026-12-26T19:22:26+09:00",
+          "source": "Yahoo!フリマ個別SOLD・購入日時・金額・説明、カード写真/仕様確認",
+          "note": "日本語単品。RD/CA01-JP048 ORR。個別説明で状態良好、プレイ用・具体的傷記載なし。"
         }
       ]
     }

@@ -1,0 +1,3345 @@
+{
+  "schema_version": 4,
+  "currency": "JPY",
+  "update_mode": "observations",
+  "generated_at": "2026-12-28T07:25:30+09:00",
+  "generated_by": "wave PSA owner-requested new actual sales",
+  "cards": [
+    {
+      "id": "catalog-02e8375d714e3419535dfded",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756557586",
+          "sold_at": "2026-12-28T00:22:58+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 3000,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧に統合表示されたYahoo!フリマ成約（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「ポケモンカード メガガブリアスZ ex SAR M7_111/078 ハドウシーカー」、Yahoo!フリマ成約一覧掲載・出品数量1・終了日時・価格確認。個別画像未確認。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "raw",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/k1255393524",
+          "sold_at": "2026-12-14T21:31:42+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 2900,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧の公開データ（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「2611F2401 トレカ ポケモンカード ゲーム メガガブリアスZex M7 111/078 SAR ポケカ」、入札数14・出品数量1・終了日時・価格確認。個別画像未確認。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-c9e9d114c118a7d57b14ed78",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "raw",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/w1255156730",
+          "sold_at": "2026-12-25T10:27:13+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 1800,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧の公開データ（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「マキシの熱血 SAR 113/078 M7 ポケモンカード」、入札数1・出品数量1・終了日時・価格確認。個別画像未確認。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-bb8eedca73137ee5f4d2dbe6",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "raw",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/g1256783179",
+          "sold_at": "2026-12-25T10:27:10+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 3960,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧の公開データ（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「A6【ポケモン カード】 メガアブソルZ ex SAR 108/078 M7 拡張パック ハドウシーカー 未使用 即決」、入札数1・出品数量1・終了日時・価格確認。個別画像未確認。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z754715434",
+          "sold_at": "2026-12-24T00:35:03+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 3150,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧に統合表示されたYahoo!フリマ成約（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「ポケモンカードゲーム メガアブソルZ ex SAR J M7 108/078」、Yahoo!フリマ成約一覧掲載・出品数量1・終了日時・価格確認。個別画像未確認。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "raw",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/m1256363966",
+          "sold_at": "2026-12-20T21:05:08+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 2501,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧の公開データ（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「【管理201】ポケモンカード メガアブソルZex SAR 108/078 M7 スペシャルアートレア ポケカ ポケモンカードゲーム」、入札数20・出品数量1・終了日時・価格確認。個別画像未確認。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "raw",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/m1256375301",
+          "sold_at": "2026-12-17T20:56:55+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 2900,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧の公開データ（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「ポケモンカード　メガアブソルZex [SAR] （M7_108/078）　 拡張パック ハドウシーカー」、入札数11・出品数量1・終了日時・価格確認。個別画像未確認。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-26fe664f9d58467650bd1e68",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755112474",
+          "sold_at": "2026-12-24T18:58:09+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 2000,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧に統合表示されたYahoo!フリマ成約（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「ポケモンカードゲーム コルニの本気 SAR J M7 112/078」、Yahoo!フリマ成約一覧掲載・出品数量1・終了日時・価格確認。個別画像未確認。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z751039782",
+          "sold_at": "2026-12-19T09:33:58+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 2000,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧に統合表示されたYahoo!フリマ成約（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「【美品】ポケモンカード ポケカ コルニの本気 SAR 112/078 M7 サポート トレーナーズ コルニ」、Yahoo!フリマ成約一覧掲載・出品数量1・終了日時・価格確認。個別画像未確認。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "raw",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/t1254043808",
+          "sold_at": "2026-12-17T18:21:21+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 2200,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧の公開データ（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「ポケモンカードゲーム SAR M7 112/078 サポート トレーナーズ コルニの本気 拡張パック ハドウシーカー POKEMON CARD GAME」、入札数1・出品数量1・終了日時・価格確認。個別画像未確認。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z735449616",
+          "sold_at": "2026-12-14T22:56:44+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 2200,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧に統合表示されたYahoo!フリマ成約（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「ポケモンカード コルニの本気 SAR M7 112/078 MEGA 拡張パック ハドウシーカー」、Yahoo!フリマ成約一覧掲載・出品数量1・終了日時・価格確認。個別画像未確認。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z742474380",
+          "sold_at": "2026-12-09T18:50:46+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 2780,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧に統合表示されたYahoo!フリマ成約（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「ポケカ 美品 コルニの本気 SAR 112/078 M7 ハドウシーカー ポケモンカード 自引き」、Yahoo!フリマ成約一覧掲載・出品数量1・終了日時・価格確認。個別画像未確認。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z753501036",
+          "sold_at": "2026-12-28T00:43:15+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 1980,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧に統合表示されたYahoo!フリマ成約（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「ポケモンカード コルニの本気 SAR 112/078 ハドウシーカー」、Yahoo!フリマ成約一覧掲載・出品数量1・終了日時・価格確認。個別画像未確認。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cf28c84a0759275b7100b48e",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "raw",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/t1256371140",
+          "sold_at": "2026-12-22T22:11:09+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 8250,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧の公開データ（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「メガルカリオZex(110/078) SAR ポケモンカードゲームM7ハドウシーカー」、入札数7・出品数量1・終了日時・価格確認。個別画像未確認。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z750221074",
+          "sold_at": "2026-12-18T21:39:18+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 9000,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧に統合表示されたYahoo!フリマ成約（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「ポケモンカード メガルカリオZ ex SAR 110/078 M7」、Yahoo!フリマ成約一覧掲載・出品数量1・終了日時・価格確認。個別画像未確認。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z750389366",
+          "sold_at": "2026-12-18T14:01:28+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 8500,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧に統合表示されたYahoo!フリマ成約（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「ポケモンカードメガルカリオZex [SAR] （M7_110/078） 拡張パック ハドウシーカー073-yfm-1520」、Yahoo!フリマ成約一覧掲載・出品数量1・終了日時・価格確認。個別画像未確認。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "raw",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/q1255710429",
+          "sold_at": "2026-12-13T21:06:08+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 9750,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧の公開データ（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「ポケモンカードゲーム MEGA 拡張パック ハドウシーカー メガルカリオZ ex M7 110/078 SAR 」、入札数11・出品数量1・終了日時・価格確認。個別画像未確認。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z742697844",
+          "sold_at": "2026-12-09T14:47:54+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 10480,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧に統合表示されたYahoo!フリマ成約（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「ポケモンカード メガルカリオZ ex SAR 110/078 M7」、Yahoo!フリマ成約一覧掲載・出品数量1・終了日時・価格確認。個別画像未確認。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "raw",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/l1255092437",
+          "sold_at": "2026-12-08T19:48:19+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 10000,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧の公開データ（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「ポケモンカードゲーム MEGA 拡張パック ハドウシーカー メガルカリオZ ex M7 110/078 SAR ポケットモンスター ポケモンカード」、入札数1・出品数量1・終了日時・価格確認。個別画像未確認。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z757150372",
+          "sold_at": "2026-12-28T00:27:08+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 7900,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧に統合表示されたYahoo!フリマ成約（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「ポケモンカード メガルカリオZex SAR 110/078 ハドウシーカー」、Yahoo!フリマ成約一覧掲載・出品数量1・終了日時・価格確認。個別画像未確認。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-4f912baf994775a6a920903d",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "raw",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/c1256115516",
+          "sold_at": "2026-12-17T23:14:24+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 700,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧の公開データ（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「シンボラーex M7 109/078 SAR ポケモンカード ポケカ ハドウシーカー」、入札数1・出品数量1・終了日時・価格確認。個別画像未確認。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-7cc8e96c754be78f9ccb3f93",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z683622120",
+          "sold_at": "2026-12-28T01:00:32+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 599,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧に統合表示されたYahoo!フリマ成約（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「ポケモンカード ヤドラン AR 087/081 アビスアイ」、Yahoo!フリマ成約一覧掲載・出品数量1・終了日時・価格確認。個別画像未確認。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756378662",
+          "sold_at": "2026-12-27T20:54:26+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 4300,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧に統合表示されたYahoo!フリマ成約（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「PSA10 ヤドラン AR 087/081 M5 アビスアイ ポケモンカード 470」、Yahoo!フリマ成約一覧掲載・出品数量1・終了日時・価格確認。個別画像未確認。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-c480d84775fbca48c24960c6",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z711692268",
+          "sold_at": "2026-12-28T00:59:05+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 760,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧に統合表示されたYahoo!フリマ成約（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「ポケモンカード ガルーラ AR SV10 110/098 ロケット団の栄光」、Yahoo!フリマ成約一覧掲載・出品数量1・終了日時・価格確認。個別画像未確認。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-298f7a3e7ccc5901cf8230f9",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z757052892",
+          "sold_at": "2026-12-28T00:32:31+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 860,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧に統合表示されたYahoo!フリマ成約（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「ポケモンカード カメックス AR 081/078 ハドウシーカー」、Yahoo!フリマ成約一覧掲載・出品数量1・終了日時・価格確認。個別画像未確認。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-a92117eb469c9031c6c1be53",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z741587786",
+          "sold_at": "2026-12-28T00:30:22+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 300,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧に統合表示されたYahoo!フリマ成約（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「ポケモンカード エレキブル AR 081/076 ストームエメラルダ」、Yahoo!フリマ成約一覧掲載・出品数量1・終了日時・価格確認。個別画像未確認。"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-72654ac28f77e4d865232b",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z699194286",
+          "sold_at": "2026-12-27T23:23:47+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 2550,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧に統合表示されたYahoo!フリマ成約（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「ポケモンカード ミミッキュ AR SV4a 341/190 シャイニートレジャーex」、Yahoo!フリマ成約一覧掲載・出品数量1・終了日時・価格確認。個別画像未確認。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-4cb7706b2853297bb75fb3e1",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z739957420",
+          "sold_at": "2026-12-28T00:24:36+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 4800,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧に統合表示されたYahoo!フリマ成約（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「PSA10 ピッピ AR 086/080 ポケモンカード M3 2026 GEM MT」、Yahoo!フリマ成約一覧掲載・出品数量1・終了日時・価格確認。個別画像未確認。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-vstar-183",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z757107774",
+          "sold_at": "2026-12-28T00:17:42+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 16000,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧に統合表示されたYahoo!フリマ成約（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「PSA10 ミュウ AR 183/172 VSTARユニバース ポケモンカード 鑑定品」、Yahoo!フリマ成約一覧掲載・出品数量1・終了日時・価格確認。個別画像未確認。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "PSA10",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/e1257881593",
+          "sold_at": "2026-12-27T23:22:56+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 16500,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧の公開データ（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「PSA10 ミュウ AR 183/172 VSTARユニバース ポケモンカード 鑑定品」、入札数1・出品数量1・終了日時・価格確認。個別画像未確認。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "PSA10",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/x1257883722",
+          "sold_at": "2026-12-27T23:22:41+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 16000,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧の公開データ（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「PSA10 ミュウ AR 183/172 VSTARユニバース ポケモンカード 鑑定品」、入札数1・出品数量1・終了日時・価格確認。個別画像未確認。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "PSA10",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/s1256981358",
+          "sold_at": "2026-12-27T20:10:23+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 16771,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧の公開データ（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「【PSA10】 ポケモンカード　ソード＆シールド　VSTARユニバース（s12a_183/172） AR ミュウ」、入札数25・出品数量1・終了日時・価格確認。個別画像未確認。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-27761e1377f34fe4b475fd1b",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z686926590",
+          "sold_at": "2026-12-27T23:31:05+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 6000,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧に統合表示されたYahoo!フリマ成約（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「【PSA10】ナンジャモのタイカイデン AR 104/100 SV9 ポケモンカード」、Yahoo!フリマ成約一覧掲載・出品数量1・終了日時・価格確認。個別画像未確認。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z738921320",
+          "sold_at": "2026-12-27T23:30:52+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 6000,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧に統合表示されたYahoo!フリマ成約（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「PSA10 ナンジャモのタイカイデン AR 104/100 ポケモンカード SV9」、Yahoo!フリマ成約一覧掲載・出品数量1・終了日時・価格確認。個別画像未確認。"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-c394a29b5d14868ba7e93d",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "PSA10",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/v1257414426",
+          "sold_at": "2026-12-27T23:14:55+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 4100,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧の公開データ（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「送料360円 ポケモンカード ポケカ デルビル SV3 115/108 AR PSA10 黒炎の支配者 同梱NG」、入札数1・出品数量1・終了日時・価格確認。個別画像未確認。"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-527990733ebe306c6c76cb",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "PSA10",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/w1257320562",
+          "sold_at": "2026-12-27T22:59:32+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 4200,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧の公開データ（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「【PSA10】モンジャラ AR 178/165 ポケモンカード151 sv2a ポケモンカード 鑑定品 No.7939」、入札数1・出品数量1・終了日時・価格確認。個別画像未確認。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "PSA10",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/v1257307260",
+          "sold_at": "2026-12-27T22:59:08+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 4300,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧の公開データ（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「【PSA10】モンジャラ AR 178/165 ポケモンカード151 sv2a ポケモンカード 鑑定品 No.7936」、入札数2・出品数量1・終了日時・価格確認。個別画像未確認。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "PSA10",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/s1257323150",
+          "sold_at": "2026-12-27T22:42:40+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 4300,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧の公開データ（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「【PSA10】モンジャラ AR 178/165 ポケモンカード151 sv2a ポケモンカード 鑑定品 No.7938」、入札数2・出品数量1・終了日時・価格確認。個別画像未確認。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "PSA10",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/u1257323576",
+          "sold_at": "2026-12-27T22:23:19+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 4300,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧の公開データ（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「【PSA10】モンジャラ AR 178/165 ポケモンカード151 sv2a ポケモンカード 鑑定品 No.7937」、入札数2・出品数量1・終了日時・価格確認。個別画像未確認。"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-4d7059604f4bd31345ffd0",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "PSA10",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/d1256964141",
+          "sold_at": "2026-12-27T22:57:12+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 10700,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧の公開データ（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「PSA10 ポケモンカード コダック PSYDUCK AR 175/165 Pokemon 2023 SV2a ポケモンカード151」、入札数22・出品数量1・終了日時・価格確認。個別画像未確認。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "PSA10",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/1256946816",
+          "sold_at": "2026-12-27T22:50:58+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 10050,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧の公開データ（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「PSA10 ポケモンカード コダック PSYDUCK AR 175/165 Pokemon 2023 SV2a ポケモンカード151 」、入札数23・出品数量1・終了日時・価格確認。個別画像未確認。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-bc870a5552b7e232a011a7f7",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z750400272",
+          "sold_at": "2026-12-27T22:55:19+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 4450,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧に統合表示されたYahoo!フリマ成約（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「【PSA10】ダイノーズ AR 088/080 ポケモンカード M3」、Yahoo!フリマ成約一覧掲載・出品数量1・終了日時・価格確認。個別画像未確認。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-b5b4b49d53caad16f53a5fa9",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "PSA10",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/n1257311216",
+          "sold_at": "2026-12-27T22:30:10+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 4320,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧の公開データ（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「【PSA10】アローラダグトリオ AR 116/106 超電ブレイカー sv8 ポケモンカード 鑑定品 No.1143」、入札数3・出品数量1・終了日時・価格確認。個別画像未確認。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-af64a4a760765bbea4c5f52c",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "PSA10",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/s1256974775",
+          "sold_at": "2026-12-27T22:10:32+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 8550,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧の公開データ（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「PSA10 ポケモンカード ゴース DASTLY AR 080/071 Pokemon 2024 SV5K ワイルドフォース」、入札数18・出品数量1・終了日時・価格確認。個別画像未確認。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-8882db42c5657bea819330f5",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z757105678",
+          "sold_at": "2026-12-27T22:04:31+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 13300,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧に統合表示されたYahoo!フリマ成約（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「PSA10 ヒビキのバクフーン AR 070/063 ポケモンカード SV9a」、Yahoo!フリマ成約一覧掲載・出品数量1・終了日時・価格確認。個別画像未確認。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756754196",
+          "sold_at": "2026-12-27T20:26:00+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 11200,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧に統合表示されたYahoo!フリマ成約（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「PSA10 ヒビキのバクフーン AR 070/063 ポケモンカード SV9a」、Yahoo!フリマ成約一覧掲載・出品数量1・終了日時・価格確認。個別画像未確認。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-aab170f00b31547b82456bb2",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z748565110",
+          "sold_at": "2026-12-27T22:01:49+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 5800,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧に統合表示されたYahoo!フリマ成約（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「【PSA10】 リーリエのアブリボン AR 105/100 バトルパートナーズ ポケモンカード」、Yahoo!フリマ成約一覧掲載・出品数量1・終了日時・価格確認。個別画像未確認。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-f86a0da2f898bd7362827812",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z757069226",
+          "sold_at": "2026-12-27T21:04:03+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 4300,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧に統合表示されたYahoo!フリマ成約（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「PSA10 バンバドロ AR 078/071 SV5K ポケモンカード」、Yahoo!フリマ成約一覧掲載・出品数量1・終了日時・価格確認。個別画像未確認。"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-d25fe886c4cdab1c8e21e8",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z757021226",
+          "sold_at": "2026-12-27T19:58:02+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 10000,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧に統合表示されたYahoo!フリマ成約（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「PSA10 カメール AR 171/165 ポケモンカード151 SV2a」、Yahoo!フリマ成約一覧掲載・出品数量1・終了日時・価格確認。個別画像未確認。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-2f02a511974ea5e02d210b40",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756885924",
+          "sold_at": "2026-12-28T06:21:57+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 1600,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧に統合表示されたYahoo!フリマ成約（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「［早い者勝ち！］最安値ポケモンカード メガジガルデex SAR 113/080 ムニキスゼロ」、Yahoo!フリマ成約一覧掲載・出品数量1・終了日時・価格確認。個別画像未確認。"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-427952f4e938687eb1b13e",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755909422",
+          "sold_at": "2026-12-28T02:56:21+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 41000,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧に統合表示されたYahoo!フリマ成約（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「ポケモンカード リザードンex SAR 201/165 SV2a ポケモンカード151」、Yahoo!フリマ成約一覧掲載・出品数量1・終了日時・価格確認。個別画像未確認。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-255c23afa30f339f9087dae6",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z744936360",
+          "sold_at": "2026-12-28T02:38:13+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 6500,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧に統合表示されたYahoo!フリマ成約（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「ポケモンカード メガサーナイトex SAR 087/063 M1S」、Yahoo!フリマ成約一覧掲載・出品数量1・終了日時・価格確認。個別画像未確認。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-3ff02fa8e6cb3e06719d83a4",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z754805874",
+          "sold_at": "2026-12-28T02:27:35+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 2550,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧に統合表示されたYahoo!フリマ成約（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「ライコウex SAR 108/076 ポケモンカードゲーム ストームエメラルダ」、Yahoo!フリマ成約一覧掲載・出品数量1・終了日時・価格確認。個別画像未確認。"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-383462ba952f400c2e5dd4",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z697246762",
+          "sold_at": "2026-12-28T00:59:32+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 6000,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧に統合表示されたYahoo!フリマ成約（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「ポケモンカード フーディンex SAR SV2a 203/165 ポケモンカード151」、Yahoo!フリマ成約一覧掲載・出品数量1・終了日時・価格確認。個別画像未確認。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-38f318092854667a26d054d2",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756491680",
+          "sold_at": "2026-12-28T00:52:26+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 2500,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧に統合表示されたYahoo!フリマ成約（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「【美品】ポケモンカード ムク SAR 117/081 M5 アビスアイ」、Yahoo!フリマ成約一覧掲載・出品数量1・終了日時・価格確認。個別画像未確認。"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-224ab272b2170f0135fa74",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z754200286",
+          "sold_at": "2026-12-28T00:35:09+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 888,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧に統合表示されたYahoo!フリマ成約（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「ポケモンカード ネモ SAR SV4a 351/190 シャイニートレジャーex」、Yahoo!フリマ成約一覧掲載・出品数量1・終了日時・価格確認。個別画像未確認。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-2fee4c6a1b14cf784299ba60",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756891100",
+          "sold_at": "2026-12-27T23:56:03+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 19300,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧に統合表示されたYahoo!フリマ成約（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「ポケモンカード メガレックウザex SAR 110/076 ストームエメラルダ」、Yahoo!フリマ成約一覧掲載・出品数量1・終了日時・価格確認。個別画像未確認。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756903186",
+          "sold_at": "2026-12-28T02:12:26+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 49500,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧に統合表示されたYahoo!フリマ成約（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「【PSA10 】メガレックウザex SAR 110/076 ポケモンカード ストームエメラルダ」、Yahoo!フリマ成約一覧掲載・出品数量1・終了日時・価格確認。個別画像未確認。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-91d8519778bf40640a678448",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z757029108",
+          "sold_at": "2026-12-27T23:48:47+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 5498,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧に統合表示されたYahoo!フリマ成約（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「ポケモンカード ニャースex SAR 114/080 ムニキスゼロ」、Yahoo!フリマ成約一覧掲載・出品数量1・終了日時・価格確認。個別画像未確認。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-867a2c83b6d491ccc70cba23",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756797908",
+          "sold_at": "2026-12-28T02:04:55+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 18900,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧に統合表示されたYahoo!フリマ成約（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「ポケモンカード アセロラのいたずら SAR PSA10 090/063 M1S」、Yahoo!フリマ成約一覧掲載・出品数量1・終了日時・価格確認。個別画像未確認。"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z745554756",
+          "sold_at": "2026-12-28T00:29:36+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 19200,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧に統合表示されたYahoo!フリマ成約（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「PSA10 アセロラのいたずら SAR 090/063 ポケモンカード M1S」、Yahoo!フリマ成約一覧掲載・出品数量1・終了日時・価格確認。個別画像未確認。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-vstar-217",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z757166258",
+          "sold_at": "2026-12-27T23:20:17+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 16000,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧に統合表示されたYahoo!フリマ成約（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「PSA10 グレイシアVSTAR SAR 217/172 VSTARユニバース ポケモンカード」、Yahoo!フリマ成約一覧掲載・出品数量1・終了日時・価格確認。個別画像未確認。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-0f857e0e0f34c18b2572be1a",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "PSA10",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/o1257325558",
+          "sold_at": "2026-12-27T23:01:39+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 16100,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧の公開データ（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「【PSA10】ミカンのまなざし SAR 135/106 超電ブレイカー sv8 ポケモンカード 鑑定品 No.7914」、入札数9・出品数量1・終了日時・価格確認。個別画像未確認。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-4a95c89503e12da57061942b",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "PSA10",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/1257301315",
+          "sold_at": "2026-12-27T22:52:12+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 4500,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧の公開データ（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「【PSA10】テツノブジンex SAR 213/187 テラスタルフェスex sv8a ポケモンカード 鑑定品 No.7927」、入札数1・出品数量1・終了日時・価格確認。個別画像未確認。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-vstar-239",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756360204",
+          "sold_at": "2026-12-27T22:35:29+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 30000,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧に統合表示されたYahoo!フリマ成約（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「PSA10 シロナの覇気 SAR 239/172 VSTARユニバース ポケモンカード」、Yahoo!フリマ成約一覧掲載・出品数量1・終了日時・価格確認。個別画像未確認。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-b72bcafdfa99fea8649a0670",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z751996784",
+          "sold_at": "2026-12-27T22:21:40+09:00",
+          "checked_at": "2026-12-28T07:23:16.401374+09:00",
+          "price_jpy": 5400,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧に統合表示されたYahoo!フリマ成約（初ページ、型番・名称・レア度・版の一致）",
+          "note": "公式落札一覧のタイトル「PSA10 メガドラミドロex SAR M4 116/083 ニンジャスピナー ポケモンカード 482」、Yahoo!フリマ成約一覧掲載・出品数量1・終了日時・価格確認。個別画像未確認。"
+        }
+      ]
+    },
+    {
+      "id": "catalog-b7dfc7349932c9a2e721c3a2",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z754203640",
+          "sold_at": "2026-12-28T03:25:24+09:00",
+          "checked_at": "2026-12-28T07:25:16+09:00",
+          "price_jpy": 12000,
+          "condition": "未使用に近い",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の公式終了一覧・配信カタログ照合",
+          "note": "日本語版単品。収録弾・カード番号・名称の一意一致、レア度カタログ確認。公式終了一覧で数量1、終了日時、価格、取引状態を照合。個別ページ・写真は未照合。出品タイトル: ポケモンカード リザードン M6a 137/103 30th 復刻"
+        },
+        {
+          "type": "sold",
+          "grade": "PSA10",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z754889424",
+          "sold_at": "2026-12-28T00:59:44+09:00",
+          "checked_at": "2026-12-28T07:25:16+09:00",
+          "price_jpy": 41100,
+          "condition": "新品・未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の公式終了一覧・配信カタログ照合",
+          "note": "日本語版単品。収録弾・カード番号・名称の一意一致、レア度カタログ確認。公式終了一覧で数量1、終了日時、価格、取引状態を照合。個別ページ・写真は未照合。出品タイトル: リザードン [M6a 137/103](拡張パック「30th CELEBRATION」) PSA10"
+        }
+      ]
+    },
+    {
+      "id": "catalog-a7068e42c0e16249eb82283a",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z752209544",
+          "sold_at": "2026-12-28T01:04:36+09:00",
+          "checked_at": "2026-12-28T07:25:16+09:00",
+          "price_jpy": 13500,
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の公式終了一覧・配信カタログ照合",
+          "note": "日本語版単品。収録弾・カード番号・名称の一意一致、レア度カタログ確認。公式終了一覧で数量1、終了日時、価格、取引状態を照合。個別ページ・写真は未照合。出品タイトル: ポケモンカード ルギア 30th CELEBRATION M6a 142/103 クリスタルタイプ"
+        },
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z757211862",
+          "sold_at": "2026-12-28T00:44:47+09:00",
+          "checked_at": "2026-12-28T07:25:16+09:00",
+          "price_jpy": 16200,
+          "condition": "未使用に近い",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の公式終了一覧・配信カタログ照合",
+          "note": "日本語版単品。収録弾・カード番号・名称の一意一致、レア度カタログ確認。公式終了一覧で数量1、終了日時、価格、取引状態を照合。個別ページ・写真は未照合。出品タイトル: ルギア (M6a_142/103) 30th CELEBRATION 拡張パック"
+        }
+      ]
+    },
+    {
+      "id": "catalog-06ef54c8efaeaffc46a42c04",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "PSA10",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755702902",
+          "sold_at": "2026-12-28T04:54:15+09:00",
+          "checked_at": "2026-12-28T07:25:16+09:00",
+          "price_jpy": 16500,
+          "condition": "新品・未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の公式終了一覧・配信カタログ照合",
+          "note": "日本語版単品。収録弾・カード番号・名称の一意一致、レア度カタログ確認。公式終了一覧で数量1、終了日時、価格、取引状態を照合。個別ページ・写真は未照合。出品タイトル: PSA10 ゲンガーex SAR 131/103 拡張パック 30th CELEBRATION"
+        },
+        {
+          "type": "sold",
+          "grade": "PSA10",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755383506",
+          "sold_at": "2026-12-28T00:56:45+09:00",
+          "checked_at": "2026-12-28T07:25:16+09:00",
+          "price_jpy": 16000,
+          "condition": "新品・未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の公式終了一覧・配信カタログ照合",
+          "note": "日本語版単品。収録弾・カード番号・名称の一意一致、レア度カタログ確認。公式終了一覧で数量1、終了日時、価格、取引状態を照合。個別ページ・写真は未照合。出品タイトル: PSA10 ゲンガーex SAR 131/103 30th CELEBRATION ポケモンカード"
+        }
+      ]
+    },
+    {
+      "id": "catalog-9cf453117a02d9334e798bbb",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "PSA10",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756230426",
+          "sold_at": "2026-12-28T06:31:44+09:00",
+          "checked_at": "2026-12-28T07:25:16+09:00",
+          "price_jpy": 18000,
+          "condition": "新品・未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の公式終了一覧・配信カタログ照合",
+          "note": "日本語版単品。収録弾・カード番号・名称の一意一致、レア度カタログ確認。公式終了一覧で数量1、終了日時、価格、取引状態を照合。個別ページ・写真は未照合。出品タイトル: ★PSA10 ポケモンカードゲーム 30th CELEBRATION ピカチュウex 126/103 GEM MT"
+        }
+      ]
+    },
+    {
+      "id": "catalog-op-image-4b0cad378c78665ef133",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z757077348",
+          "sold_at": "2026-12-28T06:38:44+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 810,
+          "condition": "未使用に近い",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: 【ワンピースカードゲーム】ネフェルタリ・ビビ OP18-011 SR パラレル"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cr-op-76ebed4ffd0001e1decd",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z746923590",
+          "sold_at": "2026-12-28T06:26:00+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 62900,
+          "condition": "未使用に近い",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真：実物写真の日本語ニコ・ロビン・OP18-031漫画背景版。 出品タイトル: ワンピースカードゲーム ニコ・ロビン OP18-031 SR パラレル コミックパラレル"
+        },
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z754345816",
+          "sold_at": "2026-12-27T23:46:17+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 58000,
+          "condition": "未使用に近い",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真：実物写真の日本語ニコ・ロビン・OP18-031漫画背景版。 出品タイトル: ワンピースカードゲーム ニコ・ロビン OP18-031 SR パラレル コミックパラレル"
+        }
+      ]
+    },
+    {
+      "id": "catalog-op-official-eb03-055-p1",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z753939030",
+          "sold_at": "2026-12-28T06:10:28+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 1160,
+          "condition": "未使用に近い",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカード ニコ・ロビン SR パラレル EB03-055"
+        }
+      ]
+    },
+    {
+      "id": "catalog-op-official-p-084-p1",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756318708",
+          "sold_at": "2026-12-28T06:01:52+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 11999,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: 【美品】ワンピースカードゲーム バギー P-084 SP 新四皇スペシャルカード"
+        },
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756426982",
+          "sold_at": "2026-12-27T16:01:22+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 9300,
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカードゲーム バギー P-084 SP 新四皇スペシャルカード"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cr-op-931e2285cf6ea4609fe1",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z753194252",
+          "sold_at": "2026-12-28T06:00:32+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 1700,
+          "condition": "未使用に近い",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカードゲーム ミス・オールサンデー OP18-041 リーダーパラレル"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cr-op-9baff8ef85df851726dc",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756564898",
+          "sold_at": "2026-12-28T05:04:26+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 1100,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカードゲーム グロリオーサ SR パラレル EB05-052"
+        }
+      ]
+    },
+    {
+      "id": "catalog-op-official-op05-088-p1",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756766390",
+          "sold_at": "2026-12-28T05:02:56+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 500,
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカードゲーム マンシェリー OP05-088 R パラレル"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cr-op-0c3c207acfb098df36af",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z746759876",
+          "sold_at": "2026-12-28T03:15:29+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 800,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: 【美品】ワンピースカード ONE PIECE SRパラレル OP17-112 シャーロット・リンリン 世界最強の戦士 "
+        }
+      ]
+    },
+    {
+      "id": "catalog-op-official-op17-040-p1",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z757200394",
+          "sold_at": "2026-12-28T01:49:37+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 7500,
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカード エドワード・ニューゲート SP パラレル OP17-040"
+        },
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756976446",
+          "sold_at": "2026-12-28T01:48:30+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 7480,
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカード 神の支配 エドワード・ニューゲート Rパラレル SP スペシャルカード (OP17-040)"
+        },
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z750357830",
+          "sold_at": "2026-12-27T19:00:31+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 7100,
+          "condition": "未使用に近い",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカード エドワード・ニューゲート SP OP17-040 パラレル"
+        },
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z743282694",
+          "sold_at": "2026-12-27T14:53:42+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 7422,
+          "condition": "未使用に近い",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカード エドワード・ニューゲート SP OP17-040 パラレル 【005】"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cr-op-2b746b455bbe97f7dc39",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "PSA10",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756661278",
+          "sold_at": "2026-12-28T00:57:54+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 262000,
+          "condition": "未使用に近い",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真：PSAラベル2026 ONE PIECE OP18 JP #065 SAINT GUNKO HOLY KNIGHTS OF GOD ALT ART GEM MT10、認証番号184713497を写真で確認（PSAデータベース未照会）。 出品タイトル: PSA10 ワンピースカード 軍子宮 神の騎士団 スーパーパラレル OP18-065"
+        },
+        {
+          "type": "sold",
+          "grade": "PSA10",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z751838582",
+          "sold_at": "2026-12-26T21:43:04+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 270000,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真：PSAラベル2026 ONE PIECE OP18 JP #065 SAINT GUNKO HOLY KNIGHTS OF GOD ALT ART GEM MT10、認証番号183925191を写真で確認（PSAデータベース未照会）。 出品タイトル: PSA10 ワンピースカード 軍子宮 神の騎士団 スーパーパラレル OP18-065"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cr-op-c76f7c219a4b3e7f1221",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z757184948",
+          "sold_at": "2026-12-28T00:42:20+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 3600,
+          "condition": "未使用に近い",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカードゲーム 軍子宮 OP18-060 リーダーパラレル"
+        },
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756508218",
+          "sold_at": "2026-12-27T17:53:27+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 3330,
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカードゲーム 軍子宮 OP18-060 リーダーパラレル "
+        }
+      ]
+    },
+    {
+      "id": "catalog-cr-op-4eff252ac77b07841f57",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755886984",
+          "sold_at": "2026-12-28T00:34:01+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 1050,
+          "condition": "未使用に近い",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカードゲーム スイート3将星 OP17-114 R パラレル"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cr-op-53809b7a6f01267f1619",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756958294",
+          "sold_at": "2026-12-28T00:32:55+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 1199,
+          "condition": "未使用に近い",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカードゲーム ソマーズ聖 OP18-088 R パラレル"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cr-op-8920e4e2ee6dd11be965",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z743666404",
+          "sold_at": "2026-12-28T00:25:10+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 550,
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカード シャーロット・リンリン リーダーパラレル OP17-099"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cr-op-ec59e75ea975c6e3f588",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "PSA10",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z757195726",
+          "sold_at": "2026-12-28T00:21:36+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 144000,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真：PSAラベル2026 ONE PIECE EB05 JP #010 NICO ROBIN MANGA ALTERNATE ART GEM MT10、番号は黒塗り。 出品タイトル: PSA10 ワンピースカード ニコ・ロビン リーダーパラレル コミパラ EB05-010 "
+        }
+      ]
+    },
+    {
+      "id": "catalog-op-official-st37-007-p1",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756849094",
+          "sold_at": "2026-12-28T00:11:32+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 3000,
+          "condition": "未使用に近い",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカードゲーム モンキー・D・ルフィ ST37-007 SR パラレル 1"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cr-op-001a71241ebedcc37436",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/l1257731820",
+          "sold_at": "2026-12-28T00:04:11+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 1200,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカードゲーム ロックス・D・ジーベック リーダーパラレル OP17-039 ONE PIECE CARD GAME 世界最強の戦士 OP-17 パラレル"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cr-op-8cd33653fd9d5e4ad200",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z757111848",
+          "sold_at": "2026-12-28T00:04:05+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 2980,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカードゲーム そんなに恐いか?「新時代」が!!! OP17-037 R パラレル"
+        }
+      ]
+    },
+    {
+      "id": "catalog-op-image-deb97eaa0bed5628e646",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z665585790",
+          "sold_at": "2026-12-27T23:38:44+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 1500,
+          "condition": "未使用に近い",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカードゲーム サボ SR パラレル OP15-046 神の島の冒険 未使用品"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cr-op-55259880deb2484c0562",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "PSA10",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/t1257063470",
+          "sold_at": "2026-12-27T23:27:59+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 7000,
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真：PSAラベル2026 ONE PIECE OP16 JP #001 PORTGAS D ACE ALTERNATE ART GEM MT10 認証番号171187572を写真で確認（PSAデータベース未照会）。 出品タイトル: PSA10 ポートガス・D・エース L-P OP16-001 リーダーパラレル ワンピースカード ONEPIECE ACE 決戦の刻 ARS BGS 鑑定品"
+        }
+      ]
+    },
+    {
+      "id": "catalog-op-image-4614df38d1fdb75be52b",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z757071050",
+          "sold_at": "2026-12-27T23:20:41+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 1890,
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカードゲーム モンキー・D・ルフィ リーダーパラレル OP17-079"
+        }
+      ]
+    },
+    {
+      "id": "catalog-op-official-op04-039-p1",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z746073298",
+          "sold_at": "2026-12-27T22:51:47+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 2100,
+          "condition": "未使用に近い",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカードゲーム レベッカ リーダーパラレル OP04-039 L"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cr-op-b71f221b44ab81c51667",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z752339624",
+          "sold_at": "2026-12-27T22:48:19+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 1900,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカード ボア・ハンコック EB05-028 R パラレル"
+        }
+      ]
+    },
+    {
+      "id": "catalog-op-image-6331150089f8f67a1653",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/o1248081411",
+          "sold_at": "2026-12-27T22:43:14+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 476,
+          "condition": "未使用に近い",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: 箱出し/SR★/パラレル/シリュウ/ワンピースカードゲーム/OP16-108/決戦の刻◆カードダス/キラ/プリズム/ONE PEACE card game/TCG/トレカ"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cr-op-9ef9ddf04794f67358c7",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756115946",
+          "sold_at": "2026-12-27T22:42:31+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 2100,
+          "condition": "未使用に近い",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカードゲーム ニコ・ロビン SR パラレル OP18-031 神の支配"
+        }
+      ]
+    },
+    {
+      "id": "catalog-op-official-eb01-023-p2",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z726232264",
+          "sold_at": "2026-12-27T22:40:16+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 3000,
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカードゲーム エドワード・ウィーブル SP EB01-023 パラレル"
+        }
+      ]
+    },
+    {
+      "id": "catalog-op-official-op14-108-p1",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z757029794",
+          "sold_at": "2026-12-27T22:39:38+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 5000,
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカード シルバーズ・レイリー SP OP14-108 パラレル 覇王色"
+        }
+      ]
+    },
+    {
+      "id": "catalog-op-official-eb01-003-p3",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z754920446",
+          "sold_at": "2026-12-27T22:39:32+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 3500,
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカードゲーム キッド&キラー SP EB01-003 パラレル"
+        }
+      ]
+    },
+    {
+      "id": "catalog-op-official-st27-005-p1",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756467064",
+          "sold_at": "2026-12-27T22:26:18+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 8400,
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカードゲーム マーシャル・D・ティーチ ST27-005 SP"
+        }
+      ]
+    },
+    {
+      "id": "catalog-op-image-22c2784b6b65dcfa383b",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z741521742",
+          "sold_at": "2026-12-27T22:17:14+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 2100,
+          "condition": "未使用に近い",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカードゲーム キリンガム聖 TR パラレル OP18-064"
+        }
+      ]
+    },
+    {
+      "id": "catalog-op-official-op10-082-p2",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756930574",
+          "sold_at": "2026-12-27T22:08:19+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 3200,
+          "condition": "未使用に近い",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: クザン OP10-082 SP SR ワンピースカード"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cr-op-0ef798d50737b5383186",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/g1257416748",
+          "sold_at": "2026-12-27T21:57:47+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 1400,
+          "condition": "未使用に近い",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカードゲーム キリンガム聖 OP18-083 R パラレル 神の支配"
+        }
+      ]
+    },
+    {
+      "id": "catalog-op-image-10b79b2105e9347b3dbd",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "PSA10",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z736482964",
+          "sold_at": "2026-12-27T21:22:02+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 6000,
+          "condition": "未使用に近い",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真：PSAラベル2026 ONE PIECE OP15 JP #119 MONKEY D LUFFY ALTERNATE ART GEM MT10 認証番号175037867を写真で確認（PSAデータベース未照会）。 出品タイトル: PSA10 モンキー・D・ルフィ OP15-119 SEC パラレル ワンピースカード"
+        }
+      ]
+    },
+    {
+      "id": "catalog-op-official-op06-101-p2",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "PSA10",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756917036",
+          "sold_at": "2026-12-27T21:21:33+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 36000,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真：PSAラベル2024 ONE PIECE JPN #101 O-NAMI OP07 SPECIAL ALT ART GEM MT10、認証番号90780792を写真で確認（PSAデータベース未照会）。 出品タイトル: PSA10 おナミ SP パラレル OP06-101 ワンピースカードゲーム"
+        }
+      ]
+    },
+    {
+      "id": "catalog-op-image-d1f3dac092a26d85b09f",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755894610",
+          "sold_at": "2026-12-27T20:54:29+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 1880,
+          "condition": "未使用に近い",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカードゲーム 軍子宮 SR パラレル OP18-065"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cr-op-d695b132dad6a380e643",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756951428",
+          "sold_at": "2026-12-27T20:54:27+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 1000,
+          "condition": "未使用に近い",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカードゲーム フランキー OP18-034 SR パラレル"
+        },
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756478182",
+          "sold_at": "2026-12-27T20:54:01+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 1100,
+          "condition": "未使用に近い",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカードゲーム フランキー OP18-034 SR パラレル"
+        }
+      ]
+    },
+    {
+      "id": "catalog-op-official-op07-085-p2",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/u1257029992",
+          "sold_at": "2026-12-27T20:47:56+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 8100,
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカードゲーム ステューシー SP OP07-085 SR 神速の拳"
+        }
+      ]
+    },
+    {
+      "id": "catalog-op-official-op13-028-p2",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z753119618",
+          "sold_at": "2026-12-27T19:15:37+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 11600,
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカード シャンクス SP パラレル OP13-028 SR 世界最強の戦士"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cr-op-a07ca4b931a2ec3f8011",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756853470",
+          "sold_at": "2026-12-27T19:07:10+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 2650,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカードゲーム モンキー・D・ルフィ リーダーパラレル OP18-022"
+        }
+      ]
+    },
+    {
+      "id": "catalog-op-official-op13-113-p2",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756810402",
+          "sold_at": "2026-12-27T18:50:52+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 3300,
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカードゲーム リリス SP パラレル OP13-113"
+        },
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756929846",
+          "sold_at": "2026-12-27T18:50:42+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 3200,
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカードゲーム リリス SP パラレル OP13-113"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cr-op-af6dfa525a764489771f",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756854390",
+          "sold_at": "2026-12-27T18:31:11+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 2650,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカード シャムロック聖 SEC パラレル 天野喜孝 OP18-119"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cr-op-a7469a032b9d3fbf264a",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z753381396",
+          "sold_at": "2026-12-27T17:40:30+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 850,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカードゲーム カリファ OP18-100 SR パラレル"
+        }
+      ]
+    },
+    {
+      "id": "catalog-2d4805c7fc67ff8125360a04",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z749225522",
+          "sold_at": "2026-12-27T16:30:38+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 54800,
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真：日本語カードのモンキー・D・ルフィ、OP17-079、漫画背景版を目視。 出品タイトル: ワンピースカード モンキー・D・ルフィ L-SP OP17-079 コミパラ"
+        }
+      ]
+    },
+    {
+      "id": "catalog-3018cc9cf020d87059a7cb81",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "PSA10",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z747960582",
+          "sold_at": "2026-12-27T15:48:45+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 162000,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真：PSAラベル2025 ONE PIECE EB03 JP #026 BOA HANCOCK SPECIAL ALTERNATE ART GEM MT10、認証番号169600520を写真で確認（PSAデータベース未照会）。 出品タイトル: PSA10 ボア・ハンコック SP パラレル EB03-026 ワンピースカード"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cr-op-94a8f482b9bae5b7cc3f",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z754328092",
+          "sold_at": "2026-12-27T15:37:54+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 550,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカードゲーム アイスバーグ OP18-061 SR パラレル"
+        }
+      ]
+    },
+    {
+      "id": "catalog-op-official-st34-004-p1",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z753221656",
+          "sold_at": "2026-12-27T14:56:51+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 2900,
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカード シャーロット・リンリン SP ST34-004 パラレル"
+        },
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756156818",
+          "sold_at": "2026-12-27T14:51:15+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 2800,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカードゲーム シャーロット・リンリン ST34-004 SP パラレル"
+        }
+      ]
+    },
+    {
+      "id": "catalog-op-official-op05-067-p4",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z748642310",
+          "sold_at": "2026-12-27T13:13:53+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 17500,
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカード ゾロ十郎 SP OP05-067 パラレル 新時代の主役"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cr-op-a5af4a917e49964887bb",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756313396",
+          "sold_at": "2026-12-27T13:13:42+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 9500,
+          "condition": "未使用に近い",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真は未照合。 出品タイトル: ワンピースカードゲーム 軍子宮 SP OP18-084 SR パラレル"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cn-op-f4cef25fee85fe6f76ef",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "PSA10",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z753193272",
+          "sold_at": "2026-12-26T02:44:24+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 6500,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真：PSAラベル2023 ONE PIECE OP06 JP #069 VINSMOKE REIJU ALTERNATE ART GEM MT10、認証番号171720207を写真で確認（PSAデータベース未照会）。カタログlanguage=ja。 出品タイトル: PSA10 ヴィンスモーク・レイジュ SR パラレル OP06-069 ワンピースカード"
+        }
+      ]
+    },
+    {
+      "id": "catalog-op-official-op03-040-p1",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "PSA10",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755687770",
+          "sold_at": "2026-12-26T00:07:12+09:00",
+          "checked_at": "2026-12-28T07:24:35+09:00",
+          "price_jpy": 25200,
+          "condition": "未使用に近い",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場の終了一覧（フリマ成約統合）・配信カタログ照合",
+          "note": "公式終了一覧で取引終了日時、価格、数量1、成立（フリマ成約行／正の入札）・出品状態を確認し、タイトルの型番・名称・版と日本語カードカタログを一意照合。個別商品ページ未確認。 実物写真：PSAラベル2023 ONE PIECE JPN #040 NAMI OP03 ALTERNATE ART GEM MT10、認証番号79654331を写真で確認（PSAデータベース未照会）。 出品タイトル: PSA10 ナミ リーダーパラレル OP03-040 ワンピースカードゲーム"
+        }
+      ]
+    },
+    {
+      "id": "catalog-38b043b6899e07b2c29d4f1b",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "PSA10",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/m1256983446",
+          "sold_at": "2026-12-27T23:08:08+09:00",
+          "checked_at": "2026-12-28T07:23:15+09:00",
+          "price_jpy": 23521,
+          "condition": null,
+          "verified": true,
+          "source": "Yahoo!オークション公式終了一覧・出品画像PSAラベル・配信カタログ照合",
+          "note": "公式終了一覧で正の入札/購入件数・単品数量1・価格・終了日時を確認、タイトルの型番・名称・レアリティ一致。日本語版、セット/他鑑定除外。公式一覧の出品画像にて現物カードとPSA GEM MT 10ラベル・番号・版を確認、認証番号152402194（PSA公式認証データベース個別照会なし）。個別成約ページは未照合。出品タイトル: PSA10 遊戯王 太陽龍インティ ABPF-JP042 レリーフ UL アブソリュートパワーフォース"
+        }
+      ]
+    },
+    {
+      "id": "catalog-ygo-market-525cc1981d6ad857a189",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "PSA10",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/x1256974147",
+          "sold_at": "2026-12-27T22:55:00+09:00",
+          "checked_at": "2026-12-28T07:23:15+09:00",
+          "price_jpy": 21600,
+          "condition": null,
+          "verified": true,
+          "source": "Yahoo!オークション公式終了一覧・出品画像PSAラベル・配信カタログ照合",
+          "note": "公式終了一覧で正の入札/購入件数・単品数量1・価格・終了日時を確認、タイトルの型番・名称・レアリティ一致。日本語版、セット/他鑑定除外。公式一覧の出品画像にて現物カードとPSA GEM MT 10ラベル・番号・版を確認、認証番号73670716（PSA公式認証データベース個別照会なし）。個別成約ページは未照合。出品タイトル: PSA10 遊戯王 マジマジ☆マジシャンギャル WJMP-JP018 ウルトラレア 週刊少年ジャンプ プロモ"
+        }
+      ]
+    },
+    {
+      "id": "catalog-ygo-market-8f2a335dc546619b2788",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "PSA10",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/b1256983503",
+          "sold_at": "2026-12-27T22:52:15+09:00",
+          "checked_at": "2026-12-28T07:23:15+09:00",
+          "price_jpy": 46500,
+          "condition": null,
+          "verified": true,
+          "source": "Yahoo!オークション公式終了一覧・出品画像PSAラベル・配信カタログ照合",
+          "note": "公式終了一覧で正の入札/購入件数・単品数量1・価格・終了日時を確認、タイトルの型番・名称・レアリティ一致。日本語版、セット/他鑑定除外。公式一覧の出品画像にて現物カードとPSA GEM MT 10ラベル・番号・版を確認、認証番号98927347（PSA公式認証データベース個別照会なし）。個別成約ページは未照合。出品タイトル: PSA10 遊戯王 カイザー・グライダー 304-051 レリーフ UL ユニオンの降臨"
+        }
+      ]
+    },
+    {
+      "id": "catalog-be4bf34e2325540f7941ae38",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "PSA10",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/w1256989802",
+          "sold_at": "2026-12-27T22:48:51+09:00",
+          "checked_at": "2026-12-28T07:23:15+09:00",
+          "price_jpy": 19000,
+          "condition": null,
+          "verified": true,
+          "source": "Yahoo!オークション公式終了一覧・出品画像PSAラベル・配信カタログ照合",
+          "note": "公式終了一覧で正の入札/購入件数・単品数量1・価格・終了日時を確認、タイトルの型番・名称・レアリティ一致。日本語版、セット/他鑑定除外。公式一覧の出品画像にて現物カードとPSA GEM MT 10ラベル・番号・版を確認、認証番号153352775（PSA公式認証データベース個別照会なし）。個別成約ページは未照合。出品タイトル: PSA10 遊戯王 青眼の白龍 NYC1-JP001 25thシークレット 浮世絵 NYCC"
+        },
+        {
+          "type": "sold",
+          "grade": "PSA10",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755613146",
+          "sold_at": "2026-12-27T21:29:39+09:00",
+          "checked_at": "2026-12-28T07:23:15+09:00",
+          "price_jpy": 21980,
+          "condition": null,
+          "verified": true,
+          "source": "Yahoo!オークション公式終了一覧・出品画像PSAラベル・配信カタログ照合",
+          "note": "公式終了一覧で正の入札/購入件数・単品数量1・価格・終了日時を確認、タイトルの型番・名称・レアリティ一致。日本語版、セット/他鑑定除外。公式一覧の出品画像にて現物カードとPSA GEM MT 10ラベル・番号・版を確認、認証番号155376976（PSA公式認証データベース個別照会なし）。個別成約ページは未照合。出品タイトル: PSA10 青眼の白龍 浮世絵風 25thシークレット NYC1-JP001 遊戯王"
+        }
+      ]
+    },
+    {
+      "id": "catalog-567de25b7b5bd0cfecc3c555",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "PSA10",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/g1256984673",
+          "sold_at": "2026-12-27T22:43:37+09:00",
+          "checked_at": "2026-12-28T07:23:15+09:00",
+          "price_jpy": 31000,
+          "condition": null,
+          "verified": true,
+          "source": "Yahoo!オークション公式終了一覧・出品画像PSAラベル・配信カタログ照合",
+          "note": "公式終了一覧で正の入札/購入件数・単品数量1・価格・終了日時を確認、タイトルの型番・名称・レアリティ一致。日本語版、セット/他鑑定除外。公式一覧の出品画像にて現物カードとPSA GEM MT 10ラベル・番号・版を確認、認証番号172838186（PSA公式認証データベース個別照会なし）。個別成約ページは未照合。出品タイトル: PSA10 遊戯王 青眼の白龍 QCCP-JP001 レリーフ UL クォーターセンチュリー"
+        }
+      ]
+    },
+    {
+      "id": "catalog-b7fda0ed04703929299ed015",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z741899052",
+          "sold_at": "2026-12-25T17:46:55+09:00",
+          "checked_at": "2026-12-28T07:23:15+09:00",
+          "price_jpy": 1444,
+          "condition": "未使用に近い",
+          "verified": true,
+          "source": "Yahoo!オークション公式終了一覧・配信カタログ厳密照合",
+          "note": "公式終了一覧で正の入札/購入件数・単品数量1・価格・終了日時を確認、タイトルの型番・名称・レアリティ一致。日本語版、セット/他鑑定除外。個別ページ・写真未照合。出品タイトル: 遊戯王 予幻使 メディウス プリズマティックシークレットレア BETB-JP017 PSE プリシク"
+        }
+      ]
+    },
+    {
+      "id": "catalog-a95644d63daeff61231cea7b",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z712216188",
+          "sold_at": "2026-12-25T00:20:51+09:00",
+          "checked_at": "2026-12-28T07:23:15+09:00",
+          "price_jpy": 1999,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式終了一覧・配信カタログ厳密照合",
+          "note": "公式終了一覧で正の入札/購入件数・単品数量1・価格・終了日時を確認、タイトルの型番・名称・レアリティ一致。日本語版、セット/他鑑定除外。個別ページ・写真未照合。出品タイトル: 遊戯王 デーモンの召喚 VP26-JP001 オーバーフレーム プリズマティックシークレットレア　プリシク"
+        }
+      ]
+    },
+    {
+      "id": "catalog-736f49e30fc9321bf2697bce",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755190944",
+          "sold_at": "2026-12-24T20:46:19+09:00",
+          "checked_at": "2026-12-28T07:23:15+09:00",
+          "price_jpy": 35555,
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "source": "Yahoo!オークション公式終了一覧・配信カタログ厳密照合",
+          "note": "公式終了一覧で正の入札/購入件数・単品数量1・価格・終了日時を確認、タイトルの型番・名称・レアリティ一致。日本語版、セット/他鑑定除外。個別ページ・写真未照合。出品タイトル: 遊戯王 暗黒の太陽神 ラーの翼神竜 プリズマティックシークレット プリシク オーバーフレーム OF IMPH-JP030"
+        }
+      ]
+    },
+    {
+      "id": "catalog-d965b578618b812773832652",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756802284",
+          "sold_at": "2026-12-27T19:45:52+09:00",
+          "checked_at": "2026-12-28T07:23:15+09:00",
+          "price_jpy": 24900,
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "source": "Yahoo!オークション公式終了一覧・配信カタログ厳密照合",
+          "note": "公式終了一覧で正の入札/購入件数・単品数量1・価格・終了日時を確認、タイトルの型番・名称・レアリティ一致。日本語版、セット/他鑑定除外。個別ページ・写真未照合。出品タイトル: 遊戯王 王のしもべ－ブラック・マジシャン LOCH-JP001 プリズマ オーバーフレーム　日版"
+        }
+      ]
+    },
+    {
+      "id": "catalog-ygo-pack-f3ad8153bcff36439ce343",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/q1257551013",
+          "sold_at": "2026-12-27T18:51:16+09:00",
+          "checked_at": "2026-12-28T07:23:15+09:00",
+          "price_jpy": 800,
+          "condition": "未使用に近い",
+          "verified": true,
+          "source": "Yahoo!オークション公式終了一覧・配信カタログ厳密照合",
+          "note": "公式終了一覧で正の入札/購入件数・単品数量1・価格・終了日時を確認、タイトルの型番・名称・レアリティ一致。日本語版、セット/他鑑定除外。個別ページ・写真未照合。出品タイトル: 遊戯王 青眼の亜白龍 MVB1-JP011 オーバーフレーム ウルトラレア"
+        }
+      ]
+    },
+    {
+      "id": "catalog-ygo-pack-e47b0670e14a52e38feb12",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756470060",
+          "sold_at": "2026-12-27T12:20:11+09:00",
+          "checked_at": "2026-12-28T07:23:15+09:00",
+          "price_jpy": 2880,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式終了一覧・配信カタログ厳密照合",
+          "note": "公式終了一覧で正の入札/購入件数・単品数量1・価格・終了日時を確認、タイトルの型番・名称・レアリティ一致。日本語版、セット/他鑑定除外。個別ページ・写真未照合。出品タイトル: 遊戯王 黒金の暴竜ガンドラX オーバーフレーム プリズマティックシークレット MVB1-JP002"
+        }
+      ]
+    },
+    {
+      "id": "catalog-ygo-market-d8a94f53322c27f99834",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/u1256986720",
+          "sold_at": "2026-12-27T22:44:52+09:00",
+          "checked_at": "2026-12-28T07:23:15+09:00",
+          "price_jpy": 6250,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式終了一覧・配信カタログ厳密照合",
+          "note": "公式終了一覧で正の入札/購入件数・単品数量1・価格・終了日時を確認、タイトルの型番・名称・レアリティ一致。日本語版、セット/他鑑定除外。個別ページ・写真未照合。出品タイトル: [希少] エクトプラズマー レリーフレア SOD-JP043 アルティメット 未使用・極美品　遊戯王カード コレクション用"
+        }
+      ]
+    },
+    {
+      "id": "catalog-b338561c84fc726d506a68e6",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/c1257176201",
+          "sold_at": "2026-12-27T22:31:45+09:00",
+          "checked_at": "2026-12-28T07:23:15+09:00",
+          "price_jpy": 8252,
+          "condition": "未使用に近い",
+          "verified": true,
+          "source": "Yahoo!オークション公式終了一覧・配信カタログ厳密照合",
+          "note": "公式終了一覧で正の入札/購入件数・単品数量1・価格・終了日時を確認、タイトルの型番・名称・レアリティ一致。日本語版、セット/他鑑定除外。個別ページ・写真未照合。出品タイトル: 【遊戯王】(未使用美品・ワンオーナー)ジェノサイドキングデーモン　3期レリーフ　アルティメットレア　305-019"
+        }
+      ]
+    },
+    {
+      "id": "catalog-c4be60a28c90e0f1a532dbbc",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/u1256986321",
+          "sold_at": "2026-12-27T22:19:41+09:00",
+          "checked_at": "2026-12-28T07:23:15+09:00",
+          "price_jpy": 28000,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式終了一覧・配信カタログ厳密照合",
+          "note": "公式終了一覧で正の入札/購入件数・単品数量1・価格・終了日時を確認、タイトルの型番・名称・レアリティ一致。日本語版、セット/他鑑定除外。個別ページ・写真未照合。出品タイトル: [希少] ネフティスの鳳凰神 レリーフレア FET-JP005 アルティメット 未使用・極美品　遊戯王カード コレクション用"
+        }
+      ]
+    },
+    {
+      "id": "rush-ca01-jp079-ppse",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/u1247819092",
+          "sold_at": "2026-12-23T17:23:33+09:00",
+          "checked_at": "2026-12-28T07:24:18+09:00",
+          "price_jpy": 1130,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場第一頁公開データ・配信カタログ照合",
+          "note": "日本語版単品(出品数量1)。公式終了一覧の落札行・価格・日時・状態確認。出品名と型番または収録弾、レア度の一意一致（RD/CA01-JP079 パラレル仕様シークレットレア）。個別画像未確認。タイトル: 遊戯王ラッシュデュエル 七宝船(シークレットパラレルレア) CROSS ART COLLECTION（RD/CA01） 通常魔法"
+        },
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/p1248070833",
+          "sold_at": "2026-12-23T13:06:23+09:00",
+          "checked_at": "2026-12-28T07:24:18+09:00",
+          "price_jpy": 800,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場第一頁公開データ・配信カタログ照合",
+          "note": "日本語版単品(出品数量1)。公式終了一覧の落札行・価格・日時・状態確認。出品名と型番または収録弾、レア度の一意一致（RD/CA01-JP079 パラレル仕様シークレットレア）。個別画像未確認。タイトル: 遊戯王 ラッシュデュエル《即決》RD/CA01/ 七宝船 /シークレットレアパラレル/1枚 CROSS ART COLLECTION"
+        }
+      ]
+    },
+    {
+      "id": "rush-ca01-jp073-ppse",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z737746650",
+          "sold_at": "2026-12-03T17:54:14+09:00",
+          "checked_at": "2026-12-28T07:24:18+09:00",
+          "price_jpy": 1500,
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場第一頁公開データ・配信カタログ照合",
+          "note": "日本語版単品(出品数量1)。公式終了一覧の落札行・価格・日時・状態確認。出品名と型番または収録弾、レア度の一意一致（RD/CA01-JP073 パラレル仕様シークレットレア）。個別画像未確認。タイトル: 遊戯王ラッシュデュエル バルーン・バティーア シークレットパラレル RD/CA01-JP073"
+        }
+      ]
+    },
+    {
+      "id": "rush-ca01-jp048-orr",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z719932430",
+          "sold_at": "2026-12-01T09:17:16+09:00",
+          "checked_at": "2026-12-28T07:24:18+09:00",
+          "price_jpy": 2000,
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場第一頁公開データ・配信カタログ照合",
+          "note": "日本語版単品(出品数量1)。公式終了一覧の落札行・価格・日時・状態確認。出品名と型番または収録弾、レア度の一意一致（RD/CA01-JP048 オーバーラッシュレア仕様）。個別画像未確認。タイトル: 遊戯王ラッシュデュエル 神殿に臨む黒魔女 オーバーラッシュレア RD/CA01-JP048"
+        }
+      ]
+    },
+    {
+      "id": "rush-kp23-jp042-orr",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/l1209654793",
+          "sold_at": "2026-12-20T13:09:30+09:00",
+          "checked_at": "2026-12-28T07:24:18+09:00",
+          "price_jpy": 990,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場第一頁公開データ・配信カタログ照合",
+          "note": "日本語版単品(出品数量1)。公式終了一覧の落札行・価格・日時・状態確認。出品名と型番または収録弾、レア度の一意一致（RD/KP23-JP042 オーバーラッシュレア仕様）。個別画像未確認。タイトル: 遊戯王ラッシュデュエル ビック・バイパー フルカスタム(オーバーラッシュレア) 新星のギアスチャージ（KP23）"
+        }
+      ]
+    },
+    {
+      "id": "rush-kp27-jp034-ur",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/r1254369871",
+          "sold_at": "2026-12-20T00:37:41+09:00",
+          "checked_at": "2026-12-28T07:24:18+09:00",
+          "price_jpy": 1500,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場第一頁公開データ・配信カタログ照合",
+          "note": "日本語版単品(出品数量1)。公式終了一覧の落札行・価格・日時・状態確認。出品名と型番または収録弾、レア度の一意一致（RD/KP27-JP034 ウルトラレア仕様）。個別画像未確認。タイトル: 遊戯王 ラッシュデュエル《即決》RD/KP27/ パステルファインダー・ビビ /ウルトラレア/1枚 情熱のジョインテック"
+        }
+      ]
+    },
+    {
+      "id": "rush-kp27-jp047-orr",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/u1254372834",
+          "sold_at": "2026-12-15T23:04:08+09:00",
+          "checked_at": "2026-12-28T07:24:18+09:00",
+          "price_jpy": 400,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場第一頁公開データ・配信カタログ照合",
+          "note": "日本語版単品(出品数量1)。公式終了一覧の落札行・価格・日時・状態確認。出品名と型番または収録弾、レア度の一意一致（RD/KP27-JP047 オーバーラッシュレア仕様）。個別画像未確認。タイトル: 遊戯王 ラッシュデュエル《即決》RD/KP27/ 押し通す千年原人 /オーバーラッシュレア/1枚 情熱のジョインテック"
+        }
+      ]
+    },
+    {
+      "id": "rush-kp27-jp065-se",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/1254344983",
+          "sold_at": "2026-12-14T23:00:30+09:00",
+          "checked_at": "2026-12-28T07:24:18+09:00",
+          "price_jpy": 300,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場第一頁公開データ・配信カタログ照合",
+          "note": "日本語版単品(出品数量1)。公式終了一覧の落札行・価格・日時・状態確認。出品名と型番または収録弾、レア度の一意一致（RD/KP27-JP065 シークレットレア仕様）。個別画像未確認。タイトル: 遊戯王 ラッシュデュエル《即決》RD/KP27/ 境界渡りのブラストゲート /シークレットレア/1枚 情熱のジョインテック"
+        }
+      ]
+    },
+    {
+      "id": "rush-kp27-jp033-se",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/s1254371184",
+          "sold_at": "2026-12-14T23:00:12+09:00",
+          "checked_at": "2026-12-28T07:24:18+09:00",
+          "price_jpy": 150,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場第一頁公開データ・配信カタログ照合",
+          "note": "日本語版単品(出品数量1)。公式終了一覧の落札行・価格・日時・状態確認。出品名と型番または収録弾、レア度の一意一致（RD/KP27-JP033 シークレットレア仕様）。個別画像未確認。タイトル: 遊戯王 ラッシュデュエル《即決》RD/KP27/ 美ノ里のマロンキャット /シークレットレア/1枚 情熱のジョインテック"
+        }
+      ]
+    },
+    {
+      "id": "rush-kp27-jp060-se",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/m1254360343",
+          "sold_at": "2026-12-14T23:00:04+09:00",
+          "checked_at": "2026-12-28T07:24:18+09:00",
+          "price_jpy": 250,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場第一頁公開データ・配信カタログ照合",
+          "note": "日本語版単品(出品数量1)。公式終了一覧の落札行・価格・日時・状態確認。出品名と型番または収録弾、レア度の一意一致（RD/KP27-JP060 シークレットレア仕様）。個別画像未確認。タイトル: 遊戯王 ラッシュデュエル《即決》RD/KP27/ 美しき妖魔の森 /シークレットレア/1枚 情熱のジョインテック"
+        }
+      ]
+    },
+    {
+      "id": "rush-kp27-jp058-se",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/c1254356499",
+          "sold_at": "2026-12-14T22:58:29+09:00",
+          "checked_at": "2026-12-28T07:24:18+09:00",
+          "price_jpy": 200,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場第一頁公開データ・配信カタログ照合",
+          "note": "日本語版単品(出品数量1)。公式終了一覧の落札行・価格・日時・状態確認。出品名と型番または収録弾、レア度の一意一致（RD/KP27-JP058 シークレットレア仕様）。個別画像未確認。タイトル: 遊戯王 ラッシュデュエル《即決》RD/KP27/ 千年の粉砕者 /シークレットレア/1枚 情熱のジョインテック"
+        }
+      ]
+    },
+    {
+      "id": "rush-kp27-jp063-se",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/u1254370532",
+          "sold_at": "2026-12-14T22:58:15+09:00",
+          "checked_at": "2026-12-28T07:24:18+09:00",
+          "price_jpy": 150,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場第一頁公開データ・配信カタログ照合",
+          "note": "日本語版単品(出品数量1)。公式終了一覧の落札行・価格・日時・状態確認。出品名と型番または収録弾、レア度の一意一致（RD/KP27-JP063 シークレットレア仕様）。個別画像未確認。タイトル: 遊戯王 ラッシュデュエル《即決》RD/KP27/ マッドレア・ハック /シークレットレア/1枚 情熱のジョインテック"
+        }
+      ]
+    },
+    {
+      "id": "rush-kp27-jp045-se",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/s1254373224",
+          "sold_at": "2026-12-14T22:58:00+09:00",
+          "checked_at": "2026-12-28T07:24:18+09:00",
+          "price_jpy": 150,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場第一頁公開データ・配信カタログ照合",
+          "note": "日本語版単品(出品数量1)。公式終了一覧の落札行・価格・日時・状態確認。出品名と型番または収録弾、レア度の一意一致（RD/KP27-JP045 シークレットレア仕様）。個別画像未確認。タイトル: 遊戯王 ラッシュデュエル《即決》RD/KP27/ 憑依装着-アウス /シークレットレア/1枚 情熱のジョインテック"
+        }
+      ]
+    },
+    {
+      "id": "rush-kp27-jp046-se",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/b1254362109",
+          "sold_at": "2026-12-14T22:57:50+09:00",
+          "checked_at": "2026-12-28T07:24:18+09:00",
+          "price_jpy": 100,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場第一頁公開データ・配信カタログ照合",
+          "note": "日本語版単品(出品数量1)。公式終了一覧の落札行・価格・日時・状態確認。出品名と型番または収録弾、レア度の一意一致（RD/KP27-JP046 シークレットレア仕様）。個別画像未確認。タイトル: 遊戯王 ラッシュデュエル《即決》RD/KP27/ 腐灼のなれ果て /シークレットレア/1枚 情熱のジョインテック"
+        }
+      ]
+    },
+    {
+      "id": "rush-kp27-jp038-se",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/q1254356021",
+          "sold_at": "2026-12-14T22:57:41+09:00",
+          "checked_at": "2026-12-28T07:24:18+09:00",
+          "price_jpy": 50,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場第一頁公開データ・配信カタログ照合",
+          "note": "日本語版単品(出品数量1)。公式終了一覧の落札行・価格・日時・状態確認。出品名と型番または収録弾、レア度の一意一致（RD/KP27-JP038 シークレットレア仕様）。個別画像未確認。タイトル: 遊戯王 ラッシュデュエル《即決》RD/KP27/ ジョインテック・アルティメットウォリアー /シークレットレア/1枚 情熱のジョインテック"
+        }
+      ]
+    },
+    {
+      "id": "rush-kp27-jp037-se",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/d1254372905",
+          "sold_at": "2026-12-14T22:57:34+09:00",
+          "checked_at": "2026-12-28T07:24:18+09:00",
+          "price_jpy": 50,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場第一頁公開データ・配信カタログ照合",
+          "note": "日本語版単品(出品数量1)。公式終了一覧の落札行・価格・日時・状態確認。出品名と型番または収録弾、レア度の一意一致（RD/KP27-JP037 シークレットレア仕様）。個別画像未確認。タイトル: 遊戯王 ラッシュデュエル《即決》RD/KP27/ ジョインテック・マッチレスヒーロー /シークレットレア/1枚 情熱のジョインテック"
+        }
+      ]
+    },
+    {
+      "id": "rush-kp27-jp013-orr",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/w1254362092",
+          "sold_at": "2026-12-14T11:32:14+09:00",
+          "checked_at": "2026-12-28T07:24:18+09:00",
+          "price_jpy": 600,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場第一頁公開データ・配信カタログ照合",
+          "note": "日本語版単品(出品数量1)。公式終了一覧の落札行・価格・日時・状態確認。出品名と型番または収録弾、レア度の一意一致（RD/KP27-JP013 オーバーラッシュレア仕様）。個別画像未確認。タイトル: 遊戯王 ラッシュデュエル《即決》RD/KP27/ マッドレア・ラピッド /オーバーラッシュレア/1枚 情熱のジョインテック"
+        }
+      ]
+    },
+    {
+      "id": "rush-kp27-jp025-ur",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/s1254368549",
+          "sold_at": "2026-12-14T11:31:07+09:00",
+          "checked_at": "2026-12-28T07:24:18+09:00",
+          "price_jpy": 50,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場第一頁公開データ・配信カタログ照合",
+          "note": "日本語版単品(出品数量1)。公式終了一覧の落札行・価格・日時・状態確認。出品名と型番または収録弾、レア度の一意一致（RD/KP27-JP025 ウルトラレア仕様）。個別画像未確認。タイトル: 遊戯王 ラッシュデュエル《即決》RD/KP27/ 黒刹の騎士 /ウルトラレア/1枚 情熱のジョインテック"
+        }
+      ]
+    },
+    {
+      "id": "rush-kp27-jp044-ur",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/b1254360256",
+          "sold_at": "2026-12-14T11:30:42+09:00",
+          "checked_at": "2026-12-28T07:24:18+09:00",
+          "price_jpy": 300,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場第一頁公開データ・配信カタログ照合",
+          "note": "日本語版単品(出品数量1)。公式終了一覧の落札行・価格・日時・状態確認。出品名と型番または収録弾、レア度の一意一致（RD/KP27-JP044 ウルトラレア仕様）。個別画像未確認。タイトル: 遊戯王 ラッシュデュエル《即決》RD/KP27/ セインティック・リンカー /ウルトラレア//1枚 情熱のジョインテック"
+        }
+      ]
+    },
+    {
+      "id": "rush-kp27-jp045-orr",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/c1254362225",
+          "sold_at": "2026-12-07T16:40:54+09:00",
+          "checked_at": "2026-12-28T07:24:18+09:00",
+          "price_jpy": 777,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場第一頁公開データ・配信カタログ照合",
+          "note": "日本語版単品(出品数量1)。公式終了一覧の落札行・価格・日時・状態確認。出品名と型番または収録弾、レア度の一意一致（RD/KP27-JP045 オーバーラッシュレア仕様）。個別画像未確認。タイトル: 遊戯王 ラッシュデュエル《即決》RD/KP27/ 憑依装着-アウス /オーバーラッシュレア/1枚 情熱のジョインテック"
+        }
+      ]
+    },
+    {
+      "id": "rush-kp27-jp041-se",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/h1254361504",
+          "sold_at": "2026-12-05T08:48:06+09:00",
+          "checked_at": "2026-12-28T07:24:18+09:00",
+          "price_jpy": 200,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場第一頁公開データ・配信カタログ照合",
+          "note": "日本語版単品(出品数量1)。公式終了一覧の落札行・価格・日時・状態確認。出品名と型番または収録弾、レア度の一意一致（RD/KP27-JP041 シークレットレア仕様）。個別画像未確認。タイトル: 遊戯王 ラッシュデュエル《即決》RD/KP27/ 黒刹の王 ゼイル /シークレットレア/1枚 情熱のジョインテック"
+        }
+      ]
+    },
+    {
+      "id": "rush-kp24-jp028-ur",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/k1219574147",
+          "sold_at": "2026-12-23T08:20:37+09:00",
+          "checked_at": "2026-12-28T07:24:18+09:00",
+          "price_jpy": 330,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場第一頁公開データ・配信カタログ照合",
+          "note": "日本語版単品(出品数量1)。公式終了一覧の落札行・価格・日時・状態確認。出品名と型番または収録弾、レア度の一意一致（RD/KP24-JP028 ウルトラレア仕様）。個別画像未確認。タイトル: 遊戯王ラッシュデュエル マッドレア・アメロ(ウルトラレア) 深淵のオーバーフォース（RDKP24）"
+        }
+      ]
+    },
+    {
+      "id": "rush-kp27-jp044-orr",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z753531792",
+          "sold_at": "2026-12-22T22:15:21+09:00",
+          "checked_at": "2026-12-28T07:24:18+09:00",
+          "price_jpy": 2000,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場第一頁公開データ・配信カタログ照合",
+          "note": "日本語版単品(出品数量1)。公式終了一覧の落札行・価格・日時・状態確認。出品名と型番または収録弾、レア度の一意一致（RD/KP27-JP044 オーバーラッシュレア仕様）。個別画像未確認。タイトル: セインティック・リンカー オーバーラッシュレア ORR 情熱のジョインテック ラッシュデュエル 遊戯王"
+        }
+      ]
+    },
+    {
+      "id": "rush-kp26-jp035-orr",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z672776732",
+          "sold_at": "2026-12-21T08:35:20+09:00",
+          "checked_at": "2026-12-28T07:24:18+09:00",
+          "price_jpy": 2600,
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場第一頁公開データ・配信カタログ照合",
+          "note": "日本語版単品(出品数量1)。公式終了一覧の落札行・価格・日時・状態確認。出品名と型番または収録弾、レア度の一意一致（RD/KP26-JP035 オーバーラッシュレア仕様）。個別画像未確認。タイトル: 遊戯王ラッシュデュエル アインソフ・リッター オーバーラッシュレア 君臨のヘッドライナー"
+        }
+      ]
+    },
+    {
+      "id": "rush-lp01-jp001-se",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z731367022",
+          "sold_at": "2026-12-27T19:41:36+09:00",
+          "checked_at": "2026-12-28T07:24:18+09:00",
+          "price_jpy": 1280,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場第一頁公開データ・配信カタログ照合",
+          "note": "日本語版単品(出品数量1)。公式終了一覧の落札行・価格・日時・状態確認。出品名と型番または収録弾、レア度の一意一致（RD/LP01-JP001 シークレットレア仕様）。個別画像未確認。タイトル: 遊戯王ラッシュデュエル 混沌の黒魔術師 シークレットレア RD/LP01-JP001"
+        }
+      ]
+    },
+    {
+      "id": "rush-kp14-jp055-se",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/o1114713966",
+          "sold_at": "2026-12-26T22:42:11+09:00",
+          "checked_at": "2026-12-28T07:24:18+09:00",
+          "price_jpy": 1000,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場第一頁公開データ・配信カタログ照合",
+          "note": "日本語版単品(出品数量1)。公式終了一覧の落札行・価格・日時・状態確認。出品名と型番または収録弾、レア度の一意一致（RD/KP14-JP055 シークレットレア仕様）。個別画像未確認。タイトル: 遊戯王 ラッシュデュエル 轟炎のフェニックス RD/KP14-JP055 キャットロワ チョイス シークレットレア SE"
+        }
+      ]
+    },
+    {
+      "id": "rush-ap03-jp020-se",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z729655350",
+          "sold_at": "2026-12-21T11:09:27+09:00",
+          "checked_at": "2026-12-28T07:24:18+09:00",
+          "price_jpy": 670,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場第一頁公開データ・配信カタログ照合",
+          "note": "日本語版単品(出品数量1)。公式終了一覧の落札行・価格・日時・状態確認。出品名と型番または収録弾、レア度の一意一致（RD/AP03-JP020 シークレットレア仕様）。個別画像未確認。タイトル: 遊戯王ラッシュデュエル 星の精霊 シークレットレア RD/AP03-JP020"
+        }
+      ]
+    },
+    {
+      "id": "rush-kp23-jp056-se",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/g1209657547",
+          "sold_at": "2026-12-20T13:08:13+09:00",
+          "checked_at": "2026-12-28T07:24:18+09:00",
+          "price_jpy": 550,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場第一頁公開データ・配信カタログ照合",
+          "note": "日本語版単品(出品数量1)。公式終了一覧の落札行・価格・日時・状態確認。出品名と型番または収録弾、レア度の一意一致（RD/KP23-JP056 シークレットレア仕様）。個別画像未確認。タイトル: 遊戯王ラッシュデュエル パワーカプセル レッド(シークレットレア) 新星のギアスチャージ（KP23） 通常魔法 シークレット レア"
+        }
+      ]
+    },
+    {
+      "id": "rush-kp23-jp026-se",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/p1212777480",
+          "sold_at": "2026-12-20T13:07:35+09:00",
+          "checked_at": "2026-12-28T07:24:18+09:00",
+          "price_jpy": 550,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場第一頁公開データ・配信カタログ照合",
+          "note": "日本語版単品(出品数量1)。公式終了一覧の落札行・価格・日時・状態確認。出品名と型番または収録弾、レア度の一意一致（RD/KP23-JP026 シークレットレア仕様）。個別画像未確認。タイトル: 遊戯王ラッシュデュエル ビック・バイパー ビギニング(シークレットレア) 新星のギアスチャージ（KP23）"
+        }
+      ]
+    },
+    {
+      "id": "rush-lgp2-jp007-se",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/g1237682978",
+          "sold_at": "2026-12-20T13:07:16+09:00",
+          "checked_at": "2026-12-28T07:24:18+09:00",
+          "price_jpy": 260,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場第一頁公開データ・配信カタログ照合",
+          "note": "日本語版単品(出品数量1)。公式終了一覧の落札行・価格・日時・状態確認。出品名と型番または収録弾、レア度の一意一致（RD/LGP2-JP007 シークレットレア仕様）。個別画像未確認。タイトル: 遊戯王ラッシュデュエル 古代の機械獣(シークレットレア) 真・レジェンド覚醒パック（LGP2） アンティーク・ギアビースト"
+        }
+      ]
+    },
+    {
+      "id": "rush-ap03-jp058-se",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z751527874",
+          "sold_at": "2026-12-19T19:55:17+09:00",
+          "checked_at": "2026-12-28T07:24:18+09:00",
+          "price_jpy": 1200,
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場第一頁公開データ・配信カタログ照合",
+          "note": "日本語版単品(出品数量1)。公式終了一覧の落札行・価格・日時・状態確認。出品名と型番または収録弾、レア度の一意一致（RD/AP03-JP058 シークレットレア仕様）。個別画像未確認。タイトル: 遊戯王ラッシュデュエル Z-メタル-キャタピラー シークレットレア RD/AP03-JP058"
+        }
+      ]
+    },
+    {
+      "id": "rush-ap02-jp059-orr",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z691813060",
+          "sold_at": "2026-12-24T22:12:28+09:00",
+          "checked_at": "2026-12-28T07:24:18+09:00",
+          "price_jpy": 2400,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場第一頁公開データ・配信カタログ照合",
+          "note": "日本語版単品(出品数量1)。公式終了一覧の落札行・価格・日時・状態確認。出品名と型番または収録弾、レア度の一意一致（RD/AP02-JP059 オーバーラッシュレア仕様）。個別画像未確認。タイトル: 遊戯王 ラッシュデュエル 死者蘇生 オーバーラッシュレア リベンジ・ハーツ"
+        }
+      ]
+    },
+    {
+      "id": "ua-ua59bt-upd-1-081-p2",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/m1257106999",
+          "sold_at": "2026-12-28T01:33:32+09:00",
+          "checked_at": "2026-12-28T07:23:48+09:00",
+          "price_jpy": 43000,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札相場、配信公式カタログ照合",
+          "note": "日本語版 UA59BT/UPD-1-081 サイレンススズカ SR★★★。公式終了一覧の数量1・取引終了日時・価格・状態確認。カタログ商品コード・型番・名称・レア度の一意一致。実物写真・個別購入ページは未照合。 出品タイトル: ユニオンアリーナ ウマ娘　サイレンススズカ SR★★★ UA59BT/UPD-1-081 （パラレルサイン入り）１枚"
+        }
+      ]
+    },
+    {
+      "id": "ua-ua54bt-mst-1-049-p1",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z721843468",
+          "sold_at": "2026-12-28T00:07:58+09:00",
+          "checked_at": "2026-12-28T07:23:48+09:00",
+          "price_jpy": 11000,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札相場、配信公式カタログ照合",
+          "note": "日本語版 UA54BT/MST-1-049 ルーデウス SR★★。公式終了一覧の数量1・取引終了日時・価格・状態確認。カタログ商品コード・型番・名称・レア度の一意一致。実物写真・個別購入ページは未照合。 出品タイトル: ユニオンアリーナ 無職転生 ルーデウス SR★★ パラレル サイン UA54BT/MST-1-049"
+        }
+      ]
+    },
+    {
+      "id": "ua-ua52bt-kjn-1-048-p1",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z720791628",
+          "sold_at": "2026-12-27T23:54:29+09:00",
+          "checked_at": "2026-12-28T07:23:48+09:00",
+          "price_jpy": 5300,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札相場、配信公式カタログ照合",
+          "note": "日本語版 UA52BT/KJN-1-048 シャドウ R★。公式終了一覧の数量1・取引終了日時・価格・状態確認。カタログ商品コード・型番・名称・レア度の一意一致。実物写真・個別購入ページは未照合。 出品タイトル: ユニオンアリーナ 陰の実力者になりたくて シャドウ パラレル UA52BT/KJN-1-048"
+        }
+      ]
+    },
+    {
+      "id": "ua-ua31bt-mmm-1-026-p1",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z724133262",
+          "sold_at": "2026-12-27T22:08:30+09:00",
+          "checked_at": "2026-12-28T07:23:48+09:00",
+          "price_jpy": 1200,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札相場、配信公式カタログ照合",
+          "note": "日本語版 UA31BT/MMM-1-026 美樹 さやか U★。公式終了一覧の数量1・取引終了日時・価格・状態確認。カタログ商品コード・型番・名称・レア度の一意一致。実物写真・個別購入ページは未照合。 出品タイトル: ユニオンアリーナ 魔法少女まどか☆マギカ 美樹さやか U パラレル UA31BT/MMM-1-026"
+        }
+      ]
+    },
+    {
+      "id": "ua-ex14bt-mcr-2-036-p1",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z686033742",
+          "sold_at": "2026-12-27T22:07:59+09:00",
+          "checked_at": "2026-12-28T07:23:48+09:00",
+          "price_jpy": 19999,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札相場、配信公式カタログ照合",
+          "note": "日本語版 EX14BT/MCR-2-036 フレイア・ヴィオン SR★★。公式終了一覧の数量1・取引終了日時・価格・状態確認。カタログ商品コード・型番・名称・レア度の一意一致。実物写真・個別購入ページは未照合。 出品タイトル: ユニオンアリーナ フレイア・ヴィオン パラレル SR★★ EX14BT/MCR-2-036 マクロス"
+        }
+      ]
+    },
+    {
+      "id": "ua-ua54bt-mst-1-053-p1",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z751501722",
+          "sold_at": "2026-12-27T10:32:00+09:00",
+          "checked_at": "2026-12-28T07:23:48+09:00",
+          "price_jpy": 1444,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札相場、配信公式カタログ照合",
+          "note": "日本語版 UA54BT/MST-1-053 ロキシー SR★。公式終了一覧の数量1・取引終了日時・価格・状態確認。カタログ商品コード・型番・名称・レア度の一意一致。実物写真・個別購入ページは未照合。 出品タイトル: ユニオンアリーナ 無職転生 ロキシー SR パラレル UA54BT/MST-1-053"
+        }
+      ]
+    },
+    {
+      "id": "ua-ua42bt-mgs-1-044-p1",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z753569990",
+          "sold_at": "2026-12-27T10:31:26+09:00",
+          "checked_at": "2026-12-28T07:23:48+09:00",
+          "price_jpy": 1400,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札相場、配信公式カタログ照合",
+          "note": "日本語版 UA42BT/MGS-1-044 忍野 忍 U★。公式終了一覧の数量1・取引終了日時・価格・状態確認。カタログ商品コード・型番・名称・レア度の一意一致。実物写真・個別購入ページは未照合。 出品タイトル: ユニオンアリーナ 忍野忍 U★ パラレル UA42BT/MGS-1-044"
+        }
+      ]
+    },
+    {
+      "id": "ua-ua58bt-dgm-1-067-p1",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z735260860",
+          "sold_at": "2026-12-27T04:40:30+09:00",
+          "checked_at": "2026-12-28T07:23:48+09:00",
+          "price_jpy": 2000,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札相場、配信公式カタログ照合",
+          "note": "日本語版 UA58BT/DGM-1-067 ネア・D・キャンベル R★。公式終了一覧の数量1・取引終了日時・価格・状態確認。カタログ商品コード・型番・名称・レア度の一意一致。実物写真・個別購入ページは未照合。 出品タイトル: ユニオンアリーナ D.Gray-man ネア・D・キャンベル Rパラレル UA58BT/DGM-1-067"
+        }
+      ]
+    },
+    {
+      "id": "ua-ua58bt-dgm-1-046-p1",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756492884",
+          "sold_at": "2026-12-26T23:52:08+09:00",
+          "checked_at": "2026-12-28T07:23:48+09:00",
+          "price_jpy": 4000,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札相場、配信公式カタログ照合",
+          "note": "日本語版 UA58BT/DGM-1-046 アレン・ウォーカー R★。公式終了一覧の数量1・取引終了日時・価格・状態確認。カタログ商品コード・型番・名称・レア度の一意一致。実物写真・個別購入ページは未照合。 出品タイトル: ユニオンアリーナ D.Gray-man アレン・ウォーカー R★ パラレル UA58BT/DGM-1-046 ディーグレイマン"
+        }
+      ]
+    },
+    {
+      "id": "ua-ua42bt-mgs-1-081-p1",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z753569718",
+          "sold_at": "2026-12-26T21:27:58+09:00",
+          "checked_at": "2026-12-28T07:23:48+09:00",
+          "price_jpy": 2850,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札相場、配信公式カタログ照合",
+          "note": "日本語版 UA42BT/MGS-1-081 戦場ヶ原 ひたぎ R★。公式終了一覧の数量1・取引終了日時・価格・状態確認。カタログ商品コード・型番・名称・レア度の一意一致。実物写真・個別購入ページは未照合。 出品タイトル: ユニオンアリーナ 戦場ヶ原ひたぎ R★ パラレル UA42BT/MGS-1-081 物語シリーズ"
+        }
+      ]
+    },
+    {
+      "id": "ua-ua59bt-upd-1-039",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756846046",
+          "sold_at": "2026-12-28T05:06:22+09:00",
+          "checked_at": "2026-12-28T07:23:48+09:00",
+          "price_jpy": 800,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札相場、配信公式カタログ照合",
+          "note": "日本語版 UA59BT/UPD-1-039 トウカイテイオー SR。公式終了一覧の数量1・取引終了日時・価格・状態確認。カタログ商品コード・型番・名称・レア度の一意一致。実物写真・個別購入ページは未照合。 出品タイトル: ユニオンアリーナ ウマ娘 トウカイテイオー SR UA59BT/UPD-1-039"
+        }
+      ]
+    },
+    {
+      "id": "ua-ua59bt-upd-1-073",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z757095932",
+          "sold_at": "2026-12-27T23:46:58+09:00",
+          "checked_at": "2026-12-28T07:23:48+09:00",
+          "price_jpy": 1000,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札相場、配信公式カタログ照合",
+          "note": "日本語版 UA59BT/UPD-1-073 ウオッカ SR。公式終了一覧の数量1・取引終了日時・価格・状態確認。カタログ商品コード・型番・名称・レア度の一意一致。実物写真・個別購入ページは未照合。 出品タイトル: ユニオンアリーナ ウマ娘 ウオッカ SR UA59BT/UPD-1-073"
+        }
+      ]
+    },
+    {
+      "id": "ua-ua59bt-upd-1-081",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z748021262",
+          "sold_at": "2026-12-27T21:37:05+09:00",
+          "checked_at": "2026-12-28T07:23:48+09:00",
+          "price_jpy": 450,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札相場、配信公式カタログ照合",
+          "note": "日本語版 UA59BT/UPD-1-081 サイレンススズカ SR。公式終了一覧の数量1・取引終了日時・価格・状態確認。カタログ商品コード・型番・名称・レア度の一意一致。実物写真・個別購入ページは未照合。 出品タイトル: ユニオンアリーナ ウマ娘 サイレンススズカ SR UA59BT/UPD 1-081"
+        }
+      ]
+    },
+    {
+      "id": "ua-ua57bt-stg-1-004",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/j1255735065",
+          "sold_at": "2026-12-27T17:49:37+09:00",
+          "checked_at": "2026-12-28T07:23:48+09:00",
+          "price_jpy": 1000,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札相場、配信公式カタログ照合",
+          "note": "日本語版 UA57BT/STG-1-004 阿万音 鈴羽 SR。公式終了一覧の数量1・取引終了日時・価格・状態確認。カタログ商品コード・型番・名称・レア度の一意一致。実物写真・個別購入ページは未照合。 出品タイトル: ◇ 阿万音 鈴羽 ◇ UA57BT/STG-1-004 ◇ SR ◇ ユニオンアリーナ シュタインズ・ゲート ◇"
+        }
+      ]
+    },
+    {
+      "id": "ua-ex15bt-blc-4-022",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z717347800",
+          "sold_at": "2026-12-27T16:03:02+09:00",
+          "checked_at": "2026-12-28T07:23:48+09:00",
+          "price_jpy": 1500,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札相場、配信公式カタログ照合",
+          "note": "日本語版 EX15BT/BLC-4-022 井上 織姫 SR。公式終了一覧の数量1・取引終了日時・価格・状態確認。カタログ商品コード・型番・名称・レア度の一意一致。実物写真・個別購入ページは未照合。 出品タイトル: ユニオンアリーナ BLEACH 井上織姫 SR EX15BT/BLC-4-022"
+        }
+      ]
+    },
+    {
+      "id": "ua-uapr-sao-1-036",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "PSA10",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/l1256992923",
+          "sold_at": "2026-12-27T22:25:36+09:00",
+          "checked_at": "2026-12-28T07:23:48+09:00",
+          "price_jpy": 9000,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札相場、配信公式カタログ照合・原画像PSAラベル照合",
+          "note": "日本語版 UAPR/SAO-1-036 アスナ U。公式終了一覧の数量1・取引終了日時・価格・状態確認。実物写真のPSAラベル 2024 UNION ARENA UAPR#036 ASUNA SHOP BTL FEB 24 WINNER PRIZE GEM MT10、番号92114659、カード上UAPR/SAO-1-036と日本語版を確認。PSA公式認証ページはアクセス不可（独立照合未実施）。 出品タイトル: PSA10 ユニオンアリーナ アスナ UAPR/SAO-1-036 ショップバトル 優勝賞品 SAO"
+        }
+      ]
+    },
+    {
+      "id": "ua-ex17bt-rez-2-018-p2",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "PSA10",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/r1257555846",
+          "sold_at": "2026-12-27T21:13:20+09:00",
+          "checked_at": "2026-12-28T07:23:48+09:00",
+          "price_jpy": 181000,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札相場、配信公式カタログ照合・原画像PSAラベル照合",
+          "note": "日本語版 EX17BT/REZ-2-018 レム SR★★★。公式終了一覧の数量1・取引終了日時・価格・状態確認。実物写真のPSAラベル 2026 UNION ARENA EX/REZ JP #018 REM 3 STAR SIGNATURE GEM MT10、番号182697584、カード上EX17BT/REZ-2-018 SR★★★を確認。PSA公式認証ページはアクセス不可（独立照合未実施）。 出品タイトル: 正規品 POP9枚 ユニオンアリーナ UNION ARENA Re:ゼロから始める異世界生活vol.2 リゼロ レム 星3 ★★★ パラレル PSA10"
+        }
+      ]
+    }
+  ]
+}

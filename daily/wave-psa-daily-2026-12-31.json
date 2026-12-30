@@ -1,0 +1,1050 @@
+{
+  "schema_version": 4,
+  "currency": "JPY",
+  "update_mode": "observations",
+  "generated_at": "2026-12-31T00:06:29+09:00",
+  "generated_by": "ChatGPT MVB1 focused verified actual sales",
+  "cards": [
+    {
+      "id": "catalog-ygo-pack-91e92f752d59ac8195bc0e",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "raw",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/u1256987338",
+          "sold_at": "2026-12-30T19:44:34+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 250,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 王の記憶-オベリスクの巨神兵 MVB1-JP001 ウルトラレア」。型番・カード名・ウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/user/f2917c8de0c76d67c9fab7aac8c029b95f3f40a627563b2073ca8a283617839b/i-img1200x1200-17977526634390pos2qz535.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1+%E9%81%8A%E6%88%AF%E7%8E%8B"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z753511184",
+          "sold_at": "2026-12-21T23:48:56+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 450,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 王の記憶-オベリスクの巨神兵 ウルトラレア MVB1-JP001」。型番・カード名・ウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/41ade65ac7752d360a4cd56eeb3e56fb214e4cab/i-img933x1200-1797863340131cmhvxr.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP001"
+        }
+      ]
+    },
+    {
+      "id": "catalog-ygo-mvb1-jp013-ofur",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z758229596",
+          "sold_at": "2026-12-30T15:42:19+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 850,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 真青眼の究極竜 ネオブルーアイズアルティメットドラゴン MVB1-JP013 ウルトラレア」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/b453b908091f1891924ab4b86d0047035a6afc0e/i-img1200x1200-1798536007157o9l0gm.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1+%E9%81%8A%E6%88%AF%E7%8E%8B"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z753996484",
+          "sold_at": "2026-12-30T12:14:38+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 770,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 真青眼の究極竜 ネオブルーアイズアルティメットドラゴン MVB1-JP013」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/977ff24fa9632b9c50a8bf3db6a30883f35825f6/i-img1200x1200-1797938593010yc55y7.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1+%E9%81%8A%E6%88%AF%E7%8E%8B"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z753461728",
+          "sold_at": "2026-12-21T22:58:01+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 750,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 真青眼の究極竜 ネオブルーアイズアルティメットドラゴン MVB1-JP013 オーバーフレームウルトラレア」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/93707c5c04b7476fab0889b45c996561d3d6302a/i-img1200x1200-1797859429101m6dt7v.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP013"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z751725320",
+          "sold_at": "2026-12-21T14:40:00+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 900,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 真青眼の究極竜 ネオブルーアイズアルティメットドラゴン MVB1-JP013 ウルトラ」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/39e1788775dd6497f1a5dece12da3b0937f82ab1/i-img1200x1200-1797689392722p2zcfk.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP013"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z752328890",
+          "sold_at": "2026-12-20T21:34:03+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 790,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 真青眼の究極竜 ネオブルーアイズアルティメットドラゴン MVB1-JP013 ウルトラレア オーバーフレーム」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/f46495b25b10d44e84dfd0e61d70f57b144152e8/i-img900x1200-17977537554121ftxp7.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP013"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z752013036",
+          "sold_at": "2026-12-20T16:30:16+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 800,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 真青眼の究極竜 MVB1-JP013 ウルトラレア」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/95ba85acbde0a6c1088f004f33d234f91bd38884/i-img900x1200-17977316308739i30ro.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP013"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z751862354",
+          "sold_at": "2026-12-20T16:13:02+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 999,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 真青眼の究極竜 ネオブルーアイズアルティメットドラゴン MVB1-JP013」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/10f56baa2a93bfa64891b9e9a140a4cc110bfdb1/i-img1200x1200-1797709387627bd7ya2.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP013"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z751374886",
+          "sold_at": "2026-12-19T16:42:59+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 777,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 真青眼の究極竜 MVB1-JP013 オーバーフレームウルトラレア 2」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/3811fba44a56efcbb25be576dccff3068bbbc990/i-img900x1200-17976657102255hf5po.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP013"
+        }
+      ]
+    },
+    {
+      "id": "catalog-ygo-pack-3ec5888112fdf674e2c2d1",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z758516422",
+          "sold_at": "2026-12-30T11:30:59+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 15800,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 王の記憶-オベリスクの巨神兵 オーバーフレーム プリズマティックシークレット MVB1-JP001」。型番・カード名・OFプリズマティックシークレット・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/01b966c1fb85029a2656fb140ef1e5e3d80a851d/i-img1200x1200-1798582264333nbdbjv.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1+%E9%81%8A%E6%88%AF%E7%8E%8B"
+        }
+      ]
+    },
+    {
+      "id": "catalog-ygo-mvb1-jp001-ofur",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "raw",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/e1257302521",
+          "sold_at": "2026-12-30T00:47:20+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 3050,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 王の記憶 オベリスクの巨神兵 オーバーフレーム UR MVB1-JP001」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/user/153f0551c5c4bfcc0194d3dc6d3d7a09a2ca4a85e7845853ebf146a6a60141c6/i-img676x1200-17979507294946z4ex0g26.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1+%E9%81%8A%E6%88%AF%E7%8E%8B"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z757885792",
+          "sold_at": "2026-12-30T00:13:33+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 2700,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「王の記憶オベリスクの巨神兵【OFウルトラ】{MVB1-JP001}《モンスター》」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/d9ce976749a6fb925f6f0118aa67348e53afea22/i-img901x1200-1798495349811j0ck6a.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP001"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z754744842",
+          "sold_at": "2026-12-24T08:18:32+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 2080,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 王の記憶-オベリスクの巨神兵 オーバーフレーム ウルトラレア MVB1-JP001」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/41ade65ac7752d360a4cd56eeb3e56fb214e4cab/i-img855x1200-1798036967383vq4wlg.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP001"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z753540470",
+          "sold_at": "2026-12-22T12:33:03+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 2400,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 王の記憶-オベリスクの巨神兵 ウルトラレア MVB1-JP001」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/42ab12355e8acf829fc8b9b289f5e7aa79161b84/i-img860x1200-17978669237323xvkac.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP001"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "raw",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/f1256998184",
+          "sold_at": "2026-12-21T21:28:08+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 2100,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「MVB1-JP001 王の記憶-オベリスクの巨神兵(オーバーフレーム) 【UR ウルトラ】 遊戯王 Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS 10th 【2】」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/user/4690e00a7101c9309553a03730ac573e0ba8e68a0901a218705060a5b7857c2b/i-img1200x900-17977660950301c6mcg136.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP001"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z753304984",
+          "sold_at": "2026-12-21T20:23:07+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 1950,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「【美品】遊戯王 王の記憶-オベリスクの巨神兵 オーバーフレームウルトラレアMVB1-JP001」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/2d8185ba46faa1b0b1f0fae9dc2444bb49d366f9/i-img900x1200-1797847364948kzbedi.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP001"
+        }
+      ]
+    },
+    {
+      "id": "catalog-ygo-pack-e47b0670e14a52e38feb12",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z753991720",
+          "sold_at": "2026-12-26T21:51:30+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 2500,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「黒金の暴竜ガンドラX プリズマティックシークレットレア MVB1-JP002」。型番・カード名・OFプリズマティックシークレット・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/977ff24fa9632b9c50a8bf3db6a30883f35825f6/i-img1200x1200-17979383605454zlce2.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP002"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z751934308",
+          "sold_at": "2026-12-20T16:51:49+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 2800,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「黒金の暴竜ガンドラX OFPSE MVB1-JP002」。型番・カード名・OFプリズマティックシークレット・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/d80f8ff995729c87d11ec2c3d992ee8965a1bf57/i-img898x1200-1797724583586comwda.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP002"
+        }
+      ]
+    },
+    {
+      "id": "catalog-ygo-mvb1-jp002-ofur",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "raw",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/k1257000199",
+          "sold_at": "2026-12-21T21:35:35+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 660,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「MVB1-JP002 黒金の暴竜ガンドラX(オーバーフレーム) 【UR ウルトラ】 遊戯王 Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS 10th ANNIVER 【2】」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/user/4690e00a7101c9309553a03730ac573e0ba8e68a0901a218705060a5b7857c2b/i-img1200x900-17977662415003jtbpjx36.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP002"
+        }
+      ]
+    },
+    {
+      "id": "catalog-ygo-mvb1-jp003-ofur",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z754203872",
+          "sold_at": "2026-12-23T12:40:59+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 1000,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「幻想の守護神官マハード UR オーバーフレーム 遊戯王カードゲーム MVB1-JP003」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/f4c8b388ba9e84be5a366d0beebcc6ba0a24f965/i-img900x1200-1797968541084w1vux0.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP003"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "raw",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/f1256979475",
+          "sold_at": "2026-12-22T21:42:26+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 630,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 幻想の守護神官マハード MVB1-JP003 オーバーフレームウルトラ」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/user/f2917c8de0c76d67c9fab7aac8c029b95f3f40a627563b2073ca8a283617839b/i-img1200x1200-17977525232378akco6m35.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP003"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z752332694",
+          "sold_at": "2026-12-20T17:33:05+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 900,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 幻想の守護神官マハード MVB1-JP003 ウルトラレア オーバーフレーム」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/f46495b25b10d44e84dfd0e61d70f57b144152e8/i-img1200x1200-1797754170079baxtvl.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP003"
+        }
+      ]
+    },
+    {
+      "id": "catalog-ygo-pack-a29d78d8e859c98a2cc7dd",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z752577910",
+          "sold_at": "2026-12-20T21:45:25+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 5499,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 幻想の守護神官マハード MVB1-JP003 オーバーフレームプリズマ」。型番・カード名・OFプリズマティックシークレット・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/fbbdda055bceca4738230a067150c0929ec4258f/i-img900x1200-1797769821045hileiz.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP003"
+        }
+      ]
+    },
+    {
+      "id": "catalog-ygo-pack-cdc005b8cb4032f0f7d870",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "raw",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/f1256981322",
+          "sold_at": "2026-12-22T20:41:48+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 200,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 方界雷霆 MVB1-JP004 ウルトラレア」。型番・カード名・ウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/user/f2917c8de0c76d67c9fab7aac8c029b95f3f40a627563b2073ca8a283617839b/i-img1200x1200-17977524896683mgmsdb306.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP004"
+        }
+      ]
+    },
+    {
+      "id": "catalog-ygo-mvb1-jp004-ofur",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z751342870",
+          "sold_at": "2026-12-21T10:16:39+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 750,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 方界雷霆 MVB1-JP004 オーバーフレーム ウルトラ 1枚」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/1c07e53eb2eebc6f1aeb03ab3b3768b9c07dcc95/i-img1200x1200-1797663180980jkronk.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP004"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z752335472",
+          "sold_at": "2026-12-20T23:12:46+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 730,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 方界雷霆 ヴァジュラ ウルトラレア オーバーフレーム MVB1-JP004」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/f46495b25b10d44e84dfd0e61d70f57b144152e8/i-img1200x1200-1797754340997y4ei9a.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP004"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z751977022",
+          "sold_at": "2026-12-20T21:45:04+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 700,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「方界雷霆 OFUR MVB1-JP004」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/d80f8ff995729c87d11ec2c3d992ee8965a1bf57/i-img839x1200-1797728809023q6t6kl.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP004"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z751250114",
+          "sold_at": "2026-12-20T17:39:38+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 1050,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 方界雷霆 MVB1-JP004 ウルトラレア オーバーフレーム」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/c3f76853b82f240e73b554bbc745abf75b1f30ee/i-img900x1200-1797656054522ovzprg.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP004"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z751764344",
+          "sold_at": "2026-12-20T06:24:16+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 550,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 方界雷霆 ヴァジュラ オーバーフレーム ウルトラレア MVB1-JP004」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/c48ed28eed93294748e2bfa924b5902ff784dbe0/i-img1200x1200-1797691686308xm1c0x.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP004"
+        }
+      ]
+    },
+    {
+      "id": "catalog-ygo-pack-3ff69ee53767e41423515e",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z751935216",
+          "sold_at": "2026-12-20T20:14:51+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 2400,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「方界雷霆 OFPSE MVB1-JP004 」。型番・カード名・OFプリズマティックシークレット・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/d80f8ff995729c87d11ec2c3d992ee8965a1bf57/i-img900x1200-1797724922514bjsc6c.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP004"
+        }
+      ]
+    },
+    {
+      "id": "catalog-ygo-mvb1-jp011-ur",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "raw",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/x1256864894",
+          "sold_at": "2026-12-30T16:21:58+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 100,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「青眼の亜白龍 ウルトラレア MVB1-JP011」。型番・カード名・ウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/user/13afc015a303be5008c8a137e50e03f568742b3431b7164741d1fc4757ff1a53/i-img901x1200-17976637057431z6yxkr28.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP011"
+        }
+      ]
+    },
+    {
+      "id": "catalog-ygo-pack-f3ad8153bcff36439ce343",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z751366096",
+          "sold_at": "2026-12-26T01:44:39+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 1100,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 青眼の亜白龍 MVB1-JP011 オーバーフレームウルトラ 」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/3811fba44a56efcbb25be576dccff3068bbbc990/i-img900x1200-1797665012809t7grrd.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP011"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z753533328",
+          "sold_at": "2026-12-25T18:36:35+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 900,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王青眼の亜白龍MVB1-JP011ウルトラレア(オーバーフレームカード)」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/95644b018453ea6af83a3e12c9e1972af22c06f5/i-img1035x1200-1797864681743mnif6b.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP011"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "raw",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/r1256901766",
+          "sold_at": "2026-12-24T11:58:36+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 850,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 MVB1-JP011 《青眼の亜白龍》 オーバーフレーム ウルトラレア Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/user/25ca8721dcb08e3b8db959fc616fbc5d8670a929b4f21150d58cf214f70dd162/i-img900x1200-17976769096969jjfymk956.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP011"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "raw",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/1256970004",
+          "sold_at": "2026-12-22T21:40:33+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 800,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 青眼の亜白龍 MVB1-JP011 オーバーフレームウルトラ」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/user/f2917c8de0c76d67c9fab7aac8c029b95f3f40a627563b2073ca8a283617839b/i-img1200x1200-17977521092369p0yye9455.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP011"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z752637626",
+          "sold_at": "2026-12-21T18:11:19+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 1200,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「青眼の亜白龍 オーバーフレーム ウルトラレア ムービーボックス 遊戯王 MVB1-JP011 オルタナティブ」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/93707c5c04b7476fab0889b45c996561d3d6302a/i-img1200x1200-1797773093127ahgjm6.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP011"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z751504428",
+          "sold_at": "2026-12-21T11:54:32+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 1199,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 青眼の亜白龍 ブルーアイズ・オルタナティブ・ホワイト・ドラゴン オーバーフレーム MVB1-JP011」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/f4834b1d3bad0aa86647bb23fc2c302f4fb39eb8/i-img1200x1200-1797675735410h8h0e4.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP011"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z752198400",
+          "sold_at": "2026-12-20T17:52:04+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 1200,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王THE DARK SIDE OF DIMENSIONS 青眼の亜白龍 MVB1-JP011 オーバーフレームウルトラレア」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/256a7e1a865914afe2c0cd30224098f6c14ca889/i-img1200x1200-1797745038993kfhl0l.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP011"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z751797174",
+          "sold_at": "2026-12-20T00:57:05+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 1300,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「青眼の亜白龍 オーバーフレーム ウルトラレア ムービーボックス 遊戯王 MVB1-JP011 オルタナティブ」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/f7afc813189464880f68989c3ee45f80757dd4b2/i-img900x1200-1797693997998e0yc0p.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP011"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z751717034",
+          "sold_at": "2026-12-19T23:23:21+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 1180,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 青眼の亜白龍 MVB1-JP011 オーバーフレーム ウルトラレア」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/2584fb80d4f14dfdb2b059dc999cb0e891933ed9/i-img900x1200-179768885452906f04o.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP011"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z751293942",
+          "sold_at": "2026-12-19T22:05:25+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 1350,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 青眼の亜白龍 MVB1-JP011 オーバーフレームウルトラレア」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/4b1b0db8cfaf1c0b0c09230dc6416400cd67dadc/i-img900x1200-1797659414987jqy9ac.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP011"
+        }
+      ]
+    },
+    {
+      "id": "catalog-ygo-pack-c4f55721ce7d67d46f7fa9",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "raw",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/q1256864724",
+          "sold_at": "2026-12-30T16:23:02+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 30,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「ディープアイズ・ホワイト・ドラゴン ウルトラレア MVB1-JP017」。型番・カード名・ウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/user/13afc015a303be5008c8a137e50e03f568742b3431b7164741d1fc4757ff1a53/i-img901x1200-17976642517780bhaylv1682.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP017"
+        }
+      ]
+    },
+    {
+      "id": "catalog-ygo-mvb1-jp017-ofur",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "raw",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/c1256885583",
+          "sold_at": "2026-12-20T21:20:54+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 340,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 ディープアイズ・ホワイト・ドラゴン オーバーフレーム ウルトラ MVB1-JP017 1枚 MOVIE BOX」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/user/783807b3a177b32c71d1a1e7001be09c6e188de6997781a09ab93d6388e171a4/i-img1200x1200-17976747540720fkbhsc547.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP017"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z752071648",
+          "sold_at": "2026-12-20T20:05:35+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 750,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 ディープアイズ・ホワイト・ドラゴン MVB1-JP017 ウルトラレア オーバーフレーム」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/98b02cd227ca72be5520b5588c0951863b10c244/i-img1200x1200-1797736197663me2vvi.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP017"
+        }
+      ]
+    },
+    {
+      "id": "catalog-ygo-pack-0c3ac3ddef374e580d8505",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "raw",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/h1256932802",
+          "sold_at": "2026-12-26T00:29:26+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 220,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧",
+          "note": "公式落札一覧タイトル「日版 ブラック・マジシャン・ガール ウルトラレア 1枚  MVB1-JP028 Ultra」。型番・カード名・ウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。型番・名称・レア度が明記された一覧情報。実物写真未照合。個別取引ページ未確認。",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP028"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z751763520",
+          "sold_at": "2026-12-22T08:35:49+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 500,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 ブラック・マジシャン・ガール MVB1-JP028 ウルトラレア」。型番・カード名・ウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/2662cda6793b7478feb0ae7eaf93255ee85d26f3/i-img900x1200-1797691616061vthv1k.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP028"
+        }
+      ]
+    },
+    {
+      "id": "catalog-ygo-pack-084b8ff778875121caf9a7",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "raw",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/v1256982417",
+          "sold_at": "2026-12-22T21:32:32+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 300,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧",
+          "note": "公式落札一覧タイトル「遊戯王 ブラック・マジシャン・ガール MVB1-JP028 シークレットレア」。型番・カード名・シークレット・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。型番・名称・レア度が明記された一覧情報。実物写真未照合。個別取引ページ未確認。",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP028"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "raw",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/m1256833385",
+          "sold_at": "2026-12-22T20:43:59+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 500,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧",
+          "note": "公式落札一覧タイトル「遊戯王 ブラック・マジシャン・ガール MVB1-JP028 シークレット」。型番・カード名・シークレット・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。型番・名称・レア度が明記された一覧情報。実物写真未照合。個別取引ページ未確認。",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP028"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z752184258",
+          "sold_at": "2026-12-20T15:54:29+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 700,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 ブラック・マジシャン・ガール シークレットレア MVB1-JP028」。型番・カード名・シークレット・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/87c7b0f0a2c2a7119845d956f26cd964b7451b44/i-img1200x1200-17977444385282009jv.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP028"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z751295664",
+          "sold_at": "2026-12-19T19:43:01+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 1000,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 ブラック・マジシャン・ガール MVB1-JP028 Movie BOXシークレット」。型番・カード名・シークレット・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/09564c6c1b23eaa2646969645249f64088b71461/i-img1200x1200-1797659605524ut8rpp.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP028"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z751294654",
+          "sold_at": "2026-12-19T18:25:42+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 950,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 ブラック・マジシャン・ガール MVB1-JP028 シークレットレア」。型番・カード名・シークレット・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/4520fe45e9ae2eefbd2a2cdacf3e2437ceb3df9f/i-img900x1200-1797659433138d8hlts.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP028"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z751309994",
+          "sold_at": "2026-12-19T15:57:20+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 750,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 ブラック・マジシャン・ガール MVB1-JP028 シークレットレア」。型番・カード名・シークレット・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/4b1b0db8cfaf1c0b0c09230dc6416400cd67dadc/i-img900x1200-1797660652778yz77ak.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP028"
+        }
+      ]
+    },
+    {
+      "id": "catalog-ygo-mvb1-jp033-ofur",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z753836184",
+          "sold_at": "2026-12-22T20:30:05+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 888,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 レモン・マジシャン・ガール MVB1-JP033 ウルトラレア」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/bce230e32e1944edf0b32002b95eb8981e15112e/i-img1200x1200-17979216964932oc4r8.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP033"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z752646746",
+          "sold_at": "2026-12-21T09:43:21+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 700,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 レモン・マジシャン・ガール MVB1-JP033 ウルトラレア オーバーフレームカード」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/cb172e29ffdfcb6fac126e3b48ff76f15f2e6d17/i-img900x1200-17977738645169256bq.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP033"
+        }
+      ]
+    },
+    {
+      "id": "catalog-ygo-mvb1-jp040-ofur",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z751849238",
+          "sold_at": "2026-12-25T10:58:50+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 650,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 アップル・マジシャン・ガール MVB1-JP040 ウルトラレア オーバーフレーム」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/636d2a6a4f8c9de0c971470361dd90d2c5699e39/i-img1200x1200-1797702814366o27gwn.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP040"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z751941110",
+          "sold_at": "2026-12-22T20:29:08+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 700,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 アップル・マジシャン・ガール MVB1-JP040 ウルトラレア」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/45673b70265049330d254891d588304d0ebac719/i-img718x1041-179772371061109i7gd.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP040"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "raw",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/j1257012230",
+          "sold_at": "2026-12-21T20:33:58+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 690,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「MVB1-JP040 アップル・マジシャン・ガール(オーバーフレーム) 【UR ウルトラ】 遊戯王 Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS 10th【1】」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/user/4690e00a7101c9309553a03730ac573e0ba8e68a0901a218705060a5b7857c2b/i-img1200x900-17977664459487hkpv3p251.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP040"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z751229494",
+          "sold_at": "2026-12-20T21:11:17+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 1000,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 アップル・マジシャン・ガール MVB1-JP040 ウルトラレア オーバーフレーム」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/cbf0819aa856b67fa86c00824fc0f9cefeda4b82/i-img900x1200-1797654388984gdfrun.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP040"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z752092656",
+          "sold_at": "2026-12-20T16:13:13+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 800,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 アップル・マジシャン・ガール MVB1-JP040 ウルトラレア」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/b3464f572ac2e682fca7a309a5aa41350385577a/i-img900x1200-1797737804756qjizcd.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP040"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z751667148",
+          "sold_at": "2026-12-20T03:27:55+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 700,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 アップル・マジシャン・ガール MVB1-JP040 ウルトラレア オーバーフレーム」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/2662cda6793b7478feb0ae7eaf93255ee85d26f3/i-img900x1200-1797685880554ny1bkc.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP040"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z750720806",
+          "sold_at": "2026-12-19T01:56:28+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 2200,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合含む）・掲載実物写真照合",
+          "note": "公式落札一覧タイトル「遊戯王 アップル・マジシャン・ガール MVB1-JP040 オーバーフレーム ムービーBOX」。型番・カード名・OFウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。掲載実物写真で日本語・絵柄・枠加工/レア度を照合。個別取引ページ未確認。Yahoo!フリマ統合表示の終了日時。",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/71712693caac7215065682387c0f3861277dd8e1/i-img1200x1200-17975947136190qzjrl.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP040"
+        }
+      ]
+    },
+    {
+      "id": "catalog-ygo-pack-822feb05a59ade2767e9b4",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "raw",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/b1256877654",
+          "sold_at": "2026-12-30T16:23:38+09:00",
+          "checked_at": "2026-12-31T00:06:29+09:00",
+          "price_jpy": 30,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧",
+          "note": "公式落札一覧タイトル「黒魔術のヴェール ウルトラレア MVB1-JP044」。型番・カード名・ウルトラ・単品数量1・正の入札/購入件数・終了日時・価格・出品者状態を確認。型番・名称・レア度が明記された一覧情報。実物写真未照合。個別取引ページ未確認。",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=MVB1-JP044"
+        }
+      ]
+    }
+  ]
+}

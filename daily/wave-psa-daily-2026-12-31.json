@@ -2,8 +2,8 @@
   "schema_version": 4,
   "currency": "JPY",
   "update_mode": "observations",
-  "generated_at": "2026-12-31T06:56:57.133053+00:00",
-  "generated_by": "wave PSA verified domestic market supplement",
+  "generated_at": "2026-12-31T17:16:40.378302+09:00",
+  "generated_by": "ChatGPT wave PSA Pokemon priority refresh; earlier observations preserved",
   "cards": [
     {
       "id": "catalog-ygo-pack-91e92f752d59ac8195bc0e",
@@ -7696,6 +7696,22 @@
           "note": "一覧の終了日時・単品数量1・正の入札/購入数・表示価格、タイトルの日本語名称・型番・レア度を同版カタログ照合。個別ページ未確認。タイトル: ポケモンカード メガレックウザex SAR 110/076 M6",
           "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89+SAR+-PSA+-ARS+-BGS+-CGC+-%E9%91%91%E5%AE%9A",
           "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/c3141a41a881cc4754edeaa6ea0b233fccefcd38/i-img1200x1200-1798637887914jsi72t.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "verified": true,
+          "price_jpy": 48900,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z759373674",
+          "sold_at": "2026-12-31T15:57:12+09:00",
+          "checked_at": "2026-12-31T17:16:23.002502+09:00",
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示含む）・掲載写真のPSAラベル照合",
+          "note": "公式落札一覧の終了日時・単品数量1・正の入札/購入数・価格、原寸写真の日本語版・型番・PSA GEM MT 10・証明番号177069856を照合。タイトル: 【24時間以内発送】PSA10 メガレックウザex SAR 110/076 ポケモンカード 鑑定品",
+          "certificate_number": "177069856",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%83%A1%E3%82%AC%E3%83%AC%E3%83%83%E3%82%AF%E3%82%A6%E3%82%B6ex+110%2F076+PSA10",
+          "image_url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/42560927069f58d09137bd39c038099c3e97904f/i-img900x1200-1798688033240ht5img.jpg"
         }
       ]
     },
@@ -9750,6 +9766,103 @@
           "note": "単品数量1、入札/購入1以上、終了日時、価格、掲載写真で日本語型番・仕様を確認。タイトル: 遊戯王 I:Pマスカレーナ 絵違い プリズマティックシークレットレア LOCH-JP027",
           "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E9%81%8A%E6%88%AF%E7%8E%8B+%E3%83%97%E3%83%AA%E3%82%BA%E3%83%9E%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%82%B7%E3%83%BC%E3%82%AF%E3%83%AC%E3%83%83%E3%83%88+-PSA+-ARS+-BGS",
           "image_url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/7e7eb6223dacc1cd617f8b69b7127bf66c8e537d/i-img900x1200-1797172972846pvziyl.jpg"
+        }
+      ]
+    },
+    {
+      "id": "catalog-b8016b3d3dec7ec4ecf09147",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z758656446",
+          "sold_at": "2026-12-31T12:05:47+09:00",
+          "checked_at": "2026-12-31T17:04:33.666088+09:00",
+          "price_jpy": 17280,
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示含む）・型番名称レア度照合・掲載原寸写真照合",
+          "note": "一覧の終了日時・単品数量1・正の入札/購入数・表示価格、タイトルの日本語名称・型番・レア度を同版カタログ照合。個別ページ未確認。タイトル: ポケモンカード メガゲッコウガex MUR 120/083 ゴールド 原寸掲載写真に日本語名・型番・絵柄、鑑定なしの単品を確認",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%83%A1%E3%82%AC%E3%82%B2%E3%83%83%E3%82%B3%E3%82%A6%E3%82%ACex+120%2F083+MUR+-PSA+-ARS+-BGS+-CGC",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/2869a892c11c6dc2cd3f1c3709ceb753829211b0/i-img900x1200-17986018948310jsvkg.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200"
+        }
+      ]
+    },
+    {
+      "id": "psa-market-20261129-pokemon-sm11b-054-049",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z649318116",
+          "sold_at": "2026-12-31T13:23:18+09:00",
+          "checked_at": "2026-12-31T17:11:24.203354+09:00",
+          "price_jpy": 21000,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示含む）・型番名称レア度照合・掲載原寸写真照合",
+          "note": "一覧の終了日時・単品数量1・正の入札/購入数・表示価格、タイトルの日本語名称・型番・レア度を同版カタログ照合。個別ページ未確認。タイトル: ピカチュウ [CHR] (sm11b_054/049) サン&ムーン 強化拡張パック ドリームリーグ 原寸掲載写真に日本語名・SM11b 054/049 CHR相当の同一絵柄・鑑定なしの単品を確認",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%83%94%E3%82%AB%E3%83%81%E3%83%A5%E3%82%A6+054%2F049+CHR+-PSA+-ARS+-BGS+-CGC",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0208/users/f0dec4fbd8e06fa3b75291d653b11ed2385bca5f/i-img675x1200-1785657731933d6u1jk.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200"
+        },
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z609216690",
+          "sold_at": "2026-12-31T03:12:00+09:00",
+          "checked_at": "2026-12-31T17:11:24.203354+09:00",
+          "price_jpy": 23000,
+          "condition": "未使用に近い",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示含む）・型番名称レア度照合・掲載原寸写真照合",
+          "note": "一覧の終了日時・単品数量1・正の入札/購入数・表示価格、タイトルの日本語名称・型番・レア度を同版カタログ照合。個別ページ未確認。タイトル: ポケモンカード ピカチュウ CHR SM11b 054/049 ドリームリーグ 原寸掲載写真に日本語名・SM11b 054/049 CHR相当の同一絵柄・鑑定なしの単品を確認",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%83%94%E3%82%AB%E3%83%81%E3%83%A5%E3%82%A6+054%2F049+CHR+-PSA+-ARS+-BGS+-CGC",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0205/users/080161a0e4ff76c1907637cdcd5de86ed5148a65/i-img900x1200-1778708323841c3ldnx.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-949e76a73ed784ef9b8473",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "verified": true,
+          "price_jpy": 80500,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z758411130",
+          "sold_at": "2026-12-31T14:40:41+09:00",
+          "checked_at": "2026-12-31T17:16:23.002536+09:00",
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示含む）・掲載写真のPSAラベル照合",
+          "note": "公式落札一覧の終了日時・単品数量1・正の入札/購入数・価格、原寸写真の日本語版・型番・PSA GEM MT 10・証明番号95036875を照合。タイトル: PSA10 リーリエの全力 SR 068/049 ドリームリーグ ポケモンカード",
+          "certificate_number": "95036875",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%83%AA%E3%83%BC%E3%83%AA%E3%82%A8%E3%81%AE%E5%85%A8%E5%8A%9B+068%2F049+PSA10",
+          "image_url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/2652c4f223a5e27dad266e06888d6b4d6d9d6bb0/i-img900x1200-1798553201751y99z6r.jpg"
+        }
+      ]
+    },
+    {
+      "id": "catalog-4b1bc1bacd0f7946ab7af86c",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "verified": true,
+          "price_jpy": 75500,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z758911536",
+          "sold_at": "2026-12-31T01:31:35+09:00",
+          "checked_at": "2026-12-31T17:16:23.002544+09:00",
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示含む）・掲載写真のPSAラベル照合",
+          "note": "公式落札一覧の終了日時・単品数量1・正の入札/購入数・価格、原寸写真の日本語版・型番・PSA GEM MT 10・証明番号162489920を照合。タイトル: 【PSA10】メガダークライex MUR 118/081 ポケモンカード",
+          "certificate_number": "162489920",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%83%A1%E3%82%AC%E3%83%80%E3%83%BC%E3%82%AF%E3%83%A9%E3%82%A4ex+118%2F081+PSA10",
+          "image_url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/587d7417baaacfd7d0b966d0c359a08fd8f225d5/i-img769x1200-17986300931614fc864.jpg"
         }
       ]
     }

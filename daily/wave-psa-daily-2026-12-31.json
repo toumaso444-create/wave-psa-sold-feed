@@ -2,8 +2,8 @@
   "schema_version": 4,
   "currency": "JPY",
   "update_mode": "observations",
-  "generated_at": "2026-12-31T15:32:40.115901+09:00",
-  "generated_by": "ChatGPT wave PSA Pokemon priority refresh; earlier observations preserved",
+  "generated_at": "2026-12-31T06:56:57.133053+00:00",
+  "generated_by": "wave PSA verified domestic market supplement",
   "cards": [
     {
       "id": "catalog-ygo-pack-91e92f752d59ac8195bc0e",
@@ -1514,6 +1514,21 @@
           "note": "一覧の終了日時・単品数量1・正の入札/購入数・表示価格、タイトルの日本語名称・型番・レア度を同版カタログ照合。個別ページ未確認。タイトル: ポケモンカード ゲンガーex SAR 131/103 M6a 30th CELEBRATION",
           "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89+30th+CELEBRATION+-PSA+-ARS+-BGS+-CGC+-%E9%91%91%E5%AE%9A",
           "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/b0e3aa56044f97e91ad95f07822d2347fd9f9819/i-img1200x1200-1798689483545bx9gkj.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200"
+        },
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z739185420",
+          "sold_at": "2026-12-31T07:03:08+09:00",
+          "checked_at": "2026-12-31T15:51:43.559453+09:00",
+          "price_jpy": 3700,
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示含む）・型番名称レア度照合・掲載画像照合",
+          "note": "一覧の終了日時・単品数量1・正の入札/購入数・表示価格と正確な日本語版・収録弾・型番・名称を照合。個別ページの追加確認なし。タイトル: ゲンガーex SAR [M6a 131/103](拡張パック「30th CELEBRATION」)1枚 掲載画像の日本語カード・該当絵柄と裸カードを確認（実物写真かは未確認）。",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%82%B2%E3%83%B3%E3%82%AC%E3%83%BCex+M6a+131%2F103+SAR+-PSA+-ARS+-BGS+-CGC+-%E9%91%91%E5%AE%9A",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/a762f95ff3c720d69ce4462aa142f950ca0d00ea/i-img1200x1098-1796361401889vbu4fv.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200"
         }
       ]
     },
@@ -2363,6 +2378,36 @@
           "note": "公式落札一覧のタイトル「ポケモンカード ピカチュウ&ゼクロムGX 160/103 30th CELEBRATION」を型番・名称・収録版・レア度と照合。数量1、入札23、終了日時・落札価格・状態を確認。 個別商品ページ・掲載写真は未照合。",
           "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=30th+%E3%83%94%E3%82%AB%E3%83%81%E3%83%A5%E3%82%A6+-PSA+-ARS+-BGS+-CGC",
           "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/user/7f9f32ec173b84cdc1ba7e422a88b5e655683e87fa77cc74fd37337d218bcdc9/i-img900x1200-17980045921951skz78h36.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200"
+        },
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z759189014",
+          "sold_at": "2026-12-31T10:35:20+09:00",
+          "checked_at": "2026-12-31T15:52:20.770410+09:00",
+          "price_jpy": 1450,
+          "condition": "未使用に近い",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示含む）・型番名称レア度照合・掲載画像照合",
+          "note": "一覧の終了日時・単品数量1・正の入札/購入数・表示価格と正確な日本語版・収録弾・型番・名称を照合。個別ページの追加確認なし。タイトル: ピカチュウ&ゼクロムGX (M6a_160/103) 30th CELEBRATION  掲載画像の日本語カード・該当絵柄と裸カードを確認（実物写真かは未確認）。",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%83%94%E3%82%AB%E3%83%81%E3%83%A5%E3%82%A6+%E3%82%BC%E3%82%AF%E3%83%AD%E3%83%A0GX+M6a+160%2F103++-PSA+-ARS+-BGS+-CGC+-%E9%91%91%E5%AE%9A",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/75a23e393b059b46bb46470fee1e245b4711e166/i-img902x1200-1798633573035jjk3kr.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200"
+        },
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z752933176",
+          "sold_at": "2026-12-31T08:16:31+09:00",
+          "checked_at": "2026-12-31T15:52:20.770410+09:00",
+          "price_jpy": 1630,
+          "condition": "未使用に近い",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示含む）・型番名称レア度照合・掲載画像照合",
+          "note": "一覧の終了日時・単品数量1・正の入札/購入数・表示価格と正確な日本語版・収録弾・型番・名称を照合。個別ページの追加確認なし。タイトル: ポケモンカード ピカチュウ&ゼクロムGX M6a 160/103 30th Celebration 掲載画像の日本語カード・該当絵柄と裸カードを確認（実物写真かは未確認）。",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%83%94%E3%82%AB%E3%83%81%E3%83%A5%E3%82%A6+%E3%82%BC%E3%82%AF%E3%83%AD%E3%83%A0GX+M6a+160%2F103++-PSA+-ARS+-BGS+-CGC+-%E9%91%91%E5%AE%9A",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/510b02be2f40f3a74b4838ea39dcc47d667443f0/i-img900x1200-17978128541881o1wug.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200"
         }
       ]
     },

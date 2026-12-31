@@ -2,8 +2,8 @@
   "schema_version": 4,
   "currency": "JPY",
   "update_mode": "observations",
-  "generated_at": "2026-12-31T10:02:20.163476+09:00",
-  "generated_by": "wave PSA daily + morning60",
+  "generated_at": "2026-12-31T12:30:16.178267+09:00",
+  "generated_by": "ChatGPT wave PSA home refresh; existing observations preserved",
   "cards": [
     {
       "id": "catalog-ygo-pack-91e92f752d59ac8195bc0e",
@@ -1550,6 +1550,19 @@
           "evidence_url": "https://tradecard.jp/mega/m6a/m6a-130-103/sold?condition=10",
           "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/474b5129-8b06-4b56-9bd3-f61c24eb8863/5843414.jpeg",
           "certificate_number": "184436342"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z758915560",
+          "sold_at": "2026-12-31T12:25:39+09:00",
+          "checked_at": "2026-12-31T12:28:17.564481+09:00",
+          "price_jpy": 2280,
+          "grade": "raw",
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "type": "sold",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示を含む）・型番と収録弾・名称照合",
+          "note": "日本語版カタログと型番・名称・版を確認、単品、入札1件以上、終了日時・価格・状態。タイトル: ポケモンカード ニンフィアex SAR 130/103 M6a 30th CELEBRATION"
         }
       ]
     },
@@ -1668,6 +1681,32 @@
           "evidence_url": "https://tradecard.jp/mega/m6a/m6a-128-103/sold?condition=10",
           "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/30fe0804-a288-42f6-80cc-ee1e4ba971e1/5306803.jpeg",
           "certificate_number": "182208122"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z757772302",
+          "sold_at": "2026-12-31T10:40:43+09:00",
+          "checked_at": "2026-12-31T12:28:17.564481+09:00",
+          "price_jpy": 2600,
+          "grade": "raw",
+          "condition": "未使用に近い",
+          "verified": true,
+          "type": "sold",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示を含む）・型番と収録弾・名称照合",
+          "note": "日本語版カタログと型番・名称・版を確認、単品、入札1件以上、終了日時・価格・状態。タイトル: ポケモンカード ミュウツーex SAR 128/103 M6a 30th CELEBRATION"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z758883960",
+          "sold_at": "2026-12-31T10:21:42+09:00",
+          "checked_at": "2026-12-31T12:28:17.564481+09:00",
+          "price_jpy": 2000,
+          "grade": "raw",
+          "condition": "未使用",
+          "verified": true,
+          "type": "sold",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示を含む）・型番と収録弾・名称照合",
+          "note": "日本語版カタログと型番・名称・版を確認、単品、入札1件以上、終了日時・価格・状態。タイトル: ② ポケモンカード ミュウツーex SAR 128/103 M6a 30th CELEBRATION"
         }
       ]
     },
@@ -1719,6 +1758,34 @@
           "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=M6a+%E3%83%94%E3%82%AB%E3%83%81%E3%83%A5%E3%82%A6ex+PSA10",
           "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/user/668cae765db7ba4add16f8130c66b810e785a989cddd0cb4341c492b6bba0413/i-img1200x1200-17983541355071x1wqzg28919.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
           "certificate_number": "179032853"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z759184020",
+          "sold_at": "2026-12-31T10:14:50+09:00",
+          "checked_at": "2026-12-31T12:28:17.564481+09:00",
+          "price_jpy": 19999,
+          "grade": "PSA10",
+          "condition": "未使用",
+          "verified": true,
+          "type": "sold",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示を含む）・掲載写真PSAラベル照合",
+          "note": "公式落札一覧で単品、価格、入札1件以上、終了日時確認。掲載原寸画像の日本語PSAラベルで名称・カード番・版・GEM MT 10、証明番号179062733を照合。PSA10 ピカチュウex SAR 126/103 ピカピカパレード ポケモンカード",
+          "cert_no": "179062733",
+          "evidence_image_url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/91e4c9bbd6fef568a62ded7ca4d36f7098696bb3/i-img900x1200-1798671266902i3x5ly.jpg"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756236532",
+          "sold_at": "2026-12-31T09:56:58+09:00",
+          "checked_at": "2026-12-31T12:28:17.564481+09:00",
+          "price_jpy": 3950,
+          "grade": "raw",
+          "condition": "未使用に近い",
+          "verified": true,
+          "type": "sold",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示を含む）・型番と収録弾・名称照合",
+          "note": "日本語版カタログと型番・名称・版を確認、単品、入札1件以上、終了日時・価格・状態。タイトル: ポケモンカード ピカチュウex SAR 126/103 M6a ピカピカパレード　30周年"
         }
       ]
     },
@@ -1929,6 +1996,21 @@
           "note": "公式落札一覧のタイトル「ポケモンカード ピカチュウex SAR 127/103 30th CELEBRATION 夜ピカ」において、型番・名称・収録版・数量1・入札1・成約表示日時・金額・状態を確認。個別商品ページ・掲載写真は未照合。",
           "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=30th+CELEBRATION+-PSA+-ARS+-BGS+-CGC",
           "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/5bddcdf73160b8adfd2a7960836a2c14ff493415/i-img945x1200-17981703860262tkfni.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755675852",
+          "sold_at": "2026-12-31T10:20:03+09:00",
+          "checked_at": "2026-12-31T12:28:17.564481+09:00",
+          "price_jpy": 21499,
+          "grade": "PSA10",
+          "condition": "未使用",
+          "verified": true,
+          "type": "sold",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示を含む）・掲載写真PSAラベル照合",
+          "note": "公式落札一覧で単品、価格、入札1件以上、終了日時確認。掲載原寸画像の日本語PSAラベルで名称・カード番・版・GEM MT 10、証明番号182410784を照合。PSA10 ピカチュウex SAR 127/103 M6a ポケモンカード",
+          "cert_no": "182410784",
+          "evidence_image_url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/2d18b0646cfb29d5b3f3cd44a604ad24315c3967/i-img1200x1200-1798191837420mqi4i8.jpg"
         }
       ]
     },
@@ -3322,6 +3404,36 @@
           "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%83%AF%E3%83%B3%E3%83%94%E3%83%BC%E3%82%B9%E3%82%AB%E3%83%BC%E3%83%89+OP18+-PSA+-ARS+-BGS",
           "confirmation_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%83%AF%E3%83%B3%E3%83%94%E3%83%BC%E3%82%B9%E3%82%AB%E3%83%BC%E3%83%89+OP18+-PSA+-ARS+-BGS",
           "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/31f27c45ed922c97f6823322ee2be4c44d81d45f/i-img1200x1200-17986174174975saejr.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200"
+        },
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z758997158",
+          "sold_at": "2026-12-31T11:13:51+09:00",
+          "checked_at": "2026-12-31T12:29:17.333453+09:00",
+          "price_jpy": 1700,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示含む）・掲載写真照合",
+          "note": "ワンピースカードゲーム ニコ・ロビン SR パラレル OP18-031 神の支配。一覧表示の終了日時・単品数量1・正の入札/購入数・落札価格・掲載写真の日本語カード/絵柄を確認。個別ページの追加確認なし。",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%83%AF%E3%83%B3%E3%83%94%E3%83%BC%E3%82%B9%E3%82%AB%E3%83%BC%E3%83%89+OP18+%E3%83%91%E3%83%A9%E3%83%AC%E3%83%AB+-PSA+-ARS+-BGS",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/452030e69f6d8044c1fc1bb057b00873f4b2a436/i-img1200x1200-1798638693846rpthk4.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200"
+        },
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z758278736",
+          "sold_at": "2026-12-31T11:13:30+09:00",
+          "checked_at": "2026-12-31T12:29:17.333495+09:00",
+          "price_jpy": 1600,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示含む）・掲載写真照合",
+          "note": "ワンピースカードゲーム ニコ・ロビン SR パラレル OP18-031。一覧表示の終了日時・単品数量1・正の入札/購入数・落札価格・掲載写真の日本語カード/絵柄を確認。個別ページの追加確認なし。",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%83%AF%E3%83%B3%E3%83%94%E3%83%BC%E3%82%B9%E3%82%AB%E3%83%BC%E3%83%89+OP18+%E3%83%91%E3%83%A9%E3%83%AC%E3%83%AB+-PSA+-ARS+-BGS",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/48f6b007a905239df28e87314d2991d5ad33d04a/i-img1200x1200-1798541226701t6jsp3.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200"
         }
       ]
     },
@@ -3892,6 +4004,21 @@
           "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%83%AF%E3%83%B3%E3%83%94%E3%83%BC%E3%82%B9%E3%82%AB%E3%83%BC%E3%83%89+SP+-PSA+-ARS+-BGS",
           "confirmation_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%83%AF%E3%83%B3%E3%83%94%E3%83%BC%E3%82%B9%E3%82%AB%E3%83%BC%E3%83%89+SP+-PSA+-ARS+-BGS",
           "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/4d22f7bc48c8450d27a930574617fdaf27998fdf/i-img1200x1200-1798596466520xos67n.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200"
+        },
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z758489588",
+          "sold_at": "2026-12-31T09:00:48+09:00",
+          "checked_at": "2026-12-31T12:29:17.333537+09:00",
+          "price_jpy": 7000,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示含む）・掲載写真照合",
+          "note": "ワンピースカード エドワード・ニューゲート SP パラレル OP17-040。一覧表示の終了日時・単品数量1・正の入札/購入数・落札価格・掲載写真の日本語カード/絵柄を確認。個別ページの追加確認なし。",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%83%AF%E3%83%B3%E3%83%94%E3%83%BC%E3%82%B9%E3%82%AB%E3%83%BC%E3%83%89+OP17+%E3%83%91%E3%83%A9%E3%83%AC%E3%83%AB+-PSA+-ARS+-BGS",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/dada7c7532bdeb3b3add4944b3973ebd0128cf53/i-img1200x1200-1798568203034y3bhlo.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200"
         }
       ]
     },
@@ -4364,6 +4491,21 @@
           "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%83%AF%E3%83%B3%E3%83%94%E3%83%BC%E3%82%B9%E3%82%AB%E3%83%BC%E3%83%89+OP18+-PSA+-ARS+-BGS",
           "confirmation_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%83%AF%E3%83%B3%E3%83%94%E3%83%BC%E3%82%B9%E3%82%AB%E3%83%BC%E3%83%89+OP18+-PSA+-ARS+-BGS",
           "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/9f7d79269e17d7fc8f0b3b83ab42226b2397abad/i-img1200x1200-1795358975979yw9j2r.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200"
+        },
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z758889848",
+          "sold_at": "2026-12-31T09:33:10+09:00",
+          "checked_at": "2026-12-31T12:29:17.333506+09:00",
+          "price_jpy": 2650,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示含む）・掲載写真照合",
+          "note": "ワンピースカード シャムロック聖 SEC パラレル 天野喜孝 OP18-119。一覧表示の終了日時・単品数量1・正の入札/購入数・落札価格・掲載写真の日本語カード/絵柄を確認。個別ページの追加確認なし。",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%83%AF%E3%83%B3%E3%83%94%E3%83%BC%E3%82%B9%E3%82%AB%E3%83%BC%E3%83%89+OP18+%E3%83%91%E3%83%A9%E3%83%AC%E3%83%AB+-PSA+-ARS+-BGS",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/3fb50f0754927d706a8fd83d62ac3d7ef25ee9b1/i-img900x1200-17986274109155rplao.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200"
         }
       ]
     },
@@ -6167,6 +6309,19 @@
           "evidence_url": "https://tradecard.jp/mega/m6a/m6a-134-103/sold?condition=10",
           "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/db638540-4c3c-40d4-a078-7b5e88351763/5445546.jpeg",
           "certificate_number": "184318724"
+        },
+        {
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/o1256087830",
+          "sold_at": "2026-12-31T10:05:28+09:00",
+          "checked_at": "2026-12-31T12:28:17.564481+09:00",
+          "price_jpy": 3480,
+          "grade": "raw",
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "type": "sold",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示を含む）・型番と収録弾・名称照合",
+          "note": "日本語版カタログと型番・名称・版を確認、単品、入札1件以上、終了日時・価格・状態。タイトル: ポケモンカード ミュウツーex FUR 30th CELEBRATION M6a 134/103 Pokemon"
         }
       ]
     },
@@ -6235,6 +6390,19 @@
           "evidence_url": "https://tradecard.jp/mega/m6a/m6a-135-103/sold?condition=10",
           "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/4672dcd1-1d6b-4207-9b1e-7338ddb0f894/5445546.jpeg",
           "certificate_number": "184318725"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z759009980",
+          "sold_at": "2026-12-31T11:00:09+09:00",
+          "checked_at": "2026-12-31T12:28:17.564481+09:00",
+          "price_jpy": 4500,
+          "grade": "raw",
+          "condition": "未使用に近い",
+          "verified": true,
+          "type": "sold",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示を含む）・型番と収録弾・名称照合",
+          "note": "日本語版カタログと型番・名称・版を確認、単品、入札1件以上、終了日時・価格・状態。タイトル: ポケモンカード ミュウex 135/103 FUR 30th CELEBRATION"
         }
       ]
     },
@@ -6636,6 +6804,661 @@
           "source": "Yahoo!オークション落札一覧・個別ページ",
           "note": "ポケモンカード ピカチュウ 003/SM-P プロモ",
           "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%83%94%E3%82%AB%E3%83%81%E3%83%A5%E3%82%A6+003%2FSM-P+-PSA+-BGS+-ARS+-CGC+-%E9%91%91%E5%AE%9A"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-839eedaddd712b5fdd986b",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z758388166",
+          "sold_at": "2026-12-31T11:42:05+09:00",
+          "checked_at": "2026-12-31T12:28:17.564481+09:00",
+          "price_jpy": 18000,
+          "grade": "PSA10",
+          "condition": "未使用",
+          "verified": true,
+          "type": "sold",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示を含む）・掲載写真PSAラベル照合",
+          "note": "公式落札一覧で単品、価格、入札1件以上、終了日時確認。掲載原寸画像の日本語PSAラベルで名称・カード番・版・GEM MT 10、証明番号167973455を照合。PSA10 リザードンex SR 185/165 ポケモンカード151",
+          "cert_no": "167973455",
+          "evidence_image_url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/eac22f58f1f353682a5a57b9b29d5c599ce65eb4/i-img710x1200-1798551232588z1s154.jpg"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-official-38927",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z759082282",
+          "sold_at": "2026-12-31T10:58:34+09:00",
+          "checked_at": "2026-12-31T12:28:17.564481+09:00",
+          "price_jpy": 15900,
+          "grade": "PSA10",
+          "condition": "未使用",
+          "verified": true,
+          "type": "sold",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示を含む）・掲載写真PSAラベル照合",
+          "note": "公式落札一覧で単品、価格、入札1件以上、終了日時確認。掲載原寸画像の日本語PSAラベルで名称・カード番・版・GEM MT 10、証明番号171765943を照合。PSA10 フウロ SR シャイニースターV 195/190 ポケモンカード",
+          "cert_no": "171765943",
+          "evidence_image_url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/e1222b12f56ded236e01736e43938b20f969cded/i-img900x1200-17986463070960xt0y2.jpg"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-b446dfb62e87a63638bdcf",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z703500566",
+          "sold_at": "2026-12-31T10:54:02+09:00",
+          "checked_at": "2026-12-31T12:28:17.564481+09:00",
+          "price_jpy": 1100,
+          "grade": "raw",
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "type": "sold",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示を含む）・型番と収録弾・名称照合",
+          "note": "日本語版カタログと型番・名称・版を確認、単品、入札1件以上、終了日時・価格・状態。タイトル: ポケモンカード キュウコンV SR s2 098/096 反逆クラッシュ"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-7d863c4e71543d92e046ed",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z720029192",
+          "sold_at": "2026-12-31T10:53:04+09:00",
+          "checked_at": "2026-12-31T12:28:17.564481+09:00",
+          "price_jpy": 600,
+          "grade": "raw",
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "type": "sold",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示を含む）・型番と収録弾・名称照合",
+          "note": "日本語版カタログと型番・名称・版を確認、単品、入札1件以上、終了日時・価格・状態。タイトル: ポケモンカード ヘルガーV SR 101/100 s3 伝説の鼓動"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-official-37443",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z752626138",
+          "sold_at": "2026-12-31T09:59:31+09:00",
+          "checked_at": "2026-12-31T12:28:17.564481+09:00",
+          "price_jpy": 13800,
+          "grade": "raw",
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "type": "sold",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示を含む）・型番と収録弾・名称照合",
+          "note": "日本語版カタログと型番・名称・版を確認、単品、入札1件以上、終了日時・価格・状態。タイトル: ポケモンカード デデンネGX SR SM12a 175/173 スペシャルアート"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-a4d3ebd2c273c2741cf08c",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755632010",
+          "sold_at": "2026-12-31T09:32:17+09:00",
+          "checked_at": "2026-12-31T12:28:17.564481+09:00",
+          "price_jpy": 18000,
+          "grade": "PSA10",
+          "condition": "未使用",
+          "verified": true,
+          "type": "sold",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示を含む）・掲載写真PSAラベル照合",
+          "note": "公式落札一覧で単品、価格、入札1件以上、終了日時確認。掲載原寸画像の日本語PSAラベルで名称・カード番・版・GEM MT 10、証明番号73082074を照合。PSA10 ミモザ SR 100/078 ポケモンカード バイオレットex",
+          "cert_no": "73082074",
+          "evidence_image_url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/ef6b74352437b0419fc35e948c334b1d04f0fe62/i-img1200x1200-1798186552132q49vsk.jpg"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-632b96abf928cd31a9caef",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z759164918",
+          "sold_at": "2026-12-31T09:25:42+09:00",
+          "checked_at": "2026-12-31T12:28:17.564481+09:00",
+          "price_jpy": 11000,
+          "grade": "PSA10",
+          "condition": "未使用に近い",
+          "verified": true,
+          "type": "sold",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示を含む）・掲載写真PSAラベル照合",
+          "note": "公式落札一覧で単品、価格、入札1件以上、終了日時確認。掲載原寸画像の日本語PSAラベルで名称・カード番・版・GEM MT 10、証明番号161383480を照合。PSA10 カミツレのきらめき SR 113/100 フュージョンアーツ ポケモンカード",
+          "cert_no": "161383480",
+          "evidence_image_url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/91ca3b865ab6431a6418508e2c63d92746e21931/i-img1200x1200-17986678302127yditc.jpg"
+        }
+      ]
+    },
+    {
+      "id": "catalog-9f5f6eb9a673a8682d577a26",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z759054934",
+          "sold_at": "2026-12-31T08:56:15+09:00",
+          "checked_at": "2026-12-31T12:28:17.564481+09:00",
+          "price_jpy": 1450,
+          "grade": "raw",
+          "condition": "未使用に近い",
+          "verified": true,
+          "type": "sold",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示を含む）・型番と収録弾・名称照合",
+          "note": "日本語版カタログと型番・名称・版を確認、単品、入札1件以上、終了日時・価格・状態。タイトル: ポケモンカード メガルカリオZ ex SR 096/078 ハドウシーカー　ルカリオ"
+        }
+      ]
+    },
+    {
+      "id": "psa-market-20261129-pokemon-sm11-104-094",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z758773806",
+          "sold_at": "2026-12-31T02:41:28+09:00",
+          "checked_at": "2026-12-31T12:28:17.564481+09:00",
+          "price_jpy": 65000,
+          "grade": "PSA10",
+          "condition": "未使用",
+          "verified": true,
+          "type": "sold",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示を含む）・掲載写真PSAラベル照合",
+          "note": "公式落札一覧で単品、価格、入札1件以上、終了日時確認。掲載原寸画像の日本語PSAラベルで名称・カード番・版・GEM MT 10、証明番号115721306を照合。PSA10 ポケモンカード カスミのおねがい SR 104/094 ミラクルツイン",
+          "cert_no": "115721306",
+          "evidence_image_url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/6b9250b64864a9af11fb4e463047e84894c96ed5/i-img901x1200-1798614798763a2na5v.jpg"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-84d517bc78d784399e65e132",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z758153484",
+          "sold_at": "2026-12-31T12:00:56+09:00",
+          "checked_at": "2026-12-31T12:28:17.564481+09:00",
+          "price_jpy": 13000,
+          "grade": "PSA10",
+          "condition": "未使用に近い",
+          "verified": true,
+          "type": "sold",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示を含む）・掲載写真PSAラベル照合",
+          "note": "公式落札一覧で単品、価格、入札1件以上、終了日時確認。掲載原寸画像の日本語PSAラベルで名称・カード番・版・GEM MT 10、証明番号171862005を照合。PSA10 ピカチュウVMAX 265/S-P プロモ コロコロコミック ポケモンカード",
+          "cert_no": "171862005",
+          "evidence_image_url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/d78176830dd92d3727c68bcca1dc7e8c4efa0c8f/i-img900x1200-1798528727023d63wu1.jpg"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-9cea487c314361dc085f553b",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z755691156",
+          "sold_at": "2026-12-31T10:31:40+09:00",
+          "checked_at": "2026-12-31T12:28:17.564481+09:00",
+          "price_jpy": 22400,
+          "grade": "PSA10",
+          "condition": "未使用",
+          "verified": true,
+          "type": "sold",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示を含む）・掲載写真PSAラベル照合",
+          "note": "公式落札一覧で単品、価格、入札1件以上、終了日時確認。掲載原寸画像の日本語PSAラベルで名称・カード番・版・GEM MT 10、証明番号181989576を照合。PSA10 トウホクのピカチュウ 260/SV-P プロモ ポケモンカード",
+          "cert_no": "181989576",
+          "evidence_image_url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/494693d757452ed2dc1de01367b641fd3ba830d2/i-img1200x1200-17981938363981x2872.jpg"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-c2494ab06291ba844bb1ae15",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z759080726",
+          "sold_at": "2026-12-31T06:43:02+09:00",
+          "checked_at": "2026-12-31T12:28:17.564481+09:00",
+          "price_jpy": 19800,
+          "grade": "PSA10",
+          "condition": "未使用に近い",
+          "verified": true,
+          "type": "sold",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示を含む）・掲載写真PSAラベル照合",
+          "note": "公式落札一覧で単品、価格、入札1件以上、終了日時確認。掲載原寸画像の日本語PSAラベルで名称・カード番・版・GEM MT 10、証明番号157693464を照合。PSA10 フクオカのピカチュウ 289/SV-P プロモ ポケモンカード",
+          "cert_no": "157693464",
+          "evidence_image_url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/9ca6a065c12f42e2b5c055882557cc73376e0215/i-img783x1200-1798645902592chsri9.jpg"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-official-48566",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z752946120",
+          "sold_at": "2026-12-31T02:41:52+09:00",
+          "checked_at": "2026-12-31T12:28:17.564481+09:00",
+          "price_jpy": 4500,
+          "grade": "PSA10",
+          "condition": "未使用",
+          "verified": true,
+          "type": "sold",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示を含む）・掲載写真PSAラベル照合",
+          "note": "公式落札一覧で単品、価格、入札1件以上、終了日時確認。掲載原寸画像の日本語PSAラベルで名称・カード番・版・GEM MT 10、証明番号170990414を照合。PSA10 ピカチュウex 044/193 RR ポケモンカード GEM MT",
+          "cert_no": "170990414",
+          "evidence_image_url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/eb2d151967349f6e4a05d95cdab91773efa40659/i-img900x1200-17978140467839lt50n.jpg"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-11483cc70ed20ca7c4215f",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z759007700",
+          "sold_at": "2026-12-31T00:07:35+09:00",
+          "checked_at": "2026-12-31T12:28:17.564481+09:00",
+          "price_jpy": 17000,
+          "grade": "PSA10",
+          "condition": "未使用",
+          "verified": true,
+          "type": "sold",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示を含む）・掲載写真PSAラベル照合",
+          "note": "公式落札一覧で単品、価格、入札1件以上、終了日時確認。掲載原寸画像の日本語PSAラベルで名称・カード番・版・GEM MT 10、証明番号101970975を照合。PSA10 ピカチュウ CHR 073/071 ダークファンタズマ ポケモンカード",
+          "cert_no": "101970975",
+          "evidence_image_url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/5ace40904627df09c7f1bc2aa13aeb46bd4df941/i-img1200x1200-1798640010596zesod9.jpg"
+        }
+      ]
+    },
+    {
+      "id": "catalog-vmax-s8b-252-184",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z759136948",
+          "sold_at": "2026-12-31T10:13:13+09:00",
+          "checked_at": "2026-12-31T12:28:17.564481+09:00",
+          "price_jpy": 34000,
+          "grade": "PSA10",
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "type": "sold",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示を含む）・掲載写真PSAラベル照合",
+          "note": "公式落札一覧で単品、価格、入札1件以上、終了日時確認。掲載原寸画像の日本語PSAラベルで名称・カード番・版・GEM MT 10、証明番号163521178を照合。PSA10 レックウザVMAX CSR 252/184 ポケモンカード VMAXクライマックス",
+          "cert_no": "163521178",
+          "evidence_image_url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/89c3ee62dae1dbedbdee5a88a65d3bc38782f0ed/i-img1200x1200-1798657757143ea5o9q.jpg"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-official-42368",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z754137520",
+          "sold_at": "2026-12-31T02:40:37+09:00",
+          "checked_at": "2026-12-31T12:28:17.564481+09:00",
+          "price_jpy": 4300,
+          "grade": "PSA10",
+          "condition": "未使用",
+          "verified": true,
+          "type": "sold",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示を含む）・掲載写真PSAラベル照合",
+          "note": "公式落札一覧で単品、価格、入札1件以上、終了日時確認。掲載原寸画像の日本語PSAラベルで名称・カード番・版・GEM MT 10、証明番号173711717を照合。PSA10 レックウザV 107/172 RR VSTARユニバース ポケモンカード",
+          "cert_no": "173711717",
+          "evidence_image_url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/89294d80ccb3a5f7417277c21570bbafbfd712ef/i-img1200x1200-1797950564402xl6w5u.jpg"
+        }
+      ]
+    },
+    {
+      "id": "catalog-2fee4c6a1b14cf784299ba60",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z758641230",
+          "sold_at": "2026-12-31T11:48:14+09:00",
+          "checked_at": "2026-12-31T12:28:17.564481+09:00",
+          "price_jpy": 10000,
+          "grade": "raw",
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "type": "sold",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示を含む）・型番と収録弾・名称照合",
+          "note": "日本語版カタログと型番・名称・版を確認、単品、入札1件以上、終了日時・価格・状態。タイトル: 今日限定ポケモンカード メガレックウザex SAR 110/076 M6 ストームエメラルダ"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-4bfdfb9daa8d4765858ac0",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z758812158",
+          "sold_at": "2026-12-31T12:26:39+09:00",
+          "checked_at": "2026-12-31T12:28:17.564481+09:00",
+          "price_jpy": 60000,
+          "grade": "PSA10",
+          "condition": "未使用",
+          "verified": true,
+          "type": "sold",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示を含む）・掲載写真PSAラベル照合",
+          "note": "公式落札一覧で単品、価格、入札1件以上、終了日時確認。掲載原寸画像の日本語PSAラベルで名称・カード番・版・GEM MT 10、証明番号160309433を照合。PSA10 ミュウex SAR ポケモンカード151 SV2a 205/165",
+          "cert_no": "160309433",
+          "evidence_image_url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/b073a03c8aca1cf5393a672ea047aa33119837fb/i-img1200x1200-1798618886734wg042z.jpg"
+        }
+      ]
+    },
+    {
+      "id": "catalog-dc4bef237ce4238405678585",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z759102216",
+          "sold_at": "2026-12-31T12:16:25+09:00",
+          "checked_at": "2026-12-31T12:28:17.564481+09:00",
+          "price_jpy": 5690,
+          "grade": "raw",
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "type": "sold",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示を含む）・型番と収録弾・名称照合",
+          "note": "日本語版カタログと型番・名称・版を確認、単品、入札1件以上、終了日時・価格・状態。タイトル: ポケモンカード メイのはげまし SAR 115/080 拡張パック ムニキスゼロ"
+        },
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z757699588",
+          "sold_at": "2026-12-31T11:24:42+09:00",
+          "checked_at": "2026-12-31T12:28:17.564481+09:00",
+          "price_jpy": 31500,
+          "grade": "PSA10",
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "type": "sold",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示を含む）・掲載写真PSAラベル照合",
+          "note": "公式落札一覧で単品、価格、入札1件以上、終了日時確認。掲載原寸画像の日本語PSAラベルで名称・カード番・版・GEM MT 10、証明番号147670096を照合。PSA10 メイのはげまし SAR 115/080 ポケモンカードゲーム 24時間以内に発送します。",
+          "cert_no": "147670096",
+          "evidence_image_url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/a658b5c600f37700f695730c6e6bf08f205df4e3/i-img900x1200-17984597940846j9fwp.jpg"
+        }
+      ]
+    },
+    {
+      "id": "catalog-02e8375d714e3419535dfded",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z752203170",
+          "sold_at": "2026-12-31T11:41:59+09:00",
+          "checked_at": "2026-12-31T12:28:17.564481+09:00",
+          "price_jpy": 3599,
+          "grade": "raw",
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "type": "sold",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示を含む）・型番と収録弾・名称照合",
+          "note": "日本語版カタログと型番・名称・版を確認、単品、入札1件以上、終了日時・価格・状態。タイトル: ポケモンカード メガガブリアスZ ex SAR 111/078 ハドウシーカー"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-061840a4810844d5dfe16e00",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z758681964",
+          "sold_at": "2026-12-31T11:41:51+09:00",
+          "checked_at": "2026-12-31T12:28:17.564481+09:00",
+          "price_jpy": 770,
+          "grade": "raw",
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "type": "sold",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示を含む）・型番と収録弾・名称照合",
+          "note": "日本語版カタログと型番・名称・版を確認、単品、入札1件以上、終了日時・価格・状態。タイトル: ポケモンカード ブライア SAR 132/102 ステラミラクル"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-137ccd919a1036276504f84c",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z758059090",
+          "sold_at": "2026-12-31T11:24:27+09:00",
+          "checked_at": "2026-12-31T12:28:17.564481+09:00",
+          "price_jpy": 5000,
+          "grade": "PSA10",
+          "condition": "未使用に近い",
+          "verified": true,
+          "type": "sold",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示を含む）・掲載写真PSAラベル照合",
+          "note": "公式落札一覧で単品、価格、入札1件以上、終了日時確認。掲載原寸画像の日本語PSAラベルで名称・カード番・版・GEM MT 10、証明番号139093155を照合。年末セール【PSA10】テツノカイナex SAR 210/187 ポケモンカード",
+          "cert_no": "139093155",
+          "evidence_image_url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/a177168855d5a528f913635cb710dcb3ee532fb6/i-img900x1200-179851870723388j041.jpg"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-official-36098",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z758911088",
+          "sold_at": "2026-12-31T09:10:19+09:00",
+          "checked_at": "2026-12-31T12:28:17.564481+09:00",
+          "price_jpy": 300000,
+          "grade": "PSA10",
+          "condition": "未使用に近い",
+          "verified": true,
+          "type": "sold",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示を含む）・掲載写真PSAラベル照合",
+          "note": "公式落札一覧で単品、価格、入札1件以上、終了日時確認。掲載原寸画像の日本語PSAラベルで名称・カード番・版・GEM MT 10、証明番号133940347を照合。PSA10 リザードンGX SSR 色違い 209/150 ポケモンカード ウルトラシャイニー",
+          "cert_no": "133940347",
+          "evidence_image_url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/9ffd3425cdceb9edf2fd471381e881e1b00138d1/i-img900x1200-17986271907622wz0tr.jpg"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-d15ecabba7959ec0523a2d",
+      "observations": [
+        {
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z758812606",
+          "sold_at": "2026-12-31T03:39:16+09:00",
+          "checked_at": "2026-12-31T12:28:17.564481+09:00",
+          "price_jpy": 69000,
+          "grade": "PSA10",
+          "condition": "未使用",
+          "verified": true,
+          "type": "sold",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示を含む）・掲載写真PSAラベル照合",
+          "note": "公式落札一覧で単品、価格、入札1件以上、終了日時確認。掲載原寸画像の日本語PSAラベルで名称・カード番・版・GEM MT 10、証明番号164514460を照合。PSA10 リザードンex SAR 134/108 黒炎の支配者 ポケモンカード",
+          "cert_no": "164514460",
+          "evidence_image_url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/b073a03c8aca1cf5393a672ea047aa33119837fb/i-img1200x1200-1798619037598sjg41a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "pokemon-market-98b56379632bf53c394d2a",
+      "observations": [
+        {
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/j1229932480",
+          "sold_at": "2026-12-31T00:43:03+09:00",
+          "checked_at": "2026-12-31T12:28:17.564481+09:00",
+          "price_jpy": 14999,
+          "grade": "PSA10",
+          "condition": "未使用に近い",
+          "verified": true,
+          "type": "sold",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示を含む）・掲載写真PSAラベル照合",
+          "note": "公式落札一覧で単品、価格、入札1件以上、終了日時確認。掲載原寸画像の日本語PSAラベルで名称・カード番・版・GEM MT 10、証明番号123379602を照合。★PSA10★GEM MINT【リザードンV/SR/S9】2022 CHARIZARD V 102/100【ポケモンカード/ポケカ/Pokemon Cards】STAR BIRTH",
+          "cert_no": "123379602",
+          "evidence_image_url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0205/user/1d6c58b69b33781baaf869221c048f81d5ce69dc7fbc25784b234c8de820fc7a/i-img1200x1200-177876820878331yumy2465560.jpg"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cr-op-c76f7c219a4b3e7f1221",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z758964380",
+          "sold_at": "2026-12-31T03:02:23+09:00",
+          "checked_at": "2026-12-31T12:29:17.333513+09:00",
+          "price_jpy": 2999,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示含む）・掲載写真照合",
+          "note": "ワンピースカードゲーム 軍子宮 OP18-060 リーダーパラレル。一覧表示の終了日時・単品数量1・正の入札/購入数・落札価格・掲載写真の日本語カード/絵柄を確認。個別ページの追加確認なし。",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%83%AF%E3%83%B3%E3%83%94%E3%83%BC%E3%82%B9%E3%82%AB%E3%83%BC%E3%83%89+OP18+%E3%83%91%E3%83%A9%E3%83%AC%E3%83%AB+-PSA+-ARS+-BGS",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/b7fe348e8b5e5f77b79381f5a27a877cb01dd242/i-img1200x1200-1798635350269mhix9y.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200"
+        }
+      ]
+    },
+    {
+      "id": "catalog-promo-d57f10214ee7a840f80cbb45",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z758618352",
+          "sold_at": "2026-12-31T10:56:34+09:00",
+          "checked_at": "2026-12-31T12:29:17.333531+09:00",
+          "price_jpy": 2100,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示含む）・掲載写真照合",
+          "note": "ワンピースカードゲーム キャプテン・ジョン OP17-044 パラレル プロモ。一覧表示の終了日時・単品数量1・正の入札/購入数・落札価格・掲載写真の日本語カード/絵柄を確認。個別ページの追加確認なし。",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%83%AF%E3%83%B3%E3%83%94%E3%83%BC%E3%82%B9%E3%82%AB%E3%83%BC%E3%83%89+OP17+%E3%83%91%E3%83%A9%E3%83%AC%E3%83%AB+-PSA+-ARS+-BGS",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/b34cb285f0cabbbf3ebec62728ce5abd653bb086/i-img900x1200-17985977323997d1pyg.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cr-op-441e03f86ebcabe9b4e9",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z758687358",
+          "sold_at": "2026-12-31T05:30:41+09:00",
+          "checked_at": "2026-12-31T12:29:17.333542+09:00",
+          "price_jpy": 1200,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示含む）・掲載写真照合",
+          "note": "ワンピースカードゲーム ロックス・D・ジーベック SEC パラレル OP17-118。一覧表示の終了日時・単品数量1・正の入札/購入数・落札価格・掲載写真の日本語カード/絵柄を確認。個別ページの追加確認なし。",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%83%AF%E3%83%B3%E3%83%94%E3%83%BC%E3%82%B9%E3%82%AB%E3%83%BC%E3%83%89+OP17+%E3%83%91%E3%83%A9%E3%83%AC%E3%83%AB+-PSA+-ARS+-BGS",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/10a5b87aa867509683804bf21b090a37d7154827/i-img926x1200-17986055396153gd84u.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200"
+        }
+      ]
+    },
+    {
+      "id": "catalog-op-image-0a99281c2b3e5226dd90",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z759036698",
+          "sold_at": "2026-12-31T01:00:21+09:00",
+          "checked_at": "2026-12-31T12:29:17.333547+09:00",
+          "price_jpy": 799,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示含む）・掲載写真照合",
+          "note": "ワンピースカード モンキー・D・ルフィ SR パラレル OP17-093。一覧表示の終了日時・単品数量1・正の入札/購入数・落札価格・掲載写真の日本語カード/絵柄を確認。個別ページの追加確認なし。",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%83%AF%E3%83%B3%E3%83%94%E3%83%BC%E3%82%B9%E3%82%AB%E3%83%BC%E3%83%89+OP17+%E3%83%91%E3%83%A9%E3%83%AC%E3%83%AB+-PSA+-ARS+-BGS",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/10d6af2f74366023461ba83083c96ed95a0d2fd3/i-img1200x1200-17986218176878850os.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200"
+        }
+      ]
+    },
+    {
+      "id": "catalog-f6dfd4ff57ae3ffba39c8d3d",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z757475162",
+          "sold_at": "2026-12-31T10:46:18+09:00",
+          "checked_at": "2026-12-31T12:30:00.179875+09:00",
+          "price_jpy": 16500,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示含む）・掲載画像照合",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E9%81%8A%E6%88%AF%E7%8E%8B+%E3%83%97%E3%83%AA%E3%82%B7%E3%82%AF+-PSA+-ARS+-BGS+-CGC",
+          "note": "公式落札一覧の価格、終了日時、数量1、入札有を照合。LPG1-JP056 神炎皇ウリア、アニメ版イラストPSEの掲載実物写真で型番・絵柄・日本語・加工を確認。個別ページ未確認。"
+        }
+      ]
+    },
+    {
+      "id": "ua-ua56bt-ttg-1-004-p1",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z716017624",
+          "sold_at": "2026-12-31T02:01:43+09:00",
+          "checked_at": "2026-12-31T12:29:41.230793+09:00",
+          "price_jpy": 3600,
+          "grade": "raw",
+          "condition": "未使用",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場一覧・出品画像と公式カード画像照合、個別購入日時確認",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%83%A6%E3%83%8B%E3%82%AA%E3%83%B3%E3%82%A2%E3%83%AA%E3%83%BC%E3%83%8A+SR%E2%98%85%E2%98%85%E2%98%85",
+          "note": "日本語版素体単品。公式落札一覧の数量1・入札あり・日付価格、出品画像と公式絵柄・レア度を照合。型番省略、原寸写真にUA56BT/TTG-1-004 SR★★表記と個別購入日時照合"
+        }
+      ]
+    },
+    {
+      "id": "ua-ua51bt-slg-1-022",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756125544",
+          "sold_at": "2026-12-31T09:29:24+09:00",
+          "checked_at": "2026-12-31T12:29:41.230793+09:00",
+          "price_jpy": 2000,
+          "grade": "raw",
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場一覧・出品画像と公式カード画像照合",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%83%A6%E3%83%8B%E3%82%AA%E3%83%B3%E3%82%A2%E3%83%AA%E3%83%BC%E3%83%8A+SR%E2%98%85%E2%98%85%E2%98%85",
+          "note": "日本語版素体単品。公式落札一覧の数量1・入札あり・日付価格、出品画像と公式絵柄・レア度を照合。原寸写真UA51BT/SLG-1-022 SR一致"
+        }
+      ]
+    },
+    {
+      "id": "ua-ua59bt-upd-1-039",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z758917586",
+          "sold_at": "2026-12-31T02:09:13+09:00",
+          "checked_at": "2026-12-31T12:29:41.230793+09:00",
+          "price_jpy": 950,
+          "grade": "raw",
+          "condition": "未使用に近い",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札相場一覧・出品画像と公式カード画像照合",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%83%A6%E3%83%8B%E3%82%AA%E3%83%B3%E3%82%A2%E3%83%AA%E3%83%BC%E3%83%8A+SR%E2%98%85%E2%98%85%E2%98%85",
+          "note": "日本語版素体単品。公式落札一覧の数量1・入札あり・日付価格、出品画像と公式絵柄・レア度を照合。原寸写真UA59BT/UPD-1-039 SR一致"
         }
       ]
     }

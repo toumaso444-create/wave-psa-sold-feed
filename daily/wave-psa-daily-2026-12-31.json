@@ -2,8 +2,8 @@
   "schema_version": 4,
   "currency": "JPY",
   "update_mode": "observations",
-  "generated_at": "2026-12-31T07:01:58+09:00",
-  "generated_by": "ChatGPT daily 30th CELEBRATION 2026-12-31",
+  "generated_at": "2026-12-31T10:02:20.163476+09:00",
+  "generated_by": "wave PSA daily + morning60",
   "cards": [
     {
       "id": "catalog-ygo-pack-91e92f752d59ac8195bc0e",
@@ -6373,6 +6373,269 @@
           "evidence_url": "https://tradecard.jp/mega/m6a/m6a-150-103/sold?condition=10",
           "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/6c8f7573-a0e5-4aae-bb00-8a7a924e4444/8759755.jpeg",
           "certificate_number": "184261261"
+        }
+      ]
+    },
+    {
+      "id": "psa-market-20261129-pokemon-sm5s-070-066",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "raw",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/g1255726426",
+          "sold_at": "2026-12-20T20:16:05+09:00",
+          "checked_at": "2026-12-31T09:45:59.554204+09:00",
+          "price_jpy": 15500,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション落札一覧・個別ページ",
+          "note": "ナタネ SR [ウルトラサン] SM5S 070/066 ポケモンカード ポケカ",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%83%8A%E3%82%BF%E3%83%8D+070%2F066+-PSA+-BGS+-ARS+-CGC+-%E9%91%91%E5%AE%9A"
+        }
+      ]
+    },
+    {
+      "id": "candidate-004",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "PSA10",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/n1256671754",
+          "sold_at": "2026-12-19T22:17:38+09:00",
+          "checked_at": "2026-12-31T09:46:02.255110+09:00",
+          "price_jpy": 85500,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション落札一覧・個別ページ",
+          "note": "PSA10 _のピカチュウ: プロモ (お誕生日ピカチュウ) [S8a-P 007/025](プロモカードパック 25th ANNIVERSARY edition)ポケモンカードゲーム",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=PSA10+%E3%81%8A%E8%AA%95%E7%94%9F%E6%97%A5%E3%83%94%E3%82%AB%E3%83%81%E3%83%A5%E3%82%A625th+007%2F025"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "PSA10",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/j1255962763",
+          "sold_at": "2026-12-19T20:23:30+09:00",
+          "checked_at": "2026-12-31T09:46:02.255110+09:00",
+          "price_jpy": 90699,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション落札一覧・個別ページ",
+          "note": "【PSA10】 ポケモンカード　25th ANNIVERSARY （s8a-P_007/025）プロモ　お誕生日　ピカチュウ",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=PSA10+%E3%81%8A%E8%AA%95%E7%94%9F%E6%97%A5%E3%83%94%E3%82%AB%E3%83%81%E3%83%A5%E3%82%A625th+007%2F025"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "PSA10",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/u1256097878",
+          "sold_at": "2026-12-15T21:45:35+09:00",
+          "checked_at": "2026-12-31T09:46:02.255110+09:00",
+          "price_jpy": 81400,
+          "verified": true,
+          "condition": "未使用",
+          "source": "Yahoo!オークション落札一覧・個別ページ",
+          "note": "PSA10 ポケモンカード おたんじょうびのピカチュウ 007/025 2021 s8a-P 25周年 GEM MT ポケカ 鑑定 POKEMON BIRTHDAY PIKACHU HOLO 25th",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=PSA10+%E3%81%8A%E8%AA%95%E7%94%9F%E6%97%A5%E3%83%94%E3%82%AB%E3%83%81%E3%83%A5%E3%82%A625th+007%2F025"
+        }
+      ]
+    },
+    {
+      "id": "catalog-85fb48577ec6900591a9b011",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "PSA10",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/x1256852166",
+          "sold_at": "2026-12-20T21:22:24+09:00",
+          "checked_at": "2026-12-31T09:46:09.407195+09:00",
+          "price_jpy": 4000,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション落札一覧・個別ページ",
+          "note": "PSA10 マチエール SR [M4 111/083](拡張パック「ニンジャスピナー」)",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=PSA10+%E3%83%9E%E3%83%81%E3%82%A8%E3%83%BC%E3%83%AB+111%2F083"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "PSA9",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/r1257307351",
+          "sold_at": "2026-12-27T20:26:51+09:00",
+          "checked_at": "2026-12-31T09:46:11.923242+09:00",
+          "price_jpy": 1821,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション落札一覧・個別ページ",
+          "note": "マチエール【SR】 111/083 [M4] PSA 9 その4",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=PSA9+%E3%83%9E%E3%83%81%E3%82%A8%E3%83%BC%E3%83%AB+111%2F083"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "PSA9",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/o1257300689",
+          "sold_at": "2026-12-27T20:26:10+09:00",
+          "checked_at": "2026-12-31T09:46:11.923242+09:00",
+          "price_jpy": 1821,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション落札一覧・個別ページ",
+          "note": "マチエール【SR】 111/083 [M4] PSA 9 その3",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=PSA9+%E3%83%9E%E3%83%81%E3%82%A8%E3%83%BC%E3%83%AB+111%2F083"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "PSA9",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/n1257292762",
+          "sold_at": "2026-12-26T20:25:32+09:00",
+          "checked_at": "2026-12-31T09:46:11.923242+09:00",
+          "price_jpy": 2100,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション落札一覧・個別ページ",
+          "note": "マチエール【SR】 111/083 [M4] PSA 9 その2",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=PSA9+%E3%83%9E%E3%83%81%E3%82%A8%E3%83%BC%E3%83%AB+111%2F083"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "PSA9",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/t1257289242",
+          "sold_at": "2026-12-26T20:24:54+09:00",
+          "checked_at": "2026-12-31T09:46:11.923242+09:00",
+          "price_jpy": 2021,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション落札一覧・個別ページ",
+          "note": "マチエール【SR】 111/083 [M4] PSA 9 その1",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=PSA9+%E3%83%9E%E3%83%81%E3%82%A8%E3%83%BC%E3%83%AB+111%2F083"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "PSA9",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/s1256526868",
+          "sold_at": "2026-12-20T20:25:20+09:00",
+          "checked_at": "2026-12-31T09:46:11.923242+09:00",
+          "price_jpy": 1950,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション落札一覧・個別ページ",
+          "note": "マチエール【SR】 111/083 [M4] PSA 9 その4",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=PSA9+%E3%83%9E%E3%83%81%E3%82%A8%E3%83%BC%E3%83%AB+111%2F083"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "PSA9",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/n1256514658",
+          "sold_at": "2026-12-20T20:24:35+09:00",
+          "checked_at": "2026-12-31T09:46:11.923242+09:00",
+          "price_jpy": 1800,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション落札一覧・個別ページ",
+          "note": "マチエール【SR】 111/083 [M4] PSA 9 その3",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=PSA9+%E3%83%9E%E3%83%81%E3%82%A8%E3%83%BC%E3%83%AB+111%2F083"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "PSA9",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/w1256522355",
+          "sold_at": "2026-12-19T20:23:56+09:00",
+          "checked_at": "2026-12-31T09:46:11.923242+09:00",
+          "price_jpy": 1950,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション落札一覧・個別ページ",
+          "note": "マチエール【SR】 111/083 [M4] PSA 9 その2",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=PSA9+%E3%83%9E%E3%83%81%E3%82%A8%E3%83%BC%E3%83%AB+111%2F083"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "PSA9",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/n1256514715",
+          "sold_at": "2026-12-19T20:23:03+09:00",
+          "checked_at": "2026-12-31T09:46:11.923242+09:00",
+          "price_jpy": 1900,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション落札一覧・個別ページ",
+          "note": "マチエール【SR】 111/083 [M4] PSA 9 その1",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=PSA9+%E3%83%9E%E3%83%81%E3%82%A8%E3%83%BC%E3%83%AB+111%2F083"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "PSA9",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/u1255743833",
+          "sold_at": "2026-12-14T20:27:57+09:00",
+          "checked_at": "2026-12-31T09:46:11.923242+09:00",
+          "price_jpy": 1611,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション落札一覧・個別ページ",
+          "note": "マチエール【SR】 111/083 [M4] PSA 9 その4",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=PSA9+%E3%83%9E%E3%83%81%E3%82%A8%E3%83%BC%E3%83%AB+111%2F083"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "PSA9",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/s1255746168",
+          "sold_at": "2026-12-14T20:27:15+09:00",
+          "checked_at": "2026-12-31T09:46:11.923242+09:00",
+          "price_jpy": 1611,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション落札一覧・個別ページ",
+          "note": "マチエール【SR】 111/083 [M4] PSA 9 その3",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=PSA9+%E3%83%9E%E3%83%81%E3%82%A8%E3%83%BC%E3%83%AB+111%2F083"
+        }
+      ]
+    },
+    {
+      "id": "candidate-015",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "raw",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/w1255960614",
+          "sold_at": "2026-12-19T22:00:41+09:00",
+          "checked_at": "2026-12-31T09:48:15.959434+09:00",
+          "price_jpy": 1000,
+          "verified": true,
+          "condition": "未使用に近い",
+          "source": "Yahoo!オークション落札一覧・個別ページ",
+          "note": "【1円スタート】ワンピースカードゲーム マーシャル・D・ティーチ リーダーパラレル OP16-080 L ブースターパック 決戦の刻",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=OP16-080++-PSA+-BGS+-ARS+-CGC+-%E9%91%91%E5%AE%9A"
+        }
+      ]
+    },
+    {
+      "id": "catalog-cc-c853e7b95b20cb1e014a0e10",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!オークション",
+          "grade": "raw",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/n1256892064",
+          "sold_at": "2026-12-20T23:01:42+09:00",
+          "checked_at": "2026-12-31T09:52:54.065693+09:00",
+          "price_jpy": 8000,
+          "verified": true,
+          "condition": "目立った傷や汚れなし",
+          "source": "Yahoo!オークション落札一覧・個別ページ",
+          "note": "ポケモンカード ピカチュウ 003/SM-P プロモ",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E3%83%94%E3%82%AB%E3%83%81%E3%83%A5%E3%82%A6+003%2FSM-P+-PSA+-BGS+-ARS+-CGC+-%E9%91%91%E5%AE%9A"
         }
       ]
     }

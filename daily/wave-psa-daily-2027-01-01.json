@@ -1,0 +1,193 @@
+{
+  "schema_version": 4,
+  "currency": "JPY",
+  "update_mode": "observations",
+  "cards": [
+    {
+      "id": "catalog-fa4d5edfbce1c3ba14fa3ec5",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z759774940",
+          "sold_at": "2027-01-01T06:49:01+09:00",
+          "checked_at": "2027-01-01T07:05:05.804873+09:00",
+          "price_jpy": 1800,
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示含む）・型番名称レア度照合・掲載原寸写真照合",
+          "note": "公式終了日時・単品数量1・正の入札/購入数・価格・日本語版名称と型番・原寸写真の絵柄を照合。個別ページ未確認。タイトル: ポケモンカード ニンフィアex SAR 130/103 M6a 25周年記念。素体単品。",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=M6a+130%2F103+%E3%83%8B%E3%83%B3%E3%83%95%E3%82%A3%E3%82%A2ex+-PSA+-ARS+-BGS+-CGC",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/3da54866112268265d6951de4e634cc1486c3ca2/i-img1200x1200-1798722730431k4m6se.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200"
+        },
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z759872926",
+          "sold_at": "2027-01-01T01:49:30+09:00",
+          "checked_at": "2027-01-01T07:05:05.804873+09:00",
+          "price_jpy": 1580,
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示含む）・型番名称レア度照合・掲載原寸写真照合",
+          "note": "公式終了日時・単品数量1・正の入札/購入数・価格・日本語版名称と型番・原寸写真の絵柄を照合。個別ページ未確認。タイトル: ポケモンカード ニンフィアex SAR 130/103 M6a 30th CELEBRATION。素体単品。",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=M6a+130%2F103+%E3%83%8B%E3%83%B3%E3%83%95%E3%82%A3%E3%82%A2ex+-PSA+-ARS+-BGS+-CGC",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0301/users/e7ee1dac7bd9629755c18677a8dece6492ce902b/i-img1200x1200-1798735286340rtj2qk.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200"
+        },
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z759476486",
+          "sold_at": "2027-01-01T00:45:07+09:00",
+          "checked_at": "2027-01-01T07:05:05.804873+09:00",
+          "price_jpy": 2000,
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示含む）・型番名称レア度照合・掲載原寸写真照合",
+          "note": "公式終了日時・単品数量1・正の入札/購入数・価格・日本語版名称と型番・原寸写真の絵柄を照合。個別ページ未確認。タイトル: ポケモンカード ニンフィアex SAR 130/103 M6a 30th。素体単品。",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=M6a+130%2F103+%E3%83%8B%E3%83%B3%E3%83%95%E3%82%A3%E3%82%A2ex+-PSA+-ARS+-BGS+-CGC",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/bb417814dcf945e04bd92563cdfe5d47b3e99ad6/i-img900x1200-17986965482274zhd0g.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200"
+        }
+      ]
+    },
+    {
+      "id": "catalog-e4776710566c347e70ddc554",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z759637214",
+          "sold_at": "2027-01-01T05:23:50+09:00",
+          "checked_at": "2027-01-01T07:21:09.720816+09:00",
+          "price_jpy": 3400,
+          "condition": "未使用に近い",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示含む）・型番名称レア度照合・掲載原寸写真照合",
+          "note": "公式終了日時・単品数量1・正の入札/購入数・価格・日本語版名称と型番・原寸写真の絵柄を照合。個別ページ未確認。タイトル: ポケモンカード ミュウツーex 134/103 FUR 30th CELEBRATION。素体単品。",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=30th+CELEBRATION+-PSA+-ARS+-BGS+-CGC",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/58ef54cbcb34649879188e9564f94df2f7d7b7b8/i-img1200x1200-179870963989707uk57.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200"
+        },
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!オークション",
+          "url": "https://auctions.yahoo.co.jp/jp/auction/x1258088337",
+          "sold_at": "2027-01-01T00:45:44+09:00",
+          "checked_at": "2027-01-01T07:06:05.400461+09:00",
+          "price_jpy": 3700,
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示含む）・型番名称レア度照合・掲載原寸写真照合",
+          "note": "公式終了日時・単品数量1・正の入札/購入数・価格・日本語版名称と型番・原寸写真の絵柄を照合。個別ページ未確認。タイトル: ポケモンカード ミュウツーex FUR M6a 30th CELEBRATION 134/103 Mewtwo Japanese pokemon card。素体単品。",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=M6a+134%2F103+%E3%83%9F%E3%83%A5%E3%82%A6%E3%83%84%E3%83%BCex+-PSA+-ARS+-BGS+-CGC",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/user/bed58db28826dfca4daafd0cd5e20a5e8e2fa18b05928419bb32b0067dfd7fcf/i-img900x1200-17985010633907mlg7zl65860.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200"
+        }
+      ]
+    },
+    {
+      "id": "catalog-e1b250730fc8ae11ce972188",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "raw",
+          "market": "Yahoo!フリマ",
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z759866926",
+          "sold_at": "2027-01-01T03:30:40+09:00",
+          "checked_at": "2027-01-01T07:04:23.876984+09:00",
+          "price_jpy": 4280,
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示含む）・型番名称レア度照合・掲載原寸写真照合",
+          "note": "公式終了日時・単品数量1・正の入札/購入数・価格・日本語版名称と型番・原寸写真の絵柄を照合。個別ページ未確認。タイトル: ポケモンカード ピカチュウex SAR 127/103 M6a 30th CELEBRATION。素体単品。",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=M6a+127%2F103+%E3%83%94%E3%82%AB%E3%83%81%E3%83%A5%E3%82%A6ex+-PSA+-ARS+-BGS+-CGC",
+          "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0301/users/e7ee1dac7bd9629755c18677a8dece6492ce902b/i-img1200x1200-1798733816118zyo0va.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200"
+        }
+      ]
+    },
+    {
+      "id": "catalog-a7068e42c0e16249eb82283a",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "PSA10",
+          "market": "SNKRDUNK",
+          "url": "https://snkrdunk.com/apparels/886017/used/55563542",
+          "sold_at": "2027-01-01T03:33:40+09:00",
+          "checked_at": "2027-01-01T07:08:46.372185+09:00",
+          "price_jpy": 38300,
+          "condition": "PSA10鑑定済",
+          "verified": true,
+          "source": "Tradecard個別成約履歴の日時・SNKRDUNK公式個別商品SoldOut・価格・原寸写真照合",
+          "note": "Tradecardの成約履歴にある個別URL、日時、円価格とSNKRDUNK公式個別商品SoldOut、同一価格、版、単品、PSA10、掲載写真（日本語M6a GEM MT 10）、認証番号 183912679 を照合。公式掲載更新時刻は履歴日時と2秒以内に一致（更新日時単独を成約日時として使用せず）。タイトル: 【PSA10】ルギア [M6a 142/103](拡張パック「30th CELEBRATION」) 1枚のシングルトレカ通販｜スニダン",
+          "certificate_number": "183912679",
+          "evidence_url": "https://tradecard.jp/mega/m6a/m6a-142-103/sold?condition=10",
+          "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/fb5c363f-0b4e-4f76-b6f2-4b7a19c8bee1/5532431.jpeg"
+        },
+        {
+          "type": "sold",
+          "grade": "PSA10",
+          "market": "SNKRDUNK",
+          "url": "https://snkrdunk.com/apparels/886017/used/55565479",
+          "sold_at": "2027-01-01T01:07:21+09:00",
+          "checked_at": "2027-01-01T07:08:46.372185+09:00",
+          "price_jpy": 39900,
+          "condition": "PSA10鑑定済",
+          "verified": true,
+          "source": "Tradecard個別成約履歴の日時・SNKRDUNK公式個別商品SoldOut・価格・原寸写真照合",
+          "note": "Tradecardの成約履歴にある個別URL、日時、円価格とSNKRDUNK公式個別商品SoldOut、同一価格、版、単品、PSA10、掲載写真（日本語M6a GEM MT 10）、認証番号 181501458 を照合。公式掲載更新時刻は履歴日時と2秒以内に一致（更新日時単独を成約日時として使用せず）。タイトル: 【PSA10】ルギア [M6a 142/103](拡張パック「30th CELEBRATION」) 1枚のシングルトレカ通販｜スニダン",
+          "certificate_number": "181501458",
+          "evidence_url": "https://tradecard.jp/mega/m6a/m6a-142-103/sold?condition=10",
+          "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/270ae6db-423d-43d4-843b-7d7f23c46d8b/7827268.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "catalog-5df0436debba689a8d72b6c9",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "PSA10",
+          "market": "SNKRDUNK",
+          "url": "https://snkrdunk.com/apparels/896991/used/55565581",
+          "sold_at": "2027-01-01T02:00:36+09:00",
+          "checked_at": "2027-01-01T07:07:18.932240+09:00",
+          "price_jpy": 20000,
+          "condition": "PSA10鑑定済",
+          "verified": true,
+          "source": "Tradecard個別成約履歴の日時・SNKRDUNK公式個別商品SoldOut・価格・原寸写真照合",
+          "note": "Tradecardの成約履歴にある個別URL、日時、円価格とSNKRDUNK公式個別商品SoldOut、同一価格、版、単品、PSA10、掲載写真（日本語M6a GEM MT 10）、認証番号 184506061 を照合。公式掲載更新時刻は履歴日時と2秒以内に一致（更新日時単独を成約日時として使用せず）。タイトル: 【PSA10】ミュウex SAR [M6a 129/103](拡張パック「30th CELEBRATION」) 1枚のシングルトレカ通販｜スニダン",
+          "certificate_number": "184506061",
+          "evidence_url": "https://tradecard.jp/mega/m6a/m6a-129-103/sold?condition=10",
+          "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/e289d803-572d-468e-a3cd-d9a56fd7ddd6/8688632.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "catalog-b7dfc7349932c9a2e721c3a2",
+      "observations": [
+        {
+          "type": "sold",
+          "grade": "PSA10",
+          "market": "SNKRDUNK",
+          "url": "https://snkrdunk.com/apparels/882281/used/55563580",
+          "sold_at": "2027-01-01T01:32:41+09:00",
+          "checked_at": "2027-01-01T07:08:13.784099+09:00",
+          "price_jpy": 44200,
+          "condition": "PSA10鑑定済",
+          "verified": true,
+          "source": "Tradecard個別成約履歴の日時・SNKRDUNK公式個別商品SoldOut・価格・原寸写真照合",
+          "note": "Tradecardの成約履歴にある個別URL、日時、円価格とSNKRDUNK公式個別商品SoldOut、同一価格、版、単品、PSA10、掲載写真（日本語M6a GEM MT 10）、認証番号 183912685 を照合。公式掲載更新時刻は履歴日時と2秒以内に一致（更新日時単独を成約日時として使用せず）。タイトル: 【PSA10】リザードン [M6a 137/103](拡張パック「30th CELEBRATION」) 1枚のシングルトレカ通販｜スニダン",
+          "certificate_number": "183912685",
+          "evidence_url": "https://tradecard.jp/mega/m6a/m6a-137-103/sold?condition=10",
+          "image_url": "https://cdn.snkrdunk.com/apparel_used_listings/5311145b-a3a3-49de-91b7-3753ad574556/5532431.jpeg"
+        }
+      ]
+    }
+  ],
+  "generated_at": "2027-01-01T07:32:46.641355+09:00",
+  "generated_by": "ChatGPT consolidated verified sales; previous observations retained"
+}

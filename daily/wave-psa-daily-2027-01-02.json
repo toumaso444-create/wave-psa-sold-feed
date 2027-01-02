@@ -1394,6 +1394,21 @@
           "verified": true,
           "source": "Yahoo!オークション 落札相場（終了180日間）の一覧で照合・2027-01-02取得（素体追加収集）",
           "note": "出品タイトル: 073-m002 遊戯王 宝玉獣 サファイア・ペガサス FOTB-JP007 アルティメットレア レリーフ UL"
+        },
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "price_jpy": 2000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z759861548",
+          "sold_at": "2027-01-02T15:06:03+09:00",
+          "checked_at": "2027-01-02T16:11:18.142944+09:00",
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示含む）・掲載写真照合",
+          "note": "公式落札一覧で価格・終了日時・数量1・正の入札を確認。タイトルに型番・カード名・レア度、掲載写真で絵柄・加工・日本語単品素体を照合。個別ページ未確認。タイトル: 遊戯王 宝玉獣 サファイア・ペガサス レリーフ アルティメットレア FOTB-JP007",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E9%81%8A%E6%88%AF%E7%8E%8B+%E3%83%AC%E3%83%AA%E3%83%BC%E3%83%95+-PSA+-ARS+-BGS+-CGC",
+          "image_url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0301/users/8e095f736564438bb9b09a9cc5147aafb8b9265d/i-img900x1200-1798731980432mvw6kw.jpg"
         }
       ]
     },
@@ -1759,8 +1774,150 @@
           "image_url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0301/users/364533524425cc16eed0b2a974bb4e130c2a1671/i-img900x1200-17988118248520fbjn8.jpg"
         }
       ]
+    },
+    {
+      "id": "catalog-f96d27c63e860b2c35a8522e",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "price_jpy": 2600,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z730435658",
+          "sold_at": "2027-01-02T13:20:55+09:00",
+          "checked_at": "2027-01-02T16:11:18.142944+09:00",
+          "condition": "未使用に近い",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示含む）・掲載写真照合",
+          "note": "公式落札一覧で価格・終了日時・数量1・正の入札を確認。タイトルに型番・カード名・レア度、掲載写真で絵柄・加工・日本語単品素体を照合。個別ページ未確認。タイトル: 遊戯王 六花のくろひめ プリズマティックシークレットレア IMPH-JP016",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E9%81%8A%E6%88%AF%E7%8E%8B+%E3%83%97%E3%83%AA%E3%82%BA%E3%83%9E%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%82%B7%E3%83%BC%E3%82%AF%E3%83%AC%E3%83%83%E3%83%88+-PSA+-ARS+-BGS+-CGC",
+          "image_url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/e1993fdeec739843c3b722c153e15c46e0c4ec12/i-img901x1200-1795425477531vkkg5w.jpg"
+        }
+      ]
+    },
+    {
+      "id": "catalog-a8252a955897de35028ec757",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "price_jpy": 5800,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z731612898",
+          "sold_at": "2027-01-02T10:55:57+09:00",
+          "checked_at": "2027-01-02T16:11:18.142944+09:00",
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示含む）・掲載写真照合",
+          "note": "公式落札一覧で価格・終了日時・数量1・正の入札を確認。タイトルに型番・カード名・レア度、掲載写真で絵柄・加工・日本語単品素体を照合。個別ページ未確認。タイトル: 遊戯王 神を超えたしもべ-青眼の究極竜 プリズマティックシークレット YAC1-JP004",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E9%81%8A%E6%88%AF%E7%8E%8B+%E3%83%97%E3%83%AA%E3%82%BA%E3%83%9E%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%82%B7%E3%83%BC%E3%82%AF%E3%83%AC%E3%83%83%E3%83%88+-PSA+-ARS+-BGS+-CGC",
+          "image_url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0211/users/452d9f6bc30fd9143887f0dfd00c9ca252c78e55/i-img1200x1200-1795566327054hoq2vi.jpg"
+        }
+      ]
+    },
+    {
+      "id": "catalog-ab987f5f3a923ff4cc531de6",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "price_jpy": 3100,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z760642554",
+          "sold_at": "2027-01-02T02:56:29+09:00",
+          "checked_at": "2027-01-02T16:11:18.142944+09:00",
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示含む）・掲載写真照合",
+          "note": "公式落札一覧で価格・終了日時・数量1・正の入札を確認。タイトルに型番・カード名・レア度、掲載写真で絵柄・加工・日本語単品素体を照合。個別ページ未確認。タイトル: 美品 遊戯王 正義の伝説 カイバーマン プリズマティックシークレットレア DUAD-JP021",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E9%81%8A%E6%88%AF%E7%8E%8B+%E3%83%97%E3%83%AA%E3%82%BA%E3%83%9E%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%82%B7%E3%83%BC%E3%82%AF%E3%83%AC%E3%83%83%E3%83%88+-PSA+-ARS+-BGS+-CGC",
+          "image_url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0301/users/c12cff8f7aad448ca68bb33a01635d6866a49e84/i-img900x1200-1798820516807sfkqkc.jpg"
+        }
+      ]
+    },
+    {
+      "id": "catalog-ygo-market-8a2e7c7fc625b0420928",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "price_jpy": 5000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z760850730",
+          "sold_at": "2027-01-02T14:30:55+09:00",
+          "checked_at": "2027-01-02T16:11:18.142944+09:00",
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示含む）・掲載写真照合",
+          "note": "公式落札一覧で価格・終了日時・数量1・正の入札を確認。タイトルに型番・カード名・レア度、掲載写真で絵柄・加工・日本語単品素体を照合。個別ページ未確認。タイトル: 遊戯王 ヂェミナイ・エルフ BC-34 アルティメットレア レリーフ",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E9%81%8A%E6%88%AF%E7%8E%8B+%E3%83%AC%E3%83%AA%E3%83%BC%E3%83%95+-PSA+-ARS+-BGS+-CGC",
+          "image_url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0301/users/5646ca21fe10d2ef8c3fd7f29387179561669f44/i-img1200x1200-1798867381761kiqiwz.jpg"
+        }
+      ]
+    },
+    {
+      "id": "catalog-ygo-mvb1-jp003-ofur",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "raw",
+          "price_jpy": 1000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z760276816",
+          "sold_at": "2027-01-02T13:04:32+09:00",
+          "checked_at": "2027-01-02T16:11:18.142944+09:00",
+          "condition": "目立った傷や汚れなし",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示含む）・掲載写真照合",
+          "note": "公式落札一覧で価格・終了日時・数量1・正の入札を確認。タイトルに型番・カード名・レア度、掲載写真で絵柄・加工・日本語単品素体を照合。個別ページ未確認。タイトル: 遊戯王 幻想の守護神官マハード オーバーフレーム ウルトラレア MVB1-JP003",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E9%81%8A%E6%88%AF%E7%8E%8B+MVB1+%E3%82%AA%E3%83%BC%E3%83%90%E3%83%BC%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0+-PSA+-ARS+-BGS+-CGC",
+          "image_url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/1054acbb8804fd126021184a45b4a7a6e551bbe3/i-img900x1200-1798518215685lp8cqj.jpg"
+        }
+      ]
+    },
+    {
+      "id": "catalog-ba0d0cf9e1adecb7134b6f10",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "price_jpy": 16000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756708400",
+          "sold_at": "2027-01-02T08:51:02+09:00",
+          "checked_at": "2027-01-02T16:02:06.796990+09:00",
+          "condition": "PSA10",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示含む）・掲載写真照合",
+          "note": "公式落札一覧で終了日時・価格・数量1・正の入札数を確認。写真で日本語版の絵柄・型番/版、PSA GEM MT 10と証明番号162202604を確認。LOCH-JP003 EXTENDED ART（オーバーフレーム）。個別ページ未確認。タイトル: 【PSA10】遊戯王 黒魔導のカーテン LOCH-JP003 オーバーフレーム",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E9%81%8A%E6%88%AF%E7%8E%8B+PSA10",
+          "image_url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/826a49cd9add347630706776144b384ba39e8e58/i-img900x1200-1798339110605vwbvaf.jpg",
+          "certificate_number": "162202604"
+        }
+      ]
+    },
+    {
+      "id": "catalog-ygo-ars-84d456d8109563449191",
+      "observations": [
+        {
+          "type": "sold",
+          "market": "Yahoo!フリマ",
+          "grade": "PSA10",
+          "price_jpy": 20000,
+          "url": "https://paypayfleamarket.yahoo.co.jp/item/z756578418",
+          "sold_at": "2027-01-02T10:05:46+09:00",
+          "checked_at": "2027-01-02T16:06:44.421090+09:00",
+          "condition": "PSA10",
+          "verified": true,
+          "source": "Yahoo!オークション公式落札一覧（Yahoo!フリマ統合表示含む）・掲載写真照合",
+          "note": "公式落札一覧で終了日時・価格・数量1・正の入札数を確認。写真で日本語版の絵柄・型番/版、PSA GEM MT 10と証明番号182910922を確認。YAS3 ラベル MANGA STYLE-COLOR、登録 YAS3-JPP01 マンガスタイル カラー（アルティメット）。個別ページ未確認。タイトル: PSA10 青眼の白龍 マンガスタイル カラー版 遊戯王",
+          "evidence_url": "https://auctions.yahoo.co.jp/closedsearch/closedsearch?p=%E9%81%8A%E6%88%AF%E7%8E%8B+PSA10",
+          "image_url": "https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/95b91546e200ef0664439ddb1ab3992827db1080/i-img718x1200-1798318802116m5hxf8.jpg",
+          "certificate_number": "182910922"
+        }
+      ]
     }
   ],
-  "generated_at": "2027-01-02T15:14:44.333608+09:00",
+  "generated_at": "2027-01-02T16:12:14.297614+09:00",
   "generated_by": "ChatGPT wave PSA verified market research"
 }
